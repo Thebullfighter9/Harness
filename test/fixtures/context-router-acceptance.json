@@ -1,0 +1,242 @@
+{
+  "version": 1,
+  "projectToken": "project_0123456789abcdef",
+  "cases": [
+    {
+      "id": "desktop-windows",
+      "question": "How should I package the Windows desktop application?",
+      "expectedTopLevelClass": "packaging",
+      "expectedQuestionType": "implementation",
+      "requiredRoutes": ["packaging.desktop-electron"],
+      "optionalRoutes": [],
+      "expectedEntityCount": 0,
+      "unknownContains": [],
+      "forbiddenRoutes": [
+        "packaging.roblox-place-build",
+        "packaging.roblox-model",
+        "packaging.wally-library"
+      ]
+    },
+    {
+      "id": "rojo-place",
+      "question": "How should I build a Roblox place with Rojo?",
+      "expectedTopLevelClass": "packaging",
+      "expectedQuestionType": "implementation",
+      "requiredRoutes": ["packaging.roblox-place-build"],
+      "optionalRoutes": ["roblox.platform.rojo"],
+      "expectedEntityCount": 0,
+      "unknownContains": [],
+      "forbiddenRoutes": [
+        "packaging.desktop-electron",
+        "packaging.roblox-model",
+        "packaging.wally-library"
+      ]
+    },
+    {
+      "id": "roblox-model",
+      "question": "How should I package a reusable Roblox model?",
+      "expectedTopLevelClass": "packaging",
+      "expectedQuestionType": "implementation",
+      "requiredRoutes": ["packaging.roblox-model"],
+      "optionalRoutes": [],
+      "expectedEntityCount": 0,
+      "unknownContains": [],
+      "forbiddenRoutes": [
+        "packaging.desktop-electron",
+        "packaging.roblox-place-build",
+        "packaging.wally-library"
+      ]
+    },
+    {
+      "id": "wally",
+      "question": "How should I publish a Wally package?",
+      "expectedTopLevelClass": "packaging",
+      "expectedQuestionType": "implementation",
+      "requiredRoutes": ["packaging.wally-library"],
+      "optionalRoutes": [],
+      "expectedEntityCount": 0,
+      "unknownContains": [],
+      "forbiddenRoutes": [
+        "packaging.desktop-electron",
+        "packaging.roblox-place-build",
+        "packaging.roblox-model"
+      ]
+    },
+    {
+      "id": "suspension",
+      "question": "Why is a car's rear suspension bouncing?",
+      "expectedTopLevelClass": "game-system",
+      "expectedQuestionType": "debugging",
+      "requiredRoutes": ["game.vehicles.suspension"],
+      "optionalRoutes": ["game.vehicles.spring-damper", "game.vehicles.physics"],
+      "expectedEntityCount": 0,
+      "unknownContains": [],
+      "forbiddenRoutes": ["game.combat.projectiles", "packaging.desktop-electron"]
+    },
+    {
+      "id": "transmission",
+      "question": "How should a vehicle transmission be structured?",
+      "expectedTopLevelClass": "game-system",
+      "expectedQuestionType": "implementation",
+      "requiredRoutes": ["game.vehicles.transmission"],
+      "optionalRoutes": [],
+      "expectedEntityCount": 0,
+      "unknownContains": [],
+      "forbiddenRoutes": ["game.vehicles.suspension", "game.combat.projectiles"]
+    },
+    {
+      "id": "vehicle-network",
+      "question": "How should network ownership work for a specific car?",
+      "expectedTopLevelClass": "game-system",
+      "expectedQuestionType": "implementation",
+      "requiredRoutes": ["game.vehicles.network-ownership"],
+      "optionalRoutes": ["roblox.platform.network-ownership"],
+      "expectedEntityCount": 0,
+      "unknownContains": ["TODO: Confirm exact vehicle identity"],
+      "forbiddenRoutes": ["game.vehicles.paint", "game.combat.networking"]
+    },
+    {
+      "id": "vehicle-mobile",
+      "question": "How should mobile input control a vehicle?",
+      "expectedTopLevelClass": "game-system",
+      "expectedQuestionType": "implementation",
+      "requiredRoutes": ["game.vehicles.mobile-input"],
+      "optionalRoutes": [],
+      "expectedEntityCount": 0,
+      "unknownContains": [],
+      "forbiddenRoutes": ["game.vehicles.gamepad-input", "game.combat.hit-detection"]
+    },
+    {
+      "id": "melee-hit",
+      "question": "How should melee hit detection be validated?",
+      "expectedTopLevelClass": "game-system",
+      "expectedQuestionType": "testing",
+      "requiredRoutes": ["game.combat.hit-detection"],
+      "optionalRoutes": ["game.combat.melee"],
+      "expectedEntityCount": 0,
+      "unknownContains": [],
+      "forbiddenRoutes": ["game.combat.projectiles", "game.vehicles.suspension"]
+    },
+    {
+      "id": "projectile-replication",
+      "question": "How should projectile replication work?",
+      "expectedTopLevelClass": "game-system",
+      "expectedQuestionType": "implementation",
+      "requiredRoutes": ["game.combat.projectiles"],
+      "optionalRoutes": ["game.combat.networking"],
+      "expectedEntityCount": 0,
+      "unknownContains": [],
+      "forbiddenRoutes": ["game.combat.melee", "game.vehicles.replication"]
+    },
+    {
+      "id": "block-parry",
+      "question": "How should blocking and parrying be implemented?",
+      "expectedTopLevelClass": "game-system",
+      "expectedQuestionType": "implementation",
+      "requiredRoutes": ["game.combat.blocking"],
+      "optionalRoutes": ["game.combat.parrying"],
+      "expectedEntityCount": 0,
+      "unknownContains": [],
+      "forbiddenRoutes": ["game.combat.projectiles", "game.vehicles.brakes"]
+    },
+    {
+      "id": "combat-rewards",
+      "question": "How should combat rewards be protected from client abuse?",
+      "expectedTopLevelClass": "game-system",
+      "expectedQuestionType": "implementation",
+      "requiredRoutes": ["game.combat.rewards"],
+      "optionalRoutes": ["game.combat.anti-abuse", "game.combat.server-authority"],
+      "expectedEntityCount": 0,
+      "unknownContains": [],
+      "forbiddenRoutes": ["game.vehicles.shop", "packaging.publishing"]
+    },
+    {
+      "id": "lifecycle-memory",
+      "question": "How should I diagnose a player lifecycle memory leak?",
+      "expectedTopLevelClass": "performance",
+      "expectedQuestionType": "debugging",
+      "requiredRoutes": ["performance.memory-lifetime"],
+      "optionalRoutes": ["roblox.platform.characters", "roblox.platform.memory"],
+      "expectedEntityCount": 0,
+      "unknownContains": [],
+      "forbiddenRoutes": ["game.combat.damage", "packaging.desktop-electron"]
+    },
+    {
+      "id": "rojo-plugin",
+      "question": "How should I connect the Rojo plugin?",
+      "expectedTopLevelClass": "harness",
+      "expectedQuestionType": "implementation",
+      "requiredRoutes": ["harness.rojo-supervisor"],
+      "optionalRoutes": ["roblox.platform.rojo", "tooling.roblox"],
+      "expectedEntityCount": 0,
+      "unknownContains": [],
+      "forbiddenRoutes": ["packaging.wally-library", "game.ui"]
+    },
+    {
+      "id": "host-protocol",
+      "question": "What does the current host protocol support?",
+      "expectedTopLevelClass": "harness",
+      "expectedQuestionType": "implementation",
+      "requiredRoutes": ["harness.host-protocol"],
+      "optionalRoutes": [],
+      "expectedEntityCount": 0,
+      "unknownContains": [],
+      "forbiddenRoutes": ["harness.control-mcp", "packaging.desktop-electron"]
+    },
+    {
+      "id": "host-owner",
+      "question": "Which component owns the host child?",
+      "expectedTopLevelClass": "harness",
+      "expectedQuestionType": "implementation",
+      "requiredRoutes": ["harness.process-supervision"],
+      "optionalRoutes": [],
+      "expectedEntityCount": 0,
+      "unknownContains": [],
+      "forbiddenRoutes": ["harness.rojo-supervisor", "game.character"]
+    },
+    {
+      "id": "preload-tests",
+      "question": "What tests cover the preload security boundary?",
+      "expectedTopLevelClass": "harness",
+      "expectedQuestionType": "testing",
+      "requiredRoutes": ["harness.preload"],
+      "optionalRoutes": ["security.trust-boundaries", "testing.general"],
+      "expectedEntityCount": 0,
+      "unknownContains": [],
+      "forbiddenRoutes": ["harness.studio-mcp-client", "game.ui"]
+    },
+    {
+      "id": "api-deprecation",
+      "question": "Is this Roblox API deprecated?",
+      "expectedTopLevelClass": "roblox-platform",
+      "expectedQuestionType": "review",
+      "requiredRoutes": ["roblox.platform.deprecations"],
+      "optionalRoutes": ["roblox.platform.engine-api"],
+      "expectedEntityCount": 0,
+      "unknownContains": ["TODO: Verify"],
+      "forbiddenRoutes": ["game.combat.damage", "packaging.desktop-electron"]
+    },
+    {
+      "id": "specific-weapon",
+      "question": "What documents apply to one specific weapon?",
+      "expectedTopLevelClass": "game-system",
+      "expectedQuestionType": "documentation",
+      "requiredRoutes": ["game.weapons"],
+      "optionalRoutes": ["game-entity.exact"],
+      "expectedEntityCount": 0,
+      "unknownContains": ["TODO: Confirm exact weapon identity"],
+      "forbiddenRoutes": ["game.vehicles.architecture", "game.combat.projectiles"]
+    },
+    {
+      "id": "specific-vehicle",
+      "question": "What context applies to one specific vehicle?",
+      "expectedTopLevelClass": "game-system",
+      "expectedQuestionType": "documentation",
+      "requiredRoutes": ["game.vehicles.architecture"],
+      "optionalRoutes": ["game-entity.exact"],
+      "expectedEntityCount": 0,
+      "unknownContains": ["TODO: Confirm exact vehicle identity"],
+      "forbiddenRoutes": ["game.weapons", "game.combat.projectiles"]
+    }
+  ]
+}

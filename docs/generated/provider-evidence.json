@@ -1,0 +1,149 @@
+{
+  "generatedFrom": {
+    "sourceDigest": "ae393f61c1fcf6007b85eef015fd9cbfa316b334af8fd91e0ac5d930cf2913e2",
+    "algorithm": "sha256-path-content-manifest-v1"
+  },
+  "aggregationRule": "Providers remain separate; presence does not imply ownership, selection, synchronization, or control eligibility.",
+  "providers": [
+    {
+      "id": "project",
+      "proves": [
+        "reviewed configuration presence",
+        "root-contained source availability",
+        "source fingerprint state",
+        "build artifact presence",
+        "validation state"
+      ],
+      "doesNotProve": [
+        "selected Studio",
+        "Rojo synchronization",
+        "production readiness"
+      ],
+      "evidenceLevels": [
+        "verified",
+        "observed",
+        "inferred",
+        "unknown"
+      ],
+      "availability": [
+        "ready",
+        "degraded",
+        "unavailable",
+        "unknown"
+      ],
+      "source": "crates/control-cli/src/host/providers.rs",
+      "tests": [
+        "crates/control-cli/tests/host_contract.rs"
+      ]
+    },
+    {
+      "id": "toolchain",
+      "proves": [
+        "locked path/version/hash/signature observations for six primary tools"
+      ],
+      "doesNotProve": [
+        "tool correctness for every project",
+        "installation authorization"
+      ],
+      "evidenceLevels": [
+        "verified",
+        "observed",
+        "inferred",
+        "unknown"
+      ],
+      "availability": [
+        "ready",
+        "degraded",
+        "unavailable",
+        "unknown"
+      ],
+      "source": "crates/control-cli/src/host/providers.rs",
+      "tests": [
+        "crates/control-cli/tests/host_contract.rs"
+      ]
+    },
+    {
+      "id": "studio",
+      "proves": [
+        "bounded process candidate observation"
+      ],
+      "doesNotProve": [
+        "task ownership",
+        "place identity",
+        "Edit or Play state",
+        "project match",
+        "control eligibility"
+      ],
+      "evidenceLevels": [
+        "verified",
+        "observed",
+        "inferred",
+        "unknown"
+      ],
+      "availability": [
+        "ready",
+        "degraded",
+        "unavailable",
+        "unknown"
+      ],
+      "source": "crates/control-cli/src/host/providers.rs",
+      "tests": [
+        "crates/control-cli/tests/host_contract.rs"
+      ]
+    },
+    {
+      "id": "rojo",
+      "proves": [
+        "bounded process, version, listener, and project-match observations when available"
+      ],
+      "doesNotProve": [
+        "plugin connection",
+        "source synchronization"
+      ],
+      "evidenceLevels": [
+        "verified",
+        "observed",
+        "inferred",
+        "unknown"
+      ],
+      "availability": [
+        "ready",
+        "degraded",
+        "unavailable",
+        "unknown"
+      ],
+      "source": "crates/control-cli/src/host/providers.rs",
+      "tests": [
+        "crates/control-cli/tests/host_contract.rs"
+      ]
+    },
+    {
+      "id": "studioMcp",
+      "proves": [
+        "bounded executable/process observations when available"
+      ],
+      "doesNotProve": [
+        "client connection",
+        "selected Studio",
+        "read-only probe",
+        "mutation authority"
+      ],
+      "evidenceLevels": [
+        "verified",
+        "observed",
+        "inferred",
+        "unknown"
+      ],
+      "availability": [
+        "ready",
+        "degraded",
+        "unavailable",
+        "unknown"
+      ],
+      "source": "crates/control-cli/src/host/providers.rs",
+      "tests": [
+        "crates/control-cli/tests/host_contract.rs"
+      ]
+    }
+  ]
+}

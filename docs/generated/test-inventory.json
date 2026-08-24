@@ -1,0 +1,155 @@
+{
+  "generatedFrom": {
+    "sourceDigest": "ae393f61c1fcf6007b85eef015fd9cbfa316b334af8fd91e0ac5d930cf2913e2",
+    "algorithm": "sha256-path-content-manifest-v1"
+  },
+  "resultClaim": "inventory_only",
+  "entries": [
+    {
+      "file": "apps/desktop/renderer/AgentPage.test.tsx",
+      "kind": "renderer"
+    },
+    {
+      "file": "apps/desktop/renderer/App.test.tsx",
+      "kind": "renderer"
+    },
+    {
+      "file": "apps/desktop/renderer/ContextPage.test.tsx",
+      "kind": "renderer"
+    },
+    {
+      "file": "apps/desktop/renderer/ControlPages.test.tsx",
+      "kind": "renderer"
+    },
+    {
+      "file": "apps/desktop/renderer/HostProtocolCompatibility.test.ts",
+      "kind": "renderer"
+    },
+    {
+      "file": "crates/control-cli/tests/context_contract.rs",
+      "kind": "rust-integration"
+    },
+    {
+      "file": "crates/control-cli/tests/doctor_contract.rs",
+      "kind": "rust-integration"
+    },
+    {
+      "file": "crates/control-cli/tests/host_contract.rs",
+      "kind": "rust-integration"
+    },
+    {
+      "file": "scripts/smoke-codex-app-server.mjs",
+      "kind": "electron-smoke"
+    },
+    {
+      "file": "scripts/smoke-codex-desktop-electron.mjs",
+      "kind": "electron-smoke"
+    },
+    {
+      "file": "scripts/smoke-host-protocol.mjs",
+      "kind": "electron-smoke"
+    },
+    {
+      "file": "scripts/smoke-preload-electron.mjs",
+      "kind": "electron-smoke"
+    },
+    {
+      "file": "scripts/smoke-ui-electron.mjs",
+      "kind": "electron-smoke"
+    },
+    {
+      "file": "test/branding.test.js",
+      "kind": "node"
+    },
+    {
+      "file": "test/codex-app-server.test.js",
+      "kind": "node"
+    },
+    {
+      "file": "test/codex-ipc.test.js",
+      "kind": "node"
+    },
+    {
+      "file": "test/codex-preload.test.js",
+      "kind": "node"
+    },
+    {
+      "file": "test/codex-ui-controller.test.js",
+      "kind": "node"
+    },
+    {
+      "file": "test/context-generation.test.js",
+      "kind": "node"
+    },
+    {
+      "file": "test/context-router.test.js",
+      "kind": "node"
+    },
+    {
+      "file": "test/control-host-fixtures.test.js",
+      "kind": "node"
+    },
+    {
+      "file": "test/control-host-supervisor.test.js",
+      "kind": "node"
+    },
+    {
+      "file": "test/control-ipc.test.js",
+      "kind": "node"
+    },
+    {
+      "file": "test/control-main-integration.test.js",
+      "kind": "node"
+    },
+    {
+      "file": "test/control-preload.test.js",
+      "kind": "node"
+    },
+    {
+      "file": "test/control-ui-controller.test.js",
+      "kind": "node"
+    },
+    {
+      "file": "test/mac-titlebar.test.js",
+      "kind": "node"
+    },
+    {
+      "file": "test/phase10b-studio-readonly-gate.test.js",
+      "kind": "node"
+    },
+    {
+      "file": "test/renderer-security.test.js",
+      "kind": "node"
+    },
+    {
+      "file": "test/roblox-docs-cache.test.js",
+      "kind": "node"
+    },
+    {
+      "file": "test/roblox-toolchain-doctor.test.js",
+      "kind": "node"
+    },
+    {
+      "file": "test/roblox-toolchain-lock.test.js",
+      "kind": "node"
+    },
+    {
+      "file": "test/window-lifecycle.test.js",
+      "kind": "node"
+    },
+    {
+      "file": "test/window-options.test.js",
+      "kind": "node"
+    },
+    {
+      "file": "test/windows-workspace-paths.test.js",
+      "kind": "node"
+    }
+  ],
+  "counts": {
+    "renderer": 5,
+    "rust-integration": 3,
+    "electron-smoke": 5,
+    "node": 22
+  }
+}

@@ -1,0 +1,734 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rbx-control.local/protocol/rbx-control-host-v1.1.schema.json",
+  "title": "RBX Control Host Protocol v1.1",
+  "description": "Additive read-only context-planning extension of Host Protocol v1.0. Version 1.0 remains a separately fingerprinted supported contract.",
+  "type": "object",
+  "required": ["protocolVersion", "transport", "limits", "methods", "notifications", "$defs"],
+  "properties": {
+    "protocolVersion": { "const": "1.1" },
+    "transport": { "const": "jsonrpc-2.0-utf8-jsonl-stdio" },
+    "limits": { "$ref": "#/$defs/protocolLimits" },
+    "methods": {
+      "const": [
+        "initialize",
+        "health/get",
+        "snapshot/get",
+        "projects/list",
+        "project/get",
+        "toolchain/get",
+        "studio/list",
+        "studio/get",
+        "rojo/get",
+        "studioMcp/get",
+        "activity/list",
+        "refresh/start",
+        "refresh/cancel",
+        "shutdown",
+        "context/routes",
+        "context/resolve",
+        "context/search",
+        "context/document/get",
+        "context/entity/get",
+        "context/source/status"
+      ]
+    },
+    "notifications": {
+      "const": [
+        "host/statusChanged",
+        "snapshot/updated",
+        "refresh/started",
+        "refresh/progress",
+        "refresh/completed",
+        "activity/added",
+        "provider/degraded",
+        "provider/recovered"
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "protocolLimits": {
+      "type": "object",
+      "required": [
+        "requestLineBytes",
+        "responseLineBytes",
+        "notificationLineBytes",
+        "maxNestingDepth",
+        "maxStringBytes",
+        "maxArrayItems",
+        "maxInFlightRequests",
+        "requestTimeoutMs",
+        "providerTimeoutMs",
+        "refreshTimeoutMs",
+        "activityCapacity",
+        "activityPageSize",
+        "maxProjects",
+        "maxStudios",
+        "maxWarnings",
+        "stderrCaptureBytes"
+      ],
+      "properties": {
+        "requestLineBytes": { "const": 65536 },
+        "responseLineBytes": { "const": 262144 },
+        "notificationLineBytes": { "const": 32768 },
+        "maxNestingDepth": { "const": 16 },
+        "maxStringBytes": { "const": 4096 },
+        "maxArrayItems": { "const": 128 },
+        "maxInFlightRequests": { "const": 1 },
+        "requestTimeoutMs": { "const": 5000 },
+        "providerTimeoutMs": { "const": 3000 },
+        "refreshTimeoutMs": { "const": 15000 },
+        "activityCapacity": { "const": 200 },
+        "activityPageSize": { "const": 50 },
+        "maxProjects": { "const": 8 },
+        "maxStudios": { "const": 16 },
+        "maxWarnings": { "const": 32 },
+        "stderrCaptureBytes": { "const": 65536 }
+      },
+      "additionalProperties": false
+    },
+    "requestId": { "type": "integer", "minimum": 1, "maximum": 9007199254740991 },
+    "token": {
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 80,
+      "pattern": "^[a-z]+_[a-f0-9]{16}$"
+    },
+    "safeId": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "pattern": "^[a-z0-9][a-z0-9._-]*$",
+      "allOf": [
+        { "not": { "pattern": "^[a-z]+_[a-f0-9]{16}$" } },
+        { "not": { "pattern": "^[a-f0-9]{8}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{4}-[a-f0-9]{12}$" } }
+      ]
+    },
+    "contextUnknownCode": {
+      "type": "string",
+      "minLength": 1,
+      "maxLength": 128,
+      "pattern": "^[A-Z][A-Z0-9_]*$",
+      "not": { "pattern": "^[A-Z]+_[A-F0-9]{16}$" }
+    },
+    "timestampMs": { "type": "integer", "minimum": 0, "maximum": 9007199254740991 },
+    "initializeParams": {
+      "type": "object",
+      "required": ["protocolVersion", "clientName", "clientVersion", "capabilities"],
+      "properties": {
+        "protocolVersion": { "const": "1.1" },
+        "clientName": { "const": "rbx-control-desktop" },
+        "clientVersion": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "capabilities": {
+          "type": "object",
+          "required": ["notifications", "cancellation", "contextReadOnly", "required"],
+          "properties": {
+            "notifications": { "const": true },
+            "cancellation": { "const": true },
+            "contextReadOnly": { "const": true },
+            "required": {
+              "const": ["notifications", "cancellation", "context_read_only"]
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "initializeResult": {
+      "type": "object",
+      "required": [
+        "protocolVersion",
+        "protocolFingerprint",
+        "serverName",
+        "serverVersion",
+        "sessionNonce",
+        "implementedCapabilities",
+        "limits",
+        "initializedAtMs"
+      ],
+      "properties": {
+        "protocolVersion": { "const": "1.1" },
+        "protocolFingerprint": { "type": "string", "pattern": "^fnv1a64:[a-f0-9]{16}$" },
+        "serverName": { "const": "roblox-control" },
+        "serverVersion": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "sessionNonce": { "$ref": "#/$defs/token" },
+        "implementedCapabilities": {
+          "const": ["notifications", "cancellation", "read_only_observation", "context_read_only"]
+        },
+        "limits": { "$ref": "#/$defs/protocolLimits" },
+        "initializedAtMs": { "$ref": "#/$defs/timestampMs" }
+      },
+      "additionalProperties": true
+    },
+    "hostHealth": {
+      "type": "object",
+      "required": [
+        "availability",
+        "evidence",
+        "checkedAtMs",
+        "reasonCategory",
+        "reason",
+        "status",
+        "protocolVersion",
+        "protocolFingerprint",
+        "buildVersion",
+        "uptimeMs",
+        "lastSuccessfulRefreshAtMs",
+        "lastFailureCategory",
+        "refreshActive",
+        "shutdownPending"
+      ],
+      "properties": {
+        "availability": { "enum": ["ready", "degraded", "unavailable", "unknown"] },
+        "evidence": { "enum": ["verified", "observed", "inferred", "unknown"] },
+        "checkedAtMs": { "$ref": "#/$defs/timestampMs" },
+        "reasonCategory": { "type": ["string", "null"], "maxLength": 64 },
+        "reason": { "type": ["string", "null"], "maxLength": 512 },
+        "status": { "enum": ["ready", "degraded", "shutting_down"] },
+        "protocolVersion": { "const": "1.1" },
+        "protocolFingerprint": { "type": "string", "pattern": "^fnv1a64:[a-f0-9]{16}$" },
+        "buildVersion": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "uptimeMs": { "type": "integer", "minimum": 0, "maximum": 86400000 },
+        "lastSuccessfulRefreshAtMs": { "anyOf": [{ "$ref": "#/$defs/timestampMs" }, { "type": "null" }] },
+        "lastFailureCategory": { "type": ["string", "null"], "maxLength": 64 },
+        "refreshActive": { "type": "boolean" },
+        "shutdownPending": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    },
+    "snapshot": {
+      "type": "object",
+      "required": [
+        "snapshotToken",
+        "overall",
+        "host",
+        "projects",
+        "selectedProject",
+        "toolchain",
+        "studio",
+        "rojo",
+        "studioMcp",
+        "warnings",
+        "activity",
+        "activeRefresh",
+        "lastRefresh",
+        "timestamps",
+        "providerTimedOut"
+      ],
+      "properties": {
+        "snapshotToken": { "$ref": "#/$defs/token" },
+        "overall": { "$ref": "rbx-control-host-v1.schema.json#/$defs/availability" },
+        "host": { "$ref": "#/$defs/hostHealth" },
+        "projects": { "type": "array", "maxItems": 8, "items": { "$ref": "rbx-control-host-v1.schema.json#/$defs/projectSummary" } },
+        "selectedProject": { "anyOf": [{ "$ref": "rbx-control-host-v1.schema.json#/$defs/projectSummary" }, { "type": "null" }] },
+        "toolchain": { "$ref": "rbx-control-host-v1.schema.json#/$defs/toolchainSummary" },
+        "studio": { "$ref": "rbx-control-host-v1.schema.json#/$defs/studioSummary" },
+        "rojo": { "$ref": "rbx-control-host-v1.schema.json#/$defs/rojoSummary" },
+        "studioMcp": { "$ref": "rbx-control-host-v1.schema.json#/$defs/studioMcpSummary" },
+        "warnings": { "type": "array", "maxItems": 32, "items": { "$ref": "rbx-control-host-v1.schema.json#/$defs/warning" } },
+        "activity": { "$ref": "rbx-control-host-v1.schema.json#/$defs/activitySummary" },
+        "activeRefresh": { "anyOf": [{ "$ref": "rbx-control-host-v1.schema.json#/$defs/activeRefresh" }, { "type": "null" }] },
+        "lastRefresh": { "anyOf": [{ "$ref": "rbx-control-host-v1.schema.json#/$defs/terminalRefresh" }, { "type": "null" }] },
+        "timestamps": {
+          "type": "object",
+          "required": ["capturedAtMs", "dataAgeMs"],
+          "properties": {
+            "capturedAtMs": { "$ref": "#/$defs/timestampMs" },
+            "dataAgeMs": { "type": "integer", "minimum": 0, "maximum": 86400000 }
+          },
+          "additionalProperties": false
+        },
+        "providerTimedOut": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    },
+    "projectParams": {
+      "type": "object",
+      "required": ["projectToken"],
+      "properties": { "projectToken": { "$ref": "#/$defs/token" } },
+      "additionalProperties": false
+    },
+    "contextRoutesParams": {
+      "type": "object",
+      "required": ["projectToken"],
+      "properties": {
+        "projectToken": { "$ref": "#/$defs/token" },
+        "offset": { "type": "integer", "minimum": 0, "maximum": 512 },
+        "limit": { "type": "integer", "minimum": 1, "maximum": 50 }
+      },
+      "additionalProperties": false
+    },
+    "contextRouteCatalogItem": {
+      "type": "object",
+      "required": ["id", "title", "scope", "status"],
+      "properties": {
+        "id": { "$ref": "#/$defs/safeId" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 256 },
+        "scope": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "status": { "type": "string", "minLength": 1, "maxLength": 32 }
+      },
+      "additionalProperties": false
+    },
+    "contextRoutesResult": {
+      "type": "object",
+      "required": ["projectToken", "routes", "offset", "limit", "total", "nextOffset"],
+      "properties": {
+        "projectToken": { "$ref": "#/$defs/token" },
+        "routes": { "type": "array", "maxItems": 50, "items": { "$ref": "#/$defs/contextRouteCatalogItem" } },
+        "offset": { "type": "integer", "minimum": 0, "maximum": 512 },
+        "limit": { "type": "integer", "minimum": 1, "maximum": 50 },
+        "total": { "type": "integer", "minimum": 0, "maximum": 512 },
+        "nextOffset": { "type": ["integer", "null"], "minimum": 0, "maximum": 512 }
+      },
+      "additionalProperties": false
+    },
+    "contextResolveParams": {
+      "type": "object",
+      "required": ["projectToken", "question"],
+      "properties": {
+        "projectToken": { "$ref": "#/$defs/token" },
+        "question": { "type": "string", "minLength": 1, "maxLength": 1024 }
+      },
+      "additionalProperties": false
+    },
+    "contextClassification": {
+      "type": "object",
+      "required": ["topLevelClass", "questionType", "scope"],
+      "properties": {
+        "topLevelClass": {
+          "enum": ["harness", "roblox-platform", "game-system", "game-entity", "project-architecture", "code-quality", "security", "performance", "testing", "debugging", "tooling", "packaging", "assets", "release", "documentation", "historical"]
+        },
+        "questionType": { "enum": ["implementation", "debugging", "review", "testing", "documentation", "research", "packaging", "security", "performance", "tooling", "release", "historical"] },
+        "scope": { "enum": ["harness", "roblox-game", "mixed"] }
+      },
+      "additionalProperties": false
+    },
+    "contextPlanRoute": {
+      "type": "object",
+      "required": ["id", "title", "required", "reason"],
+      "properties": {
+        "id": { "$ref": "#/$defs/safeId" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 256 },
+        "required": { "type": "boolean" },
+        "reason": { "type": "string", "minLength": 1, "maxLength": 512 }
+      },
+      "additionalProperties": false
+    },
+    "contextPlanEntity": {
+      "type": "object",
+      "required": ["token", "id", "entityType", "displayName", "status", "reason"],
+      "properties": {
+        "token": { "$ref": "#/$defs/token" },
+        "id": { "$ref": "#/$defs/safeId" },
+        "entityType": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 256 },
+        "status": { "const": "confirmed" },
+        "reason": { "type": "string", "minLength": 1, "maxLength": 512 }
+      },
+      "additionalProperties": false
+    },
+    "contextPlanDocument": {
+      "type": "object",
+      "required": ["token", "id", "title", "required", "reason"],
+      "properties": {
+        "token": { "$ref": "#/$defs/token" },
+        "id": { "$ref": "#/$defs/safeId" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 256 },
+        "required": { "type": "boolean" },
+        "reason": { "type": "string", "minLength": 1, "maxLength": 512 }
+      },
+      "additionalProperties": false
+    },
+    "contextPlanSection": {
+      "type": "object",
+      "required": ["documentToken", "documentId", "sectionId", "heading", "reason"],
+      "properties": {
+        "documentToken": { "$ref": "#/$defs/token" },
+        "documentId": { "$ref": "#/$defs/safeId" },
+        "sectionId": { "$ref": "#/$defs/safeId" },
+        "heading": { "type": "string", "minLength": 1, "maxLength": 256 },
+        "reason": { "type": "string", "minLength": 1, "maxLength": 512 }
+      },
+      "additionalProperties": false
+    },
+    "contextPlanSearch": {
+      "type": "object",
+      "required": ["query", "reason"],
+      "properties": {
+        "query": { "type": "string", "minLength": 1, "maxLength": 512 },
+        "reason": { "type": "string", "minLength": 1, "maxLength": 512 }
+      },
+      "additionalProperties": false
+    },
+    "contextPlanSource": {
+      "type": "object",
+      "required": ["id", "title", "verificationState", "reason"],
+      "properties": {
+        "id": { "$ref": "#/$defs/safeId" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 256 },
+        "verificationState": { "enum": ["verified", "partial", "requires_verification", "unknown"] },
+        "reason": { "type": "string", "minLength": 1, "maxLength": 512 }
+      },
+      "additionalProperties": false
+    },
+    "contextPlanConflict": {
+      "type": "object",
+      "required": ["id", "claim", "confidence", "blockingImpact", "nextVerificationAction"],
+      "properties": {
+        "id": { "$ref": "#/$defs/safeId" },
+        "claim": { "type": "string", "minLength": 1, "maxLength": 512 },
+        "confidence": { "enum": ["high", "medium", "low", "unknown"] },
+        "blockingImpact": { "enum": ["blocking", "non_blocking", "unknown"] },
+        "nextVerificationAction": { "type": "string", "minLength": 1, "maxLength": 512 }
+      },
+      "additionalProperties": false
+    },
+    "contextPlanUnknown": {
+      "type": "object",
+      "required": ["code", "message", "nextVerificationAction"],
+      "properties": {
+        "code": { "$ref": "#/$defs/contextUnknownCode" },
+        "message": { "type": "string", "minLength": 1, "maxLength": 512 },
+        "nextVerificationAction": { "type": "string", "minLength": 1, "maxLength": 512 }
+      },
+      "additionalProperties": false
+    },
+    "contextPlan": {
+      "type": "object",
+      "required": ["projectToken", "question", "classification", "routes", "entities", "documents", "sections", "codeSearches", "tests", "officialSources", "conflicts", "unknowns", "verificationState", "estimatedContextBytes", "currentCapabilities", "currentLimitations"],
+      "properties": {
+        "projectToken": { "$ref": "#/$defs/token" },
+        "question": { "type": "string", "minLength": 1, "maxLength": 1024 },
+        "classification": { "$ref": "#/$defs/contextClassification" },
+        "routes": { "type": "array", "maxItems": 8, "items": { "$ref": "#/$defs/contextPlanRoute" } },
+        "entities": { "type": "array", "maxItems": 4, "items": { "$ref": "#/$defs/contextPlanEntity" } },
+        "documents": { "type": "array", "maxItems": 8, "items": { "$ref": "#/$defs/contextPlanDocument" } },
+        "sections": { "type": "array", "maxItems": 12, "items": { "$ref": "#/$defs/contextPlanSection" } },
+        "codeSearches": { "type": "array", "maxItems": 12, "items": { "$ref": "#/$defs/contextPlanSearch" } },
+        "tests": { "type": "array", "maxItems": 12, "items": { "$ref": "#/$defs/contextPlanSearch" } },
+        "officialSources": { "type": "array", "maxItems": 5, "items": { "$ref": "#/$defs/contextPlanSource" } },
+        "conflicts": { "type": "array", "maxItems": 8, "items": { "$ref": "#/$defs/contextPlanConflict" } },
+        "unknowns": { "type": "array", "maxItems": 8, "items": { "$ref": "#/$defs/contextPlanUnknown" } },
+        "verificationState": { "enum": ["verified", "partial", "requires_verification", "unknown"] },
+        "estimatedContextBytes": { "type": "integer", "minimum": 0, "maximum": 65536 },
+        "currentCapabilities": { "type": "array", "maxItems": 16, "items": { "type": "string", "minLength": 1, "maxLength": 256 } },
+        "currentLimitations": { "type": "array", "maxItems": 16, "items": { "type": "string", "minLength": 1, "maxLength": 256 } }
+      },
+      "additionalProperties": false
+    },
+    "contextSearchParams": {
+      "type": "object",
+      "required": ["projectToken", "query"],
+      "properties": {
+        "projectToken": { "$ref": "#/$defs/token" },
+        "query": { "type": "string", "minLength": 1, "maxLength": 512 },
+        "scope": { "enum": ["all", "routes", "documents", "sections", "entities", "sources"] },
+        "limit": { "type": "integer", "minimum": 1, "maximum": 20 }
+      },
+      "additionalProperties": false
+    },
+    "contextSearchMatch": {
+      "type": "object",
+      "required": ["kind", "id", "title", "token", "reason"],
+      "properties": {
+        "kind": { "enum": ["route", "document", "section", "entity", "source"] },
+        "id": { "$ref": "#/$defs/safeId" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 256 },
+        "token": { "anyOf": [{ "$ref": "#/$defs/token" }, { "type": "null" }] },
+        "reason": { "type": "string", "minLength": 1, "maxLength": 512 }
+      },
+      "additionalProperties": false
+    },
+    "contextSearchResult": {
+      "type": "object",
+      "required": ["projectToken", "query", "matches", "truncated"],
+      "properties": {
+        "projectToken": { "$ref": "#/$defs/token" },
+        "query": { "type": "string", "minLength": 1, "maxLength": 512 },
+        "matches": { "type": "array", "maxItems": 20, "items": { "$ref": "#/$defs/contextSearchMatch" } },
+        "truncated": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    },
+    "contextDocumentGetParams": {
+      "type": "object",
+      "required": ["projectToken", "documentToken"],
+      "properties": {
+        "projectToken": { "$ref": "#/$defs/token" },
+        "documentToken": { "$ref": "#/$defs/token" },
+        "sectionId": { "$ref": "#/$defs/safeId" }
+      },
+      "additionalProperties": false
+    },
+    "contextDocumentResult": {
+      "type": "object",
+      "required": ["projectToken", "documentToken", "documentId", "title", "sectionId", "content", "contentHash", "truncated", "sanitized"],
+      "properties": {
+        "projectToken": { "$ref": "#/$defs/token" },
+        "documentToken": { "$ref": "#/$defs/token" },
+        "documentId": { "$ref": "#/$defs/safeId" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 256 },
+        "sectionId": { "anyOf": [{ "$ref": "#/$defs/safeId" }, { "type": "null" }] },
+        "content": { "type": "string", "maxLength": 4096 },
+        "contentHash": { "type": "string", "pattern": "^[a-f0-9]{64}$" },
+        "truncated": { "type": "boolean" },
+        "sanitized": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    },
+    "contextEntityGetParams": {
+      "type": "object",
+      "required": ["projectToken", "entityToken"],
+      "properties": {
+        "projectToken": { "$ref": "#/$defs/token" },
+        "entityToken": { "$ref": "#/$defs/token" }
+      },
+      "additionalProperties": false
+    },
+    "contextEntityResult": {
+      "type": "object",
+      "required": ["projectToken", "entityToken", "entityType", "id", "displayName", "aliases", "tags", "sourcePaths", "configurationPaths", "dataModelPaths", "documents", "tests", "owner", "status", "lastIndexedCommit"],
+      "properties": {
+        "projectToken": { "$ref": "#/$defs/token" },
+        "entityToken": { "$ref": "#/$defs/token" },
+        "entityType": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "id": { "$ref": "#/$defs/safeId" },
+        "displayName": { "type": "string", "minLength": 1, "maxLength": 256 },
+        "aliases": { "type": "array", "maxItems": 32, "items": { "type": "string", "minLength": 1, "maxLength": 256 } },
+        "tags": { "type": "array", "maxItems": 32, "items": { "type": "string", "minLength": 1, "maxLength": 128 } },
+        "sourcePaths": { "type": "array", "maxItems": 32, "items": { "type": "string", "minLength": 1, "maxLength": 256 } },
+        "configurationPaths": { "type": "array", "maxItems": 32, "items": { "type": "string", "minLength": 1, "maxLength": 256 } },
+        "dataModelPaths": { "type": "array", "maxItems": 32, "items": { "type": "string", "minLength": 1, "maxLength": 256 } },
+        "documents": { "type": "array", "maxItems": 16, "items": { "$ref": "#/$defs/safeId" } },
+        "tests": { "type": "array", "maxItems": 32, "items": { "type": "string", "minLength": 1, "maxLength": 256 } },
+        "owner": { "type": ["string", "null"], "maxLength": 128 },
+        "status": { "const": "confirmed" },
+        "lastIndexedCommit": { "type": ["string", "null"], "maxLength": 64 }
+      },
+      "additionalProperties": false
+    },
+    "contextSourceStatusParams": {
+      "type": "object",
+      "required": ["projectToken"],
+      "properties": {
+        "projectToken": { "$ref": "#/$defs/token" },
+        "sourceId": { "$ref": "#/$defs/safeId" },
+        "offset": { "type": "integer", "minimum": 0, "maximum": 64 },
+        "limit": { "type": "integer", "minimum": 1, "maximum": 20 }
+      },
+      "additionalProperties": false
+    },
+    "contextSourceStatus": {
+      "type": "object",
+      "required": ["id", "title", "publisher", "canonicalUrl", "verificationState", "retrievedAt", "knownLimitations"],
+      "properties": {
+        "id": { "$ref": "#/$defs/safeId" },
+        "title": { "type": "string", "minLength": 1, "maxLength": 256 },
+        "publisher": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "canonicalUrl": { "type": "string", "minLength": 1, "maxLength": 2048, "pattern": "^https://" },
+        "verificationState": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "retrievedAt": { "type": ["string", "null"], "maxLength": 64 },
+        "knownLimitations": { "type": "array", "maxItems": 16, "items": { "type": "string", "minLength": 1, "maxLength": 512 } }
+      },
+      "additionalProperties": false
+    },
+    "contextSourceStatusResult": {
+      "type": "object",
+      "required": ["projectToken", "sources", "offset", "limit", "total", "nextOffset", "cacheAvailable", "onlineAvailable"],
+      "properties": {
+        "projectToken": { "$ref": "#/$defs/token" },
+        "sources": { "type": "array", "maxItems": 20, "items": { "$ref": "#/$defs/contextSourceStatus" } },
+        "offset": { "type": "integer", "minimum": 0, "maximum": 64 },
+        "limit": { "type": "integer", "minimum": 1, "maximum": 20 },
+        "total": { "type": "integer", "minimum": 0, "maximum": 64 },
+        "nextOffset": { "type": ["integer", "null"], "minimum": 0, "maximum": 64 },
+        "cacheAvailable": { "type": "boolean" },
+        "onlineAvailable": { "const": false }
+      },
+      "additionalProperties": false
+    },
+    "jsonRpcRequest": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": ["jsonrpc", "id", "method", "params"],
+          "properties": {
+            "jsonrpc": { "const": "2.0" },
+            "id": { "$ref": "#/$defs/requestId" },
+            "method": { "const": "initialize" },
+            "params": { "$ref": "#/$defs/initializeParams" }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": ["jsonrpc", "id", "method"],
+          "properties": {
+            "jsonrpc": { "const": "2.0" },
+            "id": { "$ref": "#/$defs/requestId" },
+            "method": { "enum": ["health/get", "snapshot/get", "projects/list", "toolchain/get", "studio/list", "rojo/get", "studioMcp/get", "shutdown"] },
+            "params": { "$ref": "rbx-control-host-v1.schema.json#/$defs/emptyParams" }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": ["jsonrpc", "id", "method", "params"],
+          "properties": {
+            "jsonrpc": { "const": "2.0" },
+            "id": { "$ref": "#/$defs/requestId" },
+            "method": { "const": "project/get" },
+            "params": { "$ref": "rbx-control-host-v1.schema.json#/$defs/projectTokenParams" }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": ["jsonrpc", "id", "method", "params"],
+          "properties": {
+            "jsonrpc": { "const": "2.0" },
+            "id": { "$ref": "#/$defs/requestId" },
+            "method": { "const": "studio/get" },
+            "params": { "$ref": "rbx-control-host-v1.schema.json#/$defs/studioTokenParams" }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": ["jsonrpc", "id", "method"],
+          "properties": {
+            "jsonrpc": { "const": "2.0" },
+            "id": { "$ref": "#/$defs/requestId" },
+            "method": { "enum": ["activity/list", "refresh/start"] },
+            "params": {}
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": ["jsonrpc", "id", "method", "params"],
+          "properties": {
+            "jsonrpc": { "const": "2.0" },
+            "id": { "$ref": "#/$defs/requestId" },
+            "method": { "const": "refresh/cancel" },
+            "params": { "$ref": "rbx-control-host-v1.schema.json#/$defs/refreshCancelParams" }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": ["jsonrpc", "id", "method", "params"],
+          "properties": {
+            "jsonrpc": { "const": "2.0" },
+            "id": { "$ref": "#/$defs/requestId" },
+            "method": { "const": "context/routes" },
+            "params": { "$ref": "#/$defs/contextRoutesParams" }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": ["jsonrpc", "id", "method", "params"],
+          "properties": {
+            "jsonrpc": { "const": "2.0" },
+            "id": { "$ref": "#/$defs/requestId" },
+            "method": { "const": "context/resolve" },
+            "params": { "$ref": "#/$defs/contextResolveParams" }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": ["jsonrpc", "id", "method", "params"],
+          "properties": {
+            "jsonrpc": { "const": "2.0" },
+            "id": { "$ref": "#/$defs/requestId" },
+            "method": { "const": "context/search" },
+            "params": { "$ref": "#/$defs/contextSearchParams" }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": ["jsonrpc", "id", "method", "params"],
+          "properties": {
+            "jsonrpc": { "const": "2.0" },
+            "id": { "$ref": "#/$defs/requestId" },
+            "method": { "const": "context/document/get" },
+            "params": { "$ref": "#/$defs/contextDocumentGetParams" }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": ["jsonrpc", "id", "method", "params"],
+          "properties": {
+            "jsonrpc": { "const": "2.0" },
+            "id": { "$ref": "#/$defs/requestId" },
+            "method": { "const": "context/entity/get" },
+            "params": { "$ref": "#/$defs/contextEntityGetParams" }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": ["jsonrpc", "id", "method", "params"],
+          "properties": {
+            "jsonrpc": { "const": "2.0" },
+            "id": { "$ref": "#/$defs/requestId" },
+            "method": { "const": "context/source/status" },
+            "params": { "$ref": "#/$defs/contextSourceStatusParams" }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "jsonRpcSuccessResponse": {
+      "type": "object",
+      "required": ["jsonrpc", "id", "result"],
+      "properties": {
+        "jsonrpc": { "const": "2.0" },
+        "id": { "$ref": "#/$defs/requestId" },
+        "result": {
+          "anyOf": [
+            { "$ref": "#/$defs/initializeResult" },
+            { "$ref": "#/$defs/hostHealth" },
+            { "$ref": "#/$defs/snapshot" },
+            { "$ref": "rbx-control-host-v1.schema.json#/$defs/projectsListResult" },
+            { "$ref": "rbx-control-host-v1.schema.json#/$defs/projectSummary" },
+            { "$ref": "rbx-control-host-v1.schema.json#/$defs/toolchainSummary" },
+            { "$ref": "rbx-control-host-v1.schema.json#/$defs/studioSummary" },
+            { "$ref": "rbx-control-host-v1.schema.json#/$defs/studioSession" },
+            { "$ref": "rbx-control-host-v1.schema.json#/$defs/rojoSummary" },
+            { "$ref": "rbx-control-host-v1.schema.json#/$defs/studioMcpSummary" },
+            { "$ref": "rbx-control-host-v1.schema.json#/$defs/activityListResult" },
+            { "$ref": "rbx-control-host-v1.schema.json#/$defs/activeRefresh" },
+            { "$ref": "rbx-control-host-v1.schema.json#/$defs/refreshCancelResult" },
+            { "$ref": "rbx-control-host-v1.schema.json#/$defs/shutdownResult" },
+            { "$ref": "#/$defs/contextRoutesResult" },
+            { "$ref": "#/$defs/contextPlan" },
+            { "$ref": "#/$defs/contextSearchResult" },
+            { "$ref": "#/$defs/contextDocumentResult" },
+            { "$ref": "#/$defs/contextEntityResult" },
+            { "$ref": "#/$defs/contextSourceStatusResult" }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "jsonRpcErrorResponse": { "$ref": "rbx-control-host-v1.schema.json#/$defs/jsonRpcErrorResponse" },
+    "serverNotification": {
+      "type": "object",
+      "required": ["jsonrpc", "method", "params"],
+      "properties": {
+        "jsonrpc": { "const": "2.0" },
+        "method": { "enum": ["host/statusChanged", "snapshot/updated", "refresh/started", "refresh/progress", "refresh/completed", "activity/added", "provider/degraded", "provider/recovered"] },
+        "params": { "type": "object", "maxProperties": 128 }
+      },
+      "additionalProperties": false
+    },
+    "clientNotification": { "$ref": "rbx-control-host-v1.schema.json#/$defs/clientNotification" }
+  }
+}

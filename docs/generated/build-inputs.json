@@ -1,0 +1,113 @@
+{
+  "generatedFrom": {
+    "sourceDigest": "ae393f61c1fcf6007b85eef015fd9cbfa316b334af8fd91e0ac5d930cf2913e2",
+    "algorithm": "sha256-path-content-manifest-v1"
+  },
+  "desktop": {
+    "productName": "RBX Control",
+    "applicationFiles": [
+      "src/**/*",
+      "config/**/*",
+      "protocol/**/*",
+      "context/**/*",
+      "docs/context/**/*",
+      "docs/generated/**/*",
+      "apps/desktop/dist/**/*",
+      "assets/icon.png",
+      "assets/tray.png",
+      "assets/trayTemplate.png",
+      "assets/trayTemplate@2x.png",
+      "package.json",
+      "LICENSE",
+      "NOTICE.md",
+      "THIRD_PARTY_NOTICES.md",
+      "UPSTREAM.md",
+      "third-party-licenses/**/*",
+      "!third-party-licenses/nodejs-LICENSE"
+    ],
+    "extraResources": [
+      {
+        "from": "target/release",
+        "to": "bin",
+        "filter": [
+          "roblox-control.exe",
+          "roblox-control"
+        ]
+      }
+    ],
+    "targets": {
+      "windows": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "zip",
+          "arch": [
+            "x64"
+          ]
+        }
+      ],
+      "mac": [
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64"
+          ]
+        },
+        {
+          "target": "zip",
+          "arch": [
+            "arm64"
+          ]
+        }
+      ],
+      "linux": [
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "deb",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "acceptance": "pending"
+  },
+  "rust": {
+    "workspaceManifest": "Cargo.toml",
+    "lockfile": "Cargo.lock",
+    "crates": [
+      "crates/control-cli"
+    ],
+    "releaseBinary": "target/release/roblox-control"
+  },
+  "context": {
+    "authoredInputs": [
+      "context/*.json",
+      "docs/context/**/*.md"
+    ],
+    "generatedInputs": [
+      "context/context-sections.json",
+      "docs/generated/*.json"
+    ],
+    "checkCommand": "node scripts/generate-context.mjs --check"
+  },
+  "excludedRuntimeClasses": [
+    "credentials",
+    "authentication state",
+    "browser data",
+    "runtime databases",
+    "logs",
+    "private screenshots",
+    "portable tool archives",
+    "local project caches"
+  ]
+}

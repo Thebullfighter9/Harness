@@ -1,0 +1,466 @@
+{
+  "generatedFrom": {
+    "sourceDigest": "ae393f61c1fcf6007b85eef015fd9cbfa316b334af8fd91e0ac5d930cf2913e2",
+    "algorithm": "sha256-path-content-manifest-v1"
+  },
+  "note": "Static source inventory; a listed token is not proof that every path was exercised.",
+  "codes": [
+    {
+      "code": "RBX_ACTIVITY_CURSOR_INVALID",
+      "sourceFiles": [
+        "src/control-ipc.js",
+        "src/control-ui-controller.js"
+      ]
+    },
+    {
+      "code": "RBX_CONTEXT_INVALID_PARAMS",
+      "sourceFiles": [
+        "crates/control-cli/src/host/context/mod.rs",
+        "crates/control-cli/tests/context_contract.rs",
+        "src/control-ipc.js"
+      ]
+    },
+    {
+      "code": "RBX_CONTEXT_NOT_FOUND",
+      "sourceFiles": [
+        "crates/control-cli/src/host/context/mod.rs",
+        "src/control-ipc.js"
+      ]
+    },
+    {
+      "code": "RBX_CONTEXT_RESULT_TOO_LARGE",
+      "sourceFiles": [
+        "crates/control-cli/src/host/context/mod.rs",
+        "src/control-ipc.js",
+        "src/control-ui-controller.js"
+      ]
+    },
+    {
+      "code": "RBX_CONTEXT_TOKEN_INVALID",
+      "sourceFiles": [
+        "crates/control-cli/src/host/context/mod.rs",
+        "crates/control-cli/src/host/server.rs",
+        "crates/control-cli/tests/context_contract.rs",
+        "src/control-ipc.js"
+      ]
+    },
+    {
+      "code": "RBX_CONTEXT_UNAVAILABLE",
+      "sourceFiles": [
+        "src/control-ipc.js",
+        "src/control-ui-controller.js"
+      ]
+    },
+    {
+      "code": "RBX_CONTROL_ARGUMENT_INVALID",
+      "sourceFiles": [
+        "src/control-ipc.js"
+      ]
+    },
+    {
+      "code": "RBX_CONTROL_OPERATION_FAILED",
+      "sourceFiles": [
+        "src/control-ipc.js"
+      ]
+    },
+    {
+      "code": "RBX_CONTROL_RENDERER_BUSY",
+      "sourceFiles": [
+        "src/control-ipc.js"
+      ]
+    },
+    {
+      "code": "RBX_CONTROL_RENDERER_DENIED",
+      "sourceFiles": [
+        "src/control-ipc.js"
+      ]
+    },
+    {
+      "code": "RBX_CONTROL_RENDERER_RATE_LIMITED",
+      "sourceFiles": [
+        "src/control-ipc.js"
+      ]
+    },
+    {
+      "code": "RBX_CONTROLLER_DISPOSED",
+      "sourceFiles": [
+        "src/control-ipc.js",
+        "src/control-ui-controller.js"
+      ]
+    },
+    {
+      "code": "RBX_DESKTOP_START_FAILED",
+      "sourceFiles": [
+        "src/main.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_ALREADY_INITIALIZED",
+      "sourceFiles": [
+        "crates/control-cli/src/host/server.rs"
+      ]
+    },
+    {
+      "code": "RBX_HOST_ARGUMENT_INVALID",
+      "sourceFiles": [
+        "src/control-host-supervisor.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_BACKPRESSURE",
+      "sourceFiles": [
+        "src/control-host-supervisor.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_BUSY",
+      "sourceFiles": [
+        "src/control-ipc.js",
+        "src/control-ui-controller.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_CANCELLED",
+      "sourceFiles": [
+        "crates/control-cli/src/host/context/mod.rs",
+        "crates/control-cli/src/host/server.rs",
+        "crates/control-cli/tests/host_contract.rs"
+      ]
+    },
+    {
+      "code": "RBX_HOST_CAPABILITY_UNSUPPORTED",
+      "sourceFiles": [
+        "crates/control-cli/src/host/server.rs",
+        "crates/control-cli/tests/context_contract.rs",
+        "crates/control-cli/tests/host_contract.rs"
+      ]
+    },
+    {
+      "code": "RBX_HOST_CLIENT_INVALID",
+      "sourceFiles": [
+        "crates/control-cli/src/host/server.rs"
+      ]
+    },
+    {
+      "code": "RBX_HOST_CONFIGURATION_INVALID",
+      "sourceFiles": [
+        "src/control-host-supervisor.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_CRASHED",
+      "sourceFiles": [
+        "src/control-host-supervisor.js",
+        "src/control-ipc.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_DIAGNOSTIC_FAILED",
+      "sourceFiles": [
+        "src/control-host-supervisor.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_DUPLICATE_REQUEST_ID",
+      "sourceFiles": [
+        "crates/control-cli/src/host/server.rs",
+        "crates/control-cli/tests/host_contract.rs"
+      ]
+    },
+    {
+      "code": "RBX_HOST_EOF",
+      "sourceFiles": [
+        "src/control-host-supervisor.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_EXECUTABLE_NOT_FOUND",
+      "sourceFiles": [
+        "src/control-host-supervisor.js",
+        "src/control-ipc.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_EXECUTABLE_PATH_INVALID",
+      "sourceFiles": [
+        "src/control-host-supervisor.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_INPUT_FAILED",
+      "sourceFiles": [
+        "src/control-host-supervisor.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_INTERNAL",
+      "sourceFiles": [
+        "crates/control-cli/src/host/context/mod.rs",
+        "crates/control-cli/src/host/server.rs"
+      ]
+    },
+    {
+      "code": "RBX_HOST_INVALID_PARAMS",
+      "sourceFiles": [
+        "crates/control-cli/src/host/protocol.rs",
+        "crates/control-cli/tests/context_contract.rs"
+      ]
+    },
+    {
+      "code": "RBX_HOST_INVALID_REQUEST",
+      "sourceFiles": [
+        "crates/control-cli/src/host/protocol.rs"
+      ]
+    },
+    {
+      "code": "RBX_HOST_METHOD_DENIED",
+      "sourceFiles": [
+        "src/control-host-supervisor.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_METHOD_NOT_FOUND",
+      "sourceFiles": [
+        "crates/control-cli/src/host/server.rs",
+        "crates/control-cli/tests/context_contract.rs",
+        "crates/control-cli/tests/host_contract.rs"
+      ]
+    },
+    {
+      "code": "RBX_HOST_NOT_INITIALIZED",
+      "sourceFiles": [
+        "crates/control-cli/src/host/protocol.rs",
+        "crates/control-cli/tests/host_contract.rs",
+        "src/control-host-supervisor.js",
+        "src/control-ipc.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_OUTPUT_FAILED",
+      "sourceFiles": [
+        "src/control-host-supervisor.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_PARSE_ERROR",
+      "sourceFiles": [
+        "crates/control-cli/src/host/server.rs",
+        "crates/control-cli/tests/host_contract.rs"
+      ]
+    },
+    {
+      "code": "RBX_HOST_PROTOCOL_ERROR",
+      "sourceFiles": [
+        "src/control-host-supervisor.js",
+        "src/control-ipc.js",
+        "src/control-ui-controller.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_PROTOCOL_INCOMPATIBLE",
+      "sourceFiles": [
+        "crates/control-cli/src/host/server.rs",
+        "crates/control-cli/tests/context_contract.rs",
+        "crates/control-cli/tests/host_contract.rs",
+        "src/control-host-supervisor.js",
+        "src/control-ipc.js",
+        "src/control-ui-controller.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_PROTOCOL_SCHEMA_INVALID",
+      "sourceFiles": [
+        "src/control-host-supervisor.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_PROTOCOL_SCHEMA_UNREADABLE",
+      "sourceFiles": [
+        "src/control-host-supervisor.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_REQUEST_FAILED",
+      "sourceFiles": [
+        "src/control-host-supervisor.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_REQUEST_TOO_LARGE",
+      "sourceFiles": [
+        "crates/control-cli/src/host/server.rs",
+        "crates/control-cli/tests/host_contract.rs",
+        "src/control-host-supervisor.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_REQUIRES_STOP",
+      "sourceFiles": [
+        "src/control-host-supervisor.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_RESPONSE_TOO_LARGE",
+      "sourceFiles": [
+        "src/control-host-supervisor.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_RESTART_LIMIT",
+      "sourceFiles": [
+        "src/control-ipc.js",
+        "src/control-ui-controller.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_SHUTTING_DOWN",
+      "sourceFiles": [
+        "src/control-host-supervisor.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_SPAWN_FAILED",
+      "sourceFiles": [
+        "src/control-host-supervisor.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_START_CANCELLED",
+      "sourceFiles": [
+        "src/control-host-supervisor.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_START_FAILED",
+      "sourceFiles": [
+        "src/control-host-supervisor.js",
+        "src/main.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_STOP_FAILED",
+      "sourceFiles": [
+        "src/control-host-supervisor.js",
+        "src/main.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_STOP_TIMEOUT",
+      "sourceFiles": [
+        "src/control-host-supervisor.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_TIMEOUT",
+      "sourceFiles": [
+        "crates/control-cli/src/host/context/mod.rs",
+        "crates/control-cli/src/host/server.rs",
+        "crates/control-cli/tests/host_contract.rs",
+        "src/control-host-supervisor.js",
+        "src/control-ipc.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_TOO_MANY_REQUESTS",
+      "sourceFiles": [
+        "crates/control-cli/src/host/server.rs",
+        "crates/control-cli/tests/host_contract.rs",
+        "src/control-host-supervisor.js"
+      ]
+    },
+    {
+      "code": "RBX_HOST_UNAVAILABLE",
+      "sourceFiles": [
+        "src/control-ui-controller.js"
+      ]
+    },
+    {
+      "code": "RBX_PROJECT_TOKEN_INVALID",
+      "sourceFiles": [
+        "crates/control-cli/src/host/server.rs",
+        "src/control-ipc.js",
+        "src/control-ui-controller.js"
+      ]
+    },
+    {
+      "code": "RBX_PROJECT_UNAVAILABLE",
+      "sourceFiles": [
+        "crates/control-cli/src/host/server.rs"
+      ]
+    },
+    {
+      "code": "RBX_REFRESH_ALREADY_ACTIVE",
+      "sourceFiles": [
+        "crates/control-cli/src/host/server.rs",
+        "src/control-ipc.js",
+        "src/control-ui-controller.js"
+      ]
+    },
+    {
+      "code": "RBX_REFRESH_COOLDOWN",
+      "sourceFiles": [
+        "src/control-ipc.js",
+        "src/control-ui-controller.js"
+      ]
+    },
+    {
+      "code": "RBX_REFRESH_TOKEN_INVALID",
+      "sourceFiles": [
+        "crates/control-cli/src/host/server.rs",
+        "protocol/fixtures/rbx-control-host-v1.fixtures.json",
+        "src/control-ipc.js",
+        "src/control-ui-controller.js"
+      ]
+    },
+    {
+      "code": "RBX_RENDERER_LIMIT_REACHED",
+      "sourceFiles": [
+        "src/control-ui-controller.js"
+      ]
+    },
+    {
+      "code": "RBX_RENDERER_LISTENER_LIMIT",
+      "sourceFiles": [
+        "src/control-ui-controller.js"
+      ]
+    },
+    {
+      "code": "RBX_RENDERER_SESSION_STALE",
+      "sourceFiles": [
+        "src/control-ipc.js",
+        "src/control-ui-controller.js"
+      ]
+    },
+    {
+      "code": "RBX_ROJO_UNAVAILABLE",
+      "sourceFiles": [
+        "crates/control-cli/src/host/server.rs"
+      ]
+    },
+    {
+      "code": "RBX_STUDIO_MCP_UNAVAILABLE",
+      "sourceFiles": [
+        "crates/control-cli/src/host/server.rs"
+      ]
+    },
+    {
+      "code": "RBX_STUDIO_OWNERSHIP_UNPROVEN",
+      "sourceFiles": [
+        "crates/control-cli/src/host/server.rs"
+      ]
+    },
+    {
+      "code": "RBX_STUDIO_TOKEN_INVALID",
+      "sourceFiles": [
+        "crates/control-cli/src/host/server.rs"
+      ]
+    },
+    {
+      "code": "RBX_TOOLCHAIN_UNAVAILABLE",
+      "sourceFiles": [
+        "crates/control-cli/src/host/server.rs",
+        "protocol/fixtures/rbx-control-host-v1.fixtures.json"
+      ]
+    }
+  ]
+}

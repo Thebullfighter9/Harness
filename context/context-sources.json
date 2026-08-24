@@ -1,0 +1,270 @@
+{
+  "version": 1,
+  "cache": {
+    "pathBase": "repositoryParent",
+    "root": "KnowledgeCache/Roblox",
+    "directories": [
+      "indexes",
+      "pages",
+      "manifests",
+      "search",
+      "snapshots"
+    ],
+    "onlinePolicy": {
+      "explicitActionRequired": true,
+      "httpsOnly": true,
+      "maximumRedirects": 5,
+      "maximumResponseBytes": 2097152,
+      "connectTimeoutMs": 5000,
+      "operationTimeoutMs": 15000,
+      "noAuthentication": true,
+      "noCookies": true,
+      "preserveLastGoodOnFailure": true,
+      "markChangedForReview": true,
+      "allowedUrlPrefixes": [
+        "https://create.roblox.com/",
+        "https://github.com/Roblox/",
+        "https://luau.org/",
+        "https://github.com/luau-lang/"
+      ]
+    },
+    "offlinePolicy": {
+      "networkRequests": false,
+      "displaySnapshotDate": true,
+      "cachedDoesNotMeanCurrent": true,
+      "missingSnapshotStatus": "unavailable",
+      "staleSnapshotStatus": "needs-review"
+    }
+  },
+  "sources": [
+    {
+      "id": "roblox.creator.docs.agent-index",
+      "title": "Roblox Creator documentation agent index",
+      "publisher": "Roblox",
+      "sourceType": "creator-docs-index",
+      "topics": [
+        "creator-docs",
+        "routing"
+      ],
+      "canonicalUrl": "https://create.roblox.com/docs/llms.txt",
+      "allowedHost": "create.roblox.com",
+      "cacheClass": "indexes",
+      "retrievedAt": null,
+      "publishedOrUpdatedAt": null,
+      "etag": null,
+      "lastModified": null,
+      "sha256": null,
+      "verificationStatus": "needs-review",
+      "knownLimitations": [
+        "No repository-local cache retrieval is claimed until the explicit bounded updater succeeds.",
+        "The selected destination page or exact API member still requires focused review."
+      ],
+      "relatedApis": [],
+      "relatedRoutes": [
+        "roblox.platform",
+        "packaging.roblox"
+      ],
+      "relatedProjectFiles": []
+    },
+    {
+      "id": "roblox.engine.api.agent-index",
+      "title": "Roblox Engine API agent index",
+      "publisher": "Roblox",
+      "sourceType": "engine-api-reference",
+      "topics": [
+        "engine-api",
+        "classes",
+        "members",
+        "routing"
+      ],
+      "canonicalUrl": "https://create.roblox.com/docs/reference/engine/llms.txt",
+      "allowedHost": "create.roblox.com",
+      "cacheClass": "indexes",
+      "retrievedAt": null,
+      "publishedOrUpdatedAt": null,
+      "etag": null,
+      "lastModified": null,
+      "sha256": null,
+      "verificationStatus": "needs-review",
+      "knownLimitations": [
+        "No repository-local cache retrieval is claimed until the explicit bounded updater succeeds.",
+        "The selected destination page or exact API member still requires focused review."
+      ],
+      "relatedApis": [],
+      "relatedRoutes": [
+        "roblox.platform.engine-api"
+      ],
+      "relatedProjectFiles": []
+    },
+    {
+      "id": "roblox.open-cloud.agent-index",
+      "title": "Roblox Open Cloud agent index",
+      "publisher": "Roblox",
+      "sourceType": "open-cloud-reference",
+      "topics": [
+        "open-cloud",
+        "http-api",
+        "routing"
+      ],
+      "canonicalUrl": "https://create.roblox.com/docs/cloud/llms.txt",
+      "allowedHost": "create.roblox.com",
+      "cacheClass": "indexes",
+      "retrievedAt": null,
+      "publishedOrUpdatedAt": null,
+      "etag": null,
+      "lastModified": null,
+      "sha256": null,
+      "verificationStatus": "needs-review",
+      "knownLimitations": [
+        "No repository-local cache retrieval is claimed until the explicit bounded updater succeeds.",
+        "The selected destination page or exact API member still requires focused review."
+      ],
+      "relatedApis": [],
+      "relatedRoutes": [
+        "roblox.platform.open-cloud"
+      ],
+      "relatedProjectFiles": []
+    },
+    {
+      "id": "roblox.engine.deprecated.inventory",
+      "title": "Deprecated Roblox Engine APIs",
+      "publisher": "Roblox",
+      "sourceType": "deprecated-api-inventory",
+      "topics": [
+        "deprecations",
+        "engine-api"
+      ],
+      "canonicalUrl": "https://create.roblox.com/docs/reference/engine/deprecated.md",
+      "allowedHost": "create.roblox.com",
+      "cacheClass": "pages",
+      "retrievedAt": null,
+      "publishedOrUpdatedAt": null,
+      "etag": null,
+      "lastModified": null,
+      "sha256": null,
+      "verificationStatus": "needs-review",
+      "knownLimitations": [
+        "No repository-local cache retrieval is claimed until the explicit bounded updater succeeds.",
+        "The selected destination page or exact API member still requires focused review."
+      ],
+      "relatedApis": [],
+      "relatedRoutes": [
+        "roblox.platform.deprecations"
+      ],
+      "relatedProjectFiles": []
+    },
+    {
+      "id": "roblox.release-notes.index",
+      "title": "Roblox release notes",
+      "publisher": "Roblox",
+      "sourceType": "release-notes",
+      "topics": [
+        "release-notes",
+        "rollout"
+      ],
+      "canonicalUrl": "https://create.roblox.com/docs/release-notes",
+      "allowedHost": "create.roblox.com",
+      "cacheClass": "indexes",
+      "retrievedAt": null,
+      "publishedOrUpdatedAt": null,
+      "etag": null,
+      "lastModified": null,
+      "sha256": null,
+      "verificationStatus": "needs-review",
+      "knownLimitations": [
+        "No repository-local cache retrieval is claimed until the explicit bounded updater succeeds.",
+        "The selected destination page or exact API member still requires focused review."
+      ],
+      "relatedApis": [],
+      "relatedRoutes": [
+        "roblox.platform.release-notes"
+      ],
+      "relatedProjectFiles": []
+    },
+    {
+      "id": "roblox.creator.docs.repository",
+      "title": "Roblox creator-docs repository",
+      "publisher": "Roblox",
+      "sourceType": "official-repository",
+      "topics": [
+        "documentation-source",
+        "history"
+      ],
+      "canonicalUrl": "https://github.com/Roblox/creator-docs",
+      "allowedHost": "github.com",
+      "cacheClass": "pages",
+      "retrievedAt": null,
+      "publishedOrUpdatedAt": null,
+      "etag": null,
+      "lastModified": null,
+      "sha256": null,
+      "verificationStatus": "needs-review",
+      "knownLimitations": [
+        "No repository-local cache retrieval is claimed until the explicit bounded updater succeeds.",
+        "The selected destination page or exact API member still requires focused review."
+      ],
+      "relatedApis": [],
+      "relatedRoutes": [
+        "documentation"
+      ],
+      "relatedProjectFiles": []
+    },
+    {
+      "id": "luau.docs.home",
+      "title": "Luau documentation",
+      "publisher": "Luau",
+      "sourceType": "luau-documentation",
+      "topics": [
+        "luau",
+        "language"
+      ],
+      "canonicalUrl": "https://luau.org/",
+      "allowedHost": "luau.org",
+      "cacheClass": "pages",
+      "retrievedAt": null,
+      "publishedOrUpdatedAt": null,
+      "etag": null,
+      "lastModified": null,
+      "sha256": null,
+      "verificationStatus": "needs-review",
+      "knownLimitations": [
+        "No repository-local cache retrieval is claimed until the explicit bounded updater succeeds.",
+        "The selected destination page or exact API member still requires focused review."
+      ],
+      "relatedApis": [],
+      "relatedRoutes": [
+        "roblox.platform.luau"
+      ],
+      "relatedProjectFiles": []
+    },
+    {
+      "id": "luau.repository",
+      "title": "Official Luau repository",
+      "publisher": "Luau",
+      "sourceType": "official-repository",
+      "topics": [
+        "luau",
+        "implementation",
+        "rfc"
+      ],
+      "canonicalUrl": "https://github.com/luau-lang/luau",
+      "allowedHost": "github.com",
+      "cacheClass": "pages",
+      "retrievedAt": null,
+      "publishedOrUpdatedAt": null,
+      "etag": null,
+      "lastModified": null,
+      "sha256": null,
+      "verificationStatus": "needs-review",
+      "knownLimitations": [
+        "No repository-local cache retrieval is claimed until the explicit bounded updater succeeds.",
+        "The selected destination page or exact API member still requires focused review."
+      ],
+      "relatedApis": [],
+      "relatedRoutes": [
+        "roblox.platform.luau"
+      ],
+      "relatedProjectFiles": []
+    }
+  ]
+}

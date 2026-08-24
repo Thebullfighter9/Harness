@@ -1,0 +1,443 @@
+{
+  "protocolVersion": "1.0",
+  "protocolFingerprint": "fnv1a64:2dd35780c66d37a6",
+  "valid": {
+    "initializeRequest": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "initialize",
+      "params": {
+        "protocolVersion": "1.0",
+        "clientName": "rbx-control-desktop",
+        "clientVersion": "fixture-client",
+        "capabilities": {
+          "notifications": true,
+          "cancellation": true,
+          "required": ["notifications", "cancellation"]
+        }
+      }
+    },
+    "initializeResponse": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "result": {
+        "protocolVersion": "1.0",
+        "protocolFingerprint": "fnv1a64:2dd35780c66d37a6",
+        "serverName": "roblox-control",
+        "serverVersion": "0.1.0",
+        "sessionNonce": "ses_0000000000000001",
+        "implementedCapabilities": ["notifications", "cancellation", "read_only_observation"],
+        "limits": {
+          "requestLineBytes": 65536,
+          "responseLineBytes": 262144,
+          "notificationLineBytes": 32768,
+          "maxNestingDepth": 16,
+          "maxStringBytes": 4096,
+          "maxArrayItems": 128,
+          "maxInFlightRequests": 1,
+          "requestTimeoutMs": 5000,
+          "providerTimeoutMs": 3000,
+          "refreshTimeoutMs": 15000,
+          "activityCapacity": 200,
+          "activityPageSize": 50,
+          "maxProjects": 8,
+          "maxStudios": 16,
+          "maxWarnings": 32,
+          "stderrCaptureBytes": 65536
+        },
+        "initializedAtMs": 1700000000000
+      }
+    },
+    "healthResponse": {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "result": {
+        "availability": "ready",
+        "evidence": "verified",
+        "checkedAtMs": 1700000000010,
+        "reasonCategory": null,
+        "reason": null,
+        "status": "ready",
+        "protocolVersion": "1.0",
+        "protocolFingerprint": "fnv1a64:2dd35780c66d37a6",
+        "buildVersion": "0.1.0",
+        "uptimeMs": 10,
+        "lastSuccessfulRefreshAtMs": null,
+        "lastFailureCategory": null,
+        "refreshActive": false,
+        "shutdownPending": false
+      }
+    },
+    "snapshotResponse": {
+      "jsonrpc": "2.0",
+      "id": 3,
+      "result": {
+        "snapshotToken": "snp_0000000000000001",
+        "overall": "degraded",
+        "host": {
+          "availability": "ready",
+          "evidence": "verified",
+          "checkedAtMs": 1700000000010,
+          "reasonCategory": null,
+          "reason": null,
+          "status": "ready",
+          "protocolVersion": "1.0",
+          "protocolFingerprint": "fnv1a64:2dd35780c66d37a6",
+          "buildVersion": "0.1.0",
+          "uptimeMs": 10,
+          "lastSuccessfulRefreshAtMs": null,
+          "lastFailureCategory": null,
+          "refreshActive": false,
+          "shutdownPending": false
+        },
+        "projects": [
+          {
+            "availability": "ready",
+            "evidence": "verified",
+            "checkedAtMs": 1700000000000,
+            "reasonCategory": null,
+            "reason": null,
+            "token": "prj_0000000000000001",
+            "displayName": "Roblox Toolchain Smoke",
+            "projectType": "rojo",
+            "configurationPresent": true,
+            "sourceTreeAvailable": true,
+            "fingerprintState": "match",
+            "buildArtifactAvailable": true,
+            "validationState": "validated",
+            "developmentOnly": true
+          }
+        ],
+        "selectedProject": {
+          "availability": "ready",
+          "evidence": "verified",
+          "checkedAtMs": 1700000000000,
+          "reasonCategory": null,
+          "reason": null,
+          "token": "prj_0000000000000001",
+          "displayName": "Roblox Toolchain Smoke",
+          "projectType": "rojo",
+          "configurationPresent": true,
+          "sourceTreeAvailable": true,
+          "fingerprintState": "match",
+          "buildArtifactAvailable": true,
+          "validationState": "validated",
+          "developmentOnly": true
+        },
+        "toolchain": {
+          "availability": "unknown",
+          "evidence": "unknown",
+          "checkedAtMs": 1700000000000,
+          "reasonCategory": "observation_incomplete",
+          "reason": "Run a bounded refresh to verify the portable toolchain.",
+          "items": [
+            {
+              "availability": "unknown",
+              "evidence": "unknown",
+              "checkedAtMs": 1700000000000,
+              "reasonCategory": "observation_incomplete",
+              "reason": "Not yet inspected.",
+              "id": "rokit",
+              "displayName": "Rokit",
+              "expectedVersion": "1.2.0",
+              "observedVersion": null,
+              "hashState": "unknown",
+              "signatureState": "unknown"
+            },
+            {
+              "availability": "unknown",
+              "evidence": "unknown",
+              "checkedAtMs": 1700000000000,
+              "reasonCategory": "observation_incomplete",
+              "reason": "Not yet inspected.",
+              "id": "rojo",
+              "displayName": "Rojo",
+              "expectedVersion": "7.7.0",
+              "observedVersion": null,
+              "hashState": "unknown",
+              "signatureState": "unknown"
+            },
+            {
+              "availability": "unknown",
+              "evidence": "unknown",
+              "checkedAtMs": 1700000000000,
+              "reasonCategory": "observation_incomplete",
+              "reason": "Not yet inspected.",
+              "id": "wally",
+              "displayName": "Wally",
+              "expectedVersion": "0.3.2",
+              "observedVersion": null,
+              "hashState": "unknown",
+              "signatureState": "unknown"
+            },
+            {
+              "availability": "unknown",
+              "evidence": "unknown",
+              "checkedAtMs": 1700000000000,
+              "reasonCategory": "observation_incomplete",
+              "reason": "Not yet inspected.",
+              "id": "selene",
+              "displayName": "Selene",
+              "expectedVersion": "0.31.0",
+              "observedVersion": null,
+              "hashState": "unknown",
+              "signatureState": "unknown"
+            },
+            {
+              "availability": "unknown",
+              "evidence": "unknown",
+              "checkedAtMs": 1700000000000,
+              "reasonCategory": "observation_incomplete",
+              "reason": "Not yet inspected.",
+              "id": "stylua",
+              "displayName": "StyLua",
+              "expectedVersion": "2.5.2",
+              "observedVersion": null,
+              "hashState": "unknown",
+              "signatureState": "unknown"
+            },
+            {
+              "availability": "unknown",
+              "evidence": "unknown",
+              "checkedAtMs": 1700000000000,
+              "reasonCategory": "observation_incomplete",
+              "reason": "Not yet inspected.",
+              "id": "luau",
+              "displayName": "Luau",
+              "expectedVersion": "0.735",
+              "observedVersion": null,
+              "hashState": "unknown",
+              "signatureState": "unknown"
+            }
+          ]
+        },
+        "studio": {
+          "availability": "unknown",
+          "evidence": "unknown",
+          "checkedAtMs": 1700000000000,
+          "reasonCategory": "observation_incomplete",
+          "reason": "Run a bounded refresh to observe Studio sessions.",
+          "sessions": [],
+          "selected": null
+        },
+        "rojo": {
+          "availability": "unknown",
+          "evidence": "unknown",
+          "checkedAtMs": 1700000000000,
+          "reasonCategory": "observation_incomplete",
+          "reason": "Run a bounded refresh to observe Rojo.",
+          "expectedVersion": "7.7.0",
+          "observedVersion": null,
+          "processPresent": false,
+          "projectMatch": "unknown",
+          "listenerState": "unknown",
+          "pluginConnection": "unknown",
+          "endpointClass": "unknown"
+        },
+        "studioMcp": {
+          "availability": "unknown",
+          "evidence": "unknown",
+          "checkedAtMs": 1700000000000,
+          "reasonCategory": "observation_incomplete",
+          "reason": "Run a bounded refresh to observe built-in Studio MCP.",
+          "executableVerification": "unknown",
+          "processPresent": false,
+          "clientConnected": "unknown",
+          "selectedStudioMatch": "unknown",
+          "toolInventoryCount": null,
+          "readOnlyProbeAvailability": "unknown",
+          "lastProbe": "not_run"
+        },
+        "warnings": [
+          {
+            "code": "RBX_TOOLCHAIN_UNAVAILABLE",
+            "message": "Run a bounded refresh to verify the portable toolchain.",
+            "evidence": "unknown"
+          }
+        ],
+        "activity": {
+          "retainedCount": 1,
+          "capacity": 200,
+          "lastEventAtMs": 1700000000000
+        },
+        "activeRefresh": null,
+        "lastRefresh": null,
+        "timestamps": {
+          "capturedAtMs": 1700000000000,
+          "dataAgeMs": 10
+        },
+        "providerTimedOut": false
+      }
+    },
+    "projectsListResponse": {
+      "jsonrpc": "2.0",
+      "id": 4,
+      "result": {
+        "projects": [],
+        "selectedProjectToken": null
+      }
+    },
+    "activityListResponse": {
+      "jsonrpc": "2.0",
+      "id": 5,
+      "result": {
+        "events": [
+          {
+            "token": "evt_0000000000000001",
+            "timestampMs": 1700000000000,
+            "category": "host",
+            "severity": "info",
+            "message": "Roblox control service started in read-only mode.",
+            "projectToken": null,
+            "studioToken": null
+          }
+        ],
+        "offset": 0,
+        "limit": 50,
+        "total": 1,
+        "nextOffset": null
+      }
+    },
+    "refreshStartResponse": {
+      "jsonrpc": "2.0",
+      "id": 6,
+      "result": {
+        "operationToken": "op_0000000000000001",
+        "state": "Queued",
+        "startedAtMs": 1700000000100,
+        "deadlineAtMs": 1700000015100
+      }
+    },
+    "refreshCancelResponse": {
+      "jsonrpc": "2.0",
+      "id": 7,
+      "result": {
+        "operationToken": "op_0000000000000001",
+        "state": "Cancelling",
+        "cancellationRequested": true
+      }
+    },
+    "shutdownResponse": {
+      "jsonrpc": "2.0",
+      "id": 8,
+      "result": { "accepted": true }
+    },
+    "refreshStartedNotification": {
+      "jsonrpc": "2.0",
+      "method": "refresh/started",
+      "params": {
+        "sessionNonce": "ses_0000000000000001",
+        "sequence": 1,
+        "atMs": 1700000000101,
+        "operationToken": "op_0000000000000001",
+        "state": "Acquiring",
+        "startedAtMs": 1700000000100,
+        "deadlineAtMs": 1700000015100
+      }
+    },
+    "refreshProgressNotification": {
+      "jsonrpc": "2.0",
+      "method": "refresh/progress",
+      "params": {
+        "sessionNonce": "ses_0000000000000001",
+        "sequence": 2,
+        "atMs": 1700000000102,
+        "operationToken": "op_0000000000000001",
+        "state": "Running",
+        "provider": "project",
+        "availability": "ready",
+        "completedProviders": 1,
+        "totalProviders": 5
+      }
+    },
+    "refreshCompletedNotification": {
+      "jsonrpc": "2.0",
+      "method": "refresh/completed",
+      "params": {
+        "sessionNonce": "ses_0000000000000001",
+        "sequence": 3,
+        "atMs": 1700000000110,
+        "operationToken": "op_0000000000000001",
+        "state": "Completed",
+        "outcome": "Cancelled",
+        "startedAtMs": 1700000000100,
+        "deadlineAtMs": 1700000015100,
+        "completedAtMs": 1700000000110
+      }
+    },
+    "errorResponse": {
+      "jsonrpc": "2.0",
+      "id": 9,
+      "error": {
+        "code": -32013,
+        "message": "The refresh token is not active in this host session.",
+        "data": {
+          "code": "RBX_REFRESH_TOKEN_INVALID",
+          "category": "identity",
+          "retryable": false,
+          "operationToken": null
+        }
+      }
+    }
+  },
+  "invalid": {
+    "incompatibleInitializeRequest": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "initialize",
+      "params": {
+        "protocolVersion": "2.0",
+        "clientName": "rbx-control-desktop",
+        "clientVersion": "fixture-client",
+        "capabilities": { "notifications": true, "cancellation": true, "required": [] }
+      }
+    },
+    "unsupportedCapabilityRequest": {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "method": "initialize",
+      "params": {
+        "protocolVersion": "1.0",
+        "clientName": "rbx-control-desktop",
+        "clientVersion": "fixture-client",
+        "capabilities": { "notifications": true, "cancellation": true, "required": ["filesystem"] }
+      }
+    },
+    "zeroRequestId": {
+      "jsonrpc": "2.0",
+      "id": 0,
+      "method": "health/get"
+    },
+    "lowercaseRefreshStateResponse": {
+      "jsonrpc": "2.0",
+      "id": 6,
+      "result": {
+        "operationToken": "op_0000000000000001",
+        "state": "queued",
+        "startedAtMs": 1700000000100,
+        "deadlineAtMs": 1700000015100
+      }
+    },
+    "lowercaseRefreshOutcomeNotification": {
+      "jsonrpc": "2.0",
+      "method": "refresh/completed",
+      "params": {
+        "sessionNonce": "ses_0000000000000001",
+        "sequence": 3,
+        "atMs": 1700000000110,
+        "operationToken": "op_0000000000000001",
+        "state": "Completed",
+        "outcome": "cancelled",
+        "startedAtMs": 1700000000100,
+        "deadlineAtMs": 1700000015100,
+        "completedAtMs": 1700000000110
+      }
+    },
+    "unsafeProjectTokenRequest": {
+      "jsonrpc": "2.0",
+      "id": 10,
+      "method": "project/get",
+      "params": { "projectToken": "not-an-opaque-token" }
+    }
+  }
+}

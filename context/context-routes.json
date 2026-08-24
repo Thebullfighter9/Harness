@@ -1,0 +1,7171 @@
+{
+  "version": 1,
+  "limits": {
+    "maxQuestionBytes": 1024,
+    "maxSelectedRoutes": 8,
+    "maxSelectedEntities": 4,
+    "maxSelectedDocuments": 8,
+    "maxSelectedSections": 12,
+    "codeSearchResults": 12,
+    "testSearchResults": 12,
+    "officialSourceExcerpts": 5,
+    "maxConflicts": 8,
+    "maxUnknowns": 8,
+    "maxPlanBytes": 65536,
+    "routerDocuments": 1,
+    "sourceOfTruthDocuments": 1,
+    "requiredDomainDocuments": 3,
+    "entityDocuments": 2,
+    "optionalProjectDocuments": 2
+  },
+  "routes": [
+    {
+      "id": "assets.general",
+      "title": "Asset Handling",
+      "aliases": [],
+      "keywords": [
+        "asset workflow",
+        "asset permissions"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "assets",
+      "requiredDocuments": [
+        "context.packaging"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.packaging#assets.general"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [],
+      "testSearchHints": [],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "code-quality.general",
+      "title": "Code Quality",
+      "aliases": [],
+      "keywords": [
+        "code quality",
+        "maintainability"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "code-quality",
+      "requiredDocuments": [
+        "context.implementation-invariants"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.implementation-invariants#code-quality.general"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [],
+      "testSearchHints": [],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "debugging.root-cause",
+      "title": "Root-Cause Debugging",
+      "aliases": [],
+      "keywords": [
+        "diagnose",
+        "why is",
+        "debug"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "debugging",
+      "requiredDocuments": [
+        "context.loading-policy"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.loading-policy#debugging.root-cause"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [],
+      "testSearchHints": [],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "documentation.context-system",
+      "title": "Context Documentation",
+      "aliases": [],
+      "keywords": [
+        "context documents",
+        "documentation routing"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "documentation",
+      "requiredDocuments": [
+        "context.router"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.router#documentation.context-system"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [],
+      "testSearchHints": [],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game-entity.exact",
+      "title": "Exact Game Entity",
+      "aliases": [
+        "specific game entity",
+        "exact entity"
+      ],
+      "keywords": [
+        "specific vehicle",
+        "specific weapon",
+        "exact entity"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-entity",
+      "requiredDocuments": [
+        "context.entity"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.entity#game-entity.exact"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "stable entity id",
+        "entity alias"
+      ],
+      "testSearchHints": [
+        "entity"
+      ],
+      "entityTypes": [
+        "vehicle",
+        "weapon",
+        "ability",
+        "item",
+        "npc",
+        "enemy",
+        "boss",
+        "quest",
+        "map",
+        "zone",
+        "shop",
+        "currency",
+        "game-mode",
+        "ui-screen",
+        "service",
+        "controller",
+        "module",
+        "remote",
+        "data-schema"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.abilities",
+      "title": "Game Abilities",
+      "aliases": [],
+      "keywords": [
+        "abilities"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.abilities"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "abilities"
+      ],
+      "testSearchHints": [
+        "abilities.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.admin",
+      "title": "Game Admin",
+      "aliases": [],
+      "keywords": [
+        "admin"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.admin"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "admin"
+      ],
+      "testSearchHints": [
+        "admin.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.analytics",
+      "title": "Game Analytics",
+      "aliases": [],
+      "keywords": [
+        "analytics"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.analytics"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "analytics"
+      ],
+      "testSearchHints": [
+        "analytics.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.animation",
+      "title": "Game Animation",
+      "aliases": [
+        "game animation"
+      ],
+      "keywords": [
+        "game animation"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.animation"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "animation"
+      ],
+      "testSearchHints": [
+        "animation.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.audio",
+      "title": "Game Audio",
+      "aliases": [],
+      "keywords": [
+        "audio"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.audio"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "audio"
+      ],
+      "testSearchHints": [
+        "audio.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.building",
+      "title": "Game Building",
+      "aliases": [],
+      "keywords": [
+        "building"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.building"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "building"
+      ],
+      "testSearchHints": [
+        "building.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.camera",
+      "title": "Game Camera",
+      "aliases": [],
+      "keywords": [
+        "camera"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.camera"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "camera"
+      ],
+      "testSearchHints": [
+        "camera.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.character",
+      "title": "Game Character",
+      "aliases": [
+        "game character"
+      ],
+      "keywords": [
+        "game character"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.character"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "character"
+      ],
+      "testSearchHints": [
+        "character.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat",
+      "title": "Game Combat",
+      "aliases": [
+        "combat system"
+      ],
+      "keywords": [
+        "combat system"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat"
+      ],
+      "testSearchHints": [
+        "combat.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.abilities",
+      "title": "Combat Abilities",
+      "aliases": [],
+      "keywords": [
+        "combat abilities"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.abilities"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "abilities"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.animation",
+      "title": "Combat Animation",
+      "aliases": [],
+      "keywords": [
+        "combat animation"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.animation"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "animation"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.anti-abuse",
+      "title": "Combat Anti Abuse",
+      "aliases": [],
+      "keywords": [
+        "client abuse",
+        "combat anti abuse"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.anti-abuse"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "anti abuse"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [
+        "client-server",
+        "remotes",
+        "security",
+        "engine-api"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.architecture",
+      "title": "Combat Architecture",
+      "aliases": [],
+      "keywords": [
+        "combat architecture"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.architecture"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "architecture"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.blocking",
+      "title": "Combat Blocking",
+      "aliases": [],
+      "keywords": [
+        "blocking and parrying",
+        "combat blocking"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.blocking"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "blocking"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.camera",
+      "title": "Combat Camera",
+      "aliases": [],
+      "keywords": [
+        "combat camera"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.camera"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "camera"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.combos",
+      "title": "Combat Combos",
+      "aliases": [],
+      "keywords": [
+        "combat combo"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.combos"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "combos"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.cooldowns",
+      "title": "Combat Cooldowns",
+      "aliases": [],
+      "keywords": [
+        "combat cooldown"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.cooldowns"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "cooldowns"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.damage",
+      "title": "Combat Damage",
+      "aliases": [],
+      "keywords": [
+        "combat damage"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.damage"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "damage"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.effects",
+      "title": "Combat Effects",
+      "aliases": [],
+      "keywords": [
+        "combat effects"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.effects"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "effects"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.health",
+      "title": "Combat Health",
+      "aliases": [],
+      "keywords": [
+        "combat health"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.health"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "health"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.hit-detection",
+      "title": "Combat Hit Detection",
+      "aliases": [],
+      "keywords": [
+        "melee hit detection",
+        "hit detection"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.hit-detection"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "hit detection"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [
+        "client-server",
+        "remotes",
+        "security",
+        "engine-api"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.hitboxes",
+      "title": "Combat Hitboxes",
+      "aliases": [],
+      "keywords": [
+        "combat hitbox"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.hitboxes"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "hitboxes"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.kill-credit",
+      "title": "Combat Kill Credit",
+      "aliases": [],
+      "keywords": [
+        "kill credit"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.kill-credit"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "kill credit"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.melee",
+      "title": "Combat Melee",
+      "aliases": [],
+      "keywords": [
+        "melee hit detection",
+        "melee combat"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.melee"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "melee"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.networking",
+      "title": "Combat Networking",
+      "aliases": [],
+      "keywords": [
+        "projectile replication",
+        "combat networking"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.networking"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "networking"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [
+        "client-server",
+        "remotes",
+        "security",
+        "engine-api"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.parrying",
+      "title": "Combat Parrying",
+      "aliases": [],
+      "keywords": [
+        "blocking and parrying",
+        "parrying"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.parrying"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "parrying"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.performance",
+      "title": "Combat Performance",
+      "aliases": [],
+      "keywords": [
+        "combat performance"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.performance"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "performance"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.projectiles",
+      "title": "Combat Projectiles",
+      "aliases": [],
+      "keywords": [
+        "projectile replication",
+        "combat projectiles"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.projectiles"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "projectiles"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.ranged",
+      "title": "Combat Ranged",
+      "aliases": [],
+      "keywords": [
+        "ranged combat"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.ranged"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "ranged"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.raycasting",
+      "title": "Combat Raycasting",
+      "aliases": [],
+      "keywords": [
+        "combat raycasting"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.raycasting"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "raycasting"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [
+        "client-server",
+        "remotes",
+        "security",
+        "engine-api"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.rewards",
+      "title": "Combat Rewards",
+      "aliases": [],
+      "keywords": [
+        "combat rewards",
+        "rewards protected from client abuse"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.rewards"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "rewards"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.server-authority",
+      "title": "Combat Server Authority",
+      "aliases": [],
+      "keywords": [
+        "combat server authority",
+        "combat rewards protected",
+        "client abuse"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.server-authority"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "server authority"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [
+        "client-server",
+        "remotes",
+        "security",
+        "engine-api"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.status-effects",
+      "title": "Combat Status Effects",
+      "aliases": [],
+      "keywords": [
+        "combat status effects"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.status-effects"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "status effects"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.team-rules",
+      "title": "Combat Team Rules",
+      "aliases": [],
+      "keywords": [
+        "combat team rules"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.team-rules"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "team rules"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.combat.testing",
+      "title": "Combat Testing",
+      "aliases": [],
+      "keywords": [
+        "combat testing",
+        "hit detection validated"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.combat.testing"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "combat",
+        "testing"
+      ],
+      "testSearchHints": [
+        "combat",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon",
+        "ability"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.economy",
+      "title": "Game Economy",
+      "aliases": [],
+      "keywords": [
+        "economy"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.economy"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "economy"
+      ],
+      "testSearchHints": [
+        "economy.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.enemy-ai",
+      "title": "Game Enemy Ai",
+      "aliases": [],
+      "keywords": [
+        "enemy ai"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.enemy-ai"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "enemy ai"
+      ],
+      "testSearchHints": [
+        "enemy-ai.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.equipment",
+      "title": "Game Equipment",
+      "aliases": [],
+      "keywords": [
+        "equipment"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.equipment"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "equipment"
+      ],
+      "testSearchHints": [
+        "equipment.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.input",
+      "title": "Game Input",
+      "aliases": [
+        "game input"
+      ],
+      "keywords": [
+        "game input"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.input"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "input"
+      ],
+      "testSearchHints": [
+        "input.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.interactions",
+      "title": "Game Interactions",
+      "aliases": [],
+      "keywords": [
+        "interactions"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.interactions"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "interactions"
+      ],
+      "testSearchHints": [
+        "interactions.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.inventory",
+      "title": "Game Inventory",
+      "aliases": [],
+      "keywords": [
+        "inventory"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.inventory"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "inventory"
+      ],
+      "testSearchHints": [
+        "inventory.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.items",
+      "title": "Game Items",
+      "aliases": [],
+      "keywords": [
+        "items"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.items"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "items"
+      ],
+      "testSearchHints": [
+        "items.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.lobby",
+      "title": "Game Lobby",
+      "aliases": [],
+      "keywords": [
+        "lobby"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.lobby"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "lobby"
+      ],
+      "testSearchHints": [
+        "lobby.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.match",
+      "title": "Game Match",
+      "aliases": [],
+      "keywords": [
+        "match"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.match"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "match"
+      ],
+      "testSearchHints": [
+        "match.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.matchmaking",
+      "title": "Game Matchmaking",
+      "aliases": [],
+      "keywords": [
+        "matchmaking"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.matchmaking"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "matchmaking"
+      ],
+      "testSearchHints": [
+        "matchmaking.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.movement",
+      "title": "Game Movement",
+      "aliases": [],
+      "keywords": [
+        "movement"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.movement"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "movement"
+      ],
+      "testSearchHints": [
+        "movement.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.npc",
+      "title": "Game Npc",
+      "aliases": [],
+      "keywords": [
+        "npc"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.npc"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "npc"
+      ],
+      "testSearchHints": [
+        "npc.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.progression",
+      "title": "Game Progression",
+      "aliases": [],
+      "keywords": [
+        "progression"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.progression"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "progression"
+      ],
+      "testSearchHints": [
+        "progression.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.quests",
+      "title": "Game Quests",
+      "aliases": [],
+      "keywords": [
+        "quests"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.quests"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "quests"
+      ],
+      "testSearchHints": [
+        "quests.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.rewards",
+      "title": "Game Rewards",
+      "aliases": [],
+      "keywords": [
+        "rewards"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.rewards"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "rewards"
+      ],
+      "testSearchHints": [
+        "rewards.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.round",
+      "title": "Game Round",
+      "aliases": [],
+      "keywords": [
+        "round"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.round"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "round"
+      ],
+      "testSearchHints": [
+        "round.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.shops",
+      "title": "Game Shops",
+      "aliases": [],
+      "keywords": [
+        "shops"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.shops"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "shops"
+      ],
+      "testSearchHints": [
+        "shops.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.status-effects",
+      "title": "Game Status Effects",
+      "aliases": [],
+      "keywords": [
+        "status effects"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.status-effects"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "status effects"
+      ],
+      "testSearchHints": [
+        "status-effects.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.ui",
+      "title": "Game Ui",
+      "aliases": [],
+      "keywords": [
+        "ui"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.ui"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "ui"
+      ],
+      "testSearchHints": [
+        "ui.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles",
+      "title": "Game Vehicles",
+      "aliases": [
+        "vehicle system",
+        "cars"
+      ],
+      "keywords": [
+        "vehicle system",
+        "car system"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicles"
+      ],
+      "testSearchHints": [
+        "vehicles.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.architecture",
+      "title": "Vehicle Architecture",
+      "aliases": [],
+      "keywords": [
+        "specific vehicle",
+        "one specific vehicle",
+        "vehicle architecture"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.architecture"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "architecture"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.audio",
+      "title": "Vehicle Audio",
+      "aliases": [],
+      "keywords": [
+        "vehicle audio"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.audio"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "audio"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.axles",
+      "title": "Vehicle Axles",
+      "aliases": [],
+      "keywords": [
+        "vehicle axles"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.axles"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "axles"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.body",
+      "title": "Vehicle Body",
+      "aliases": [],
+      "keywords": [
+        "vehicle body"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.body"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "body"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.brakes",
+      "title": "Vehicle Brakes",
+      "aliases": [],
+      "keywords": [
+        "vehicle brakes"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.brakes"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "brakes"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.camera",
+      "title": "Vehicle Camera",
+      "aliases": [],
+      "keywords": [
+        "vehicle camera"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.camera"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "camera"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.chassis",
+      "title": "Vehicle Chassis",
+      "aliases": [],
+      "keywords": [
+        "vehicle chassis"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.chassis"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "chassis"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.customization",
+      "title": "Vehicle Customization",
+      "aliases": [],
+      "keywords": [
+        "vehicle customization"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.customization"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "customization"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.damage",
+      "title": "Vehicle Damage",
+      "aliases": [],
+      "keywords": [
+        "vehicle damage"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.damage"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "damage"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.despawn",
+      "title": "Vehicle Despawn",
+      "aliases": [],
+      "keywords": [
+        "vehicle despawn"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.despawn"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "despawn"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.differential",
+      "title": "Vehicle Differential",
+      "aliases": [],
+      "keywords": [
+        "vehicle differential"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.differential"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "differential"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.drivetrain",
+      "title": "Vehicle Drivetrain",
+      "aliases": [],
+      "keywords": [
+        "vehicle drivetrain"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.drivetrain"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "drivetrain"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.effects",
+      "title": "Vehicle Effects",
+      "aliases": [],
+      "keywords": [
+        "vehicle effects"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.effects"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "effects"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.engine",
+      "title": "Vehicle Engine",
+      "aliases": [],
+      "keywords": [
+        "vehicle engine"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.engine"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "engine"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.fuel",
+      "title": "Vehicle Fuel",
+      "aliases": [],
+      "keywords": [
+        "vehicle fuel"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.fuel"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "fuel"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.gamepad-input",
+      "title": "Vehicle Gamepad Input",
+      "aliases": [],
+      "keywords": [
+        "vehicle gamepad"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.gamepad-input"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "gamepad input"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.handbrake",
+      "title": "Vehicle Handbrake",
+      "aliases": [],
+      "keywords": [
+        "handbrake"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.handbrake"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "handbrake"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.input",
+      "title": "Vehicle Input",
+      "aliases": [],
+      "keywords": [
+        "vehicle input"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.input"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "input"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.mobile-input",
+      "title": "Vehicle Mobile Input",
+      "aliases": [],
+      "keywords": [
+        "mobile input control a vehicle",
+        "mobile input",
+        "touch vehicle"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.mobile-input"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "mobile input"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.motor",
+      "title": "Vehicle Motor",
+      "aliases": [],
+      "keywords": [
+        "vehicle motor"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.motor"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "motor"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.network-ownership",
+      "title": "Vehicle Network Ownership",
+      "aliases": [],
+      "keywords": [
+        "network ownership work for a specific car",
+        "specific car",
+        "vehicle network ownership"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.network-ownership"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "network ownership"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [
+        "physics",
+        "network-ownership",
+        "performance"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.paint",
+      "title": "Vehicle Paint",
+      "aliases": [],
+      "keywords": [
+        "vehicle paint"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.paint"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "paint"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.performance",
+      "title": "Vehicle Performance",
+      "aliases": [],
+      "keywords": [
+        "vehicle performance"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.performance"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "performance"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [
+        "physics",
+        "network-ownership",
+        "performance"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.persistence",
+      "title": "Vehicle Persistence",
+      "aliases": [],
+      "keywords": [
+        "vehicle persistence"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.persistence"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "persistence"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.physics",
+      "title": "Vehicle Physics",
+      "aliases": [],
+      "keywords": [
+        "suspension bouncing",
+        "vehicle physics"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.physics"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "physics"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [
+        "physics",
+        "network-ownership",
+        "performance"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.repair",
+      "title": "Vehicle Repair",
+      "aliases": [],
+      "keywords": [
+        "vehicle repair"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.repair"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "repair"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.replication",
+      "title": "Vehicle Replication",
+      "aliases": [],
+      "keywords": [
+        "vehicle replication"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.replication"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "replication"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [
+        "physics",
+        "network-ownership",
+        "performance"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.seats",
+      "title": "Vehicle Seats",
+      "aliases": [],
+      "keywords": [
+        "vehicle seats"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.seats"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "seats"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.shop",
+      "title": "Vehicle Shop",
+      "aliases": [],
+      "keywords": [
+        "vehicle shop"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.shop"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "shop"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.spawn",
+      "title": "Vehicle Spawn",
+      "aliases": [],
+      "keywords": [
+        "vehicle spawn"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.spawn"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "spawn"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.spring-damper",
+      "title": "Vehicle Spring Damper",
+      "aliases": [],
+      "keywords": [
+        "suspension bouncing",
+        "bouncing",
+        "spring damper",
+        "damping"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.spring-damper"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "spring damper"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.steering",
+      "title": "Vehicle Steering",
+      "aliases": [],
+      "keywords": [
+        "vehicle steering"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.steering"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "steering"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.suspension",
+      "title": "Vehicle Suspension",
+      "aliases": [],
+      "keywords": [
+        "rear suspension",
+        "vehicle suspension"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.suspension"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "suspension"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.testing",
+      "title": "Vehicle Testing",
+      "aliases": [],
+      "keywords": [
+        "vehicle testing"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.testing"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "testing"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.tires",
+      "title": "Vehicle Tires",
+      "aliases": [],
+      "keywords": [
+        "vehicle tires"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.tires"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "tires"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.traction",
+      "title": "Vehicle Traction",
+      "aliases": [],
+      "keywords": [
+        "vehicle traction"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.traction"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "traction"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.transmission",
+      "title": "Vehicle Transmission",
+      "aliases": [],
+      "keywords": [
+        "vehicle transmission",
+        "transmission structured"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.transmission"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "transmission"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.upgrades",
+      "title": "Vehicle Upgrades",
+      "aliases": [],
+      "keywords": [
+        "vehicle upgrades"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.upgrades"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "upgrades"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.vehicles.wheels",
+      "title": "Vehicle Wheels",
+      "aliases": [],
+      "keywords": [
+        "vehicle wheels"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.vehicles.wheels"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "vehicle",
+        "wheels"
+      ],
+      "testSearchHints": [
+        "vehicle",
+        "*.spec.luau"
+      ],
+      "entityTypes": [
+        "vehicle"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.weapons",
+      "title": "Game Weapons",
+      "aliases": [
+        "weapon system"
+      ],
+      "keywords": [
+        "specific weapon",
+        "one specific weapon",
+        "weapon system",
+        "weapon"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.weapons"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "weapons"
+      ],
+      "testSearchHints": [
+        "weapons.spec.luau"
+      ],
+      "entityTypes": [
+        "weapon"
+      ],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "game.world",
+      "title": "Game World",
+      "aliases": [],
+      "keywords": [
+        "world"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "game-system",
+      "requiredDocuments": [
+        "context.game-system"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.game-system#game.world"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "world"
+      ],
+      "testSearchHints": [
+        "world.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "harness.assets",
+      "title": "Harness Assets",
+      "aliases": [
+        "desktop assets"
+      ],
+      "keywords": [
+        "desktop assets"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "harness",
+      "requiredDocuments": [
+        "context.current-architecture"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.current-architecture#harness.assets"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "assets"
+      ],
+      "testSearchHints": [],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "harness.codex-app-server",
+      "title": "Codex App Server",
+      "aliases": [
+        "codex inspection"
+      ],
+      "keywords": [
+        "codex app server",
+        "codex inspection"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "harness",
+      "requiredDocuments": [
+        "context.current-architecture"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.current-architecture#harness.codex-app-server"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "src/codex-app-server.js"
+      ],
+      "testSearchHints": [
+        "test/codex-app-server.test.js"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "harness.control-mcp",
+      "title": "RBX Control MCP",
+      "aliases": [
+        "control mcp"
+      ],
+      "keywords": [
+        "control mcp"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "harness",
+      "requiredDocuments": [
+        "context.current-architecture"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.current-architecture#harness.control-mcp"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [],
+      "testSearchHints": [],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "harness.diagnostics",
+      "title": "Diagnostics",
+      "aliases": [
+        "activity evidence"
+      ],
+      "keywords": [
+        "diagnostics",
+        "activity evidence"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "harness",
+      "requiredDocuments": [
+        "context.current-architecture"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.current-architecture#harness.diagnostics"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "crates/control-cli/src/host/activity.rs"
+      ],
+      "testSearchHints": [
+        "crates/control-cli/tests/host_contract.rs"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "harness.electron-main",
+      "title": "Electron Main",
+      "aliases": [
+        "electron main",
+        "main process"
+      ],
+      "keywords": [
+        "electron main",
+        "electron owner"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "harness",
+      "requiredDocuments": [
+        "context.current-architecture"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.current-architecture#harness.electron-main"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "src/main.js"
+      ],
+      "testSearchHints": [],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "harness.host-protocol",
+      "title": "Host Protocol",
+      "aliases": [
+        "current host protocol",
+        "host protocol"
+      ],
+      "keywords": [
+        "current host protocol",
+        "host protocol support",
+        "protocol support"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "harness",
+      "requiredDocuments": [
+        "context.current-architecture"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.current-architecture#harness.host-protocol"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "protocol",
+        "crates/control-cli/src/host/protocol.rs"
+      ],
+      "testSearchHints": [
+        "test/control-host-fixtures.test.js",
+        "crates/control-cli/tests/host_contract.rs"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "harness.host-state",
+      "title": "Host State",
+      "aliases": [
+        "host snapshot",
+        "state model"
+      ],
+      "keywords": [
+        "host state",
+        "host snapshot"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "harness",
+      "requiredDocuments": [
+        "context.current-architecture"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.current-architecture#harness.host-state"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "crates/control-cli/src/host/model.rs"
+      ],
+      "testSearchHints": [
+        "crates/control-cli/tests/host_contract.rs"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "harness.ipc",
+      "title": "IPC Boundary",
+      "aliases": [
+        "electron ipc",
+        "ipc handlers"
+      ],
+      "keywords": [
+        "ipc boundary",
+        "ipc handler"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "harness",
+      "requiredDocuments": [
+        "context.current-architecture"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.current-architecture#harness.ipc"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "src/control-ipc.js",
+        "src/codex-ipc.js"
+      ],
+      "testSearchHints": [
+        "test/control-ipc.test.js",
+        "test/codex-ipc.test.js"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "harness.packaging",
+      "title": "Harness Packaging",
+      "aliases": [
+        "electron packaging"
+      ],
+      "keywords": [
+        "harness packaging"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "harness",
+      "requiredDocuments": [
+        "context.current-architecture"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.current-architecture#harness.packaging"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "package.json",
+        "scripts/package-win.ps1"
+      ],
+      "testSearchHints": [],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "harness.plugin-system",
+      "title": "Plugin System",
+      "aliases": [
+        "plugins"
+      ],
+      "keywords": [
+        "plugin system"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "harness",
+      "requiredDocuments": [
+        "context.current-architecture"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.current-architecture#harness.plugin-system"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "src"
+      ],
+      "testSearchHints": [],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "harness.preload",
+      "title": "Preload Boundary",
+      "aliases": [
+        "preload security",
+        "context bridge"
+      ],
+      "keywords": [
+        "preload security boundary",
+        "preload"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "harness",
+      "requiredDocuments": [
+        "context.current-architecture"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.current-architecture#harness.preload"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "src/preload.cjs",
+        "src/control-preload-api.cjs",
+        "src/codex-preload-api.cjs"
+      ],
+      "testSearchHints": [
+        "test/control-preload.test.js",
+        "test/codex-preload.test.js"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "harness.process-supervision",
+      "title": "Process Supervision",
+      "aliases": [
+        "host child owner",
+        "child process owner"
+      ],
+      "keywords": [
+        "component owns the host child",
+        "owns the host child",
+        "host child"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "harness",
+      "requiredDocuments": [
+        "context.current-architecture"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.current-architecture#harness.process-supervision"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "src/control-host-supervisor.js",
+        "crates/control-cli/src/bounded_process.rs"
+      ],
+      "testSearchHints": [
+        "test/control-host-supervisor.test.js"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "harness.project-index",
+      "title": "Project Index",
+      "aliases": [
+        "project registry"
+      ],
+      "keywords": [
+        "project registry",
+        "project index"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "harness",
+      "requiredDocuments": [
+        "context.current-architecture"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.current-architecture#harness.project-index"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "config/rbx-control-projects.json",
+        "crates/control-cli/src/host/providers.rs"
+      ],
+      "testSearchHints": [
+        "crates/control-cli/tests/host_contract.rs"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "harness.recovery",
+      "title": "Recovery",
+      "aliases": [
+        "cleanup",
+        "rollback"
+      ],
+      "keywords": [
+        "recovery",
+        "cleanup"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "harness",
+      "requiredDocuments": [
+        "context.current-architecture"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.current-architecture#harness.recovery"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "src/control-host-supervisor.js"
+      ],
+      "testSearchHints": [
+        "test/control-host-supervisor.test.js"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "harness.releases",
+      "title": "Release Control",
+      "aliases": [
+        "desktop release"
+      ],
+      "keywords": [
+        "release gate",
+        "desktop release"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "harness",
+      "requiredDocuments": [
+        "context.current-architecture"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.current-architecture#harness.releases"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        ".github/workflows/release.yml"
+      ],
+      "testSearchHints": [],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "harness.renderer",
+      "title": "Renderer",
+      "aliases": [
+        "react renderer",
+        "desktop renderer"
+      ],
+      "keywords": [
+        "renderer page",
+        "react renderer"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "harness",
+      "requiredDocuments": [
+        "context.current-architecture"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.current-architecture#harness.renderer"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "apps/desktop/renderer"
+      ],
+      "testSearchHints": [
+        "apps/desktop/renderer/*.test.tsx"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "harness.rojo-supervisor",
+      "title": "Rojo Supervisor",
+      "aliases": [
+        "rojo connection",
+        "connect rojo plugin"
+      ],
+      "keywords": [
+        "connect the rojo plugin",
+        "rojo plugin",
+        "rojo connection"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "harness",
+      "requiredDocuments": [
+        "context.current-architecture"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.current-architecture#harness.rojo-supervisor"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "crates/control-cli/src/host/providers.rs"
+      ],
+      "testSearchHints": [
+        "test/roblox-toolchain-doctor.test.js"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "harness.security",
+      "title": "Harness Security",
+      "aliases": [
+        "trust boundary"
+      ],
+      "keywords": [
+        "harness security",
+        "trust boundary"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "harness",
+      "requiredDocuments": [
+        "context.current-architecture"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.current-architecture#harness.security"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "src/window-options.js",
+        "src/renderer-security.js"
+      ],
+      "testSearchHints": [
+        "test/renderer-security.test.js",
+        "test/window-options.test.js"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "harness.studio-mcp-client",
+      "title": "Studio MCP Client",
+      "aliases": [
+        "studio mcp"
+      ],
+      "keywords": [
+        "studio mcp client",
+        "studio mcp"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "harness",
+      "requiredDocuments": [
+        "context.current-architecture"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.current-architecture#harness.studio-mcp-client"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "crates/control-cli/src/host/providers.rs"
+      ],
+      "testSearchHints": [
+        "crates/control-cli/tests/host_contract.rs"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "harness.test-orchestrator",
+      "title": "Test Orchestrator",
+      "aliases": [
+        "test runner"
+      ],
+      "keywords": [
+        "test orchestrator"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "harness",
+      "requiredDocuments": [
+        "context.current-architecture"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.current-architecture#harness.test-orchestrator"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [],
+      "testSearchHints": [],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "harness.validation",
+      "title": "Validation",
+      "aliases": [
+        "quality gates"
+      ],
+      "keywords": [
+        "validation gate",
+        "quality gate"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "harness",
+      "requiredDocuments": [
+        "context.current-architecture"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.current-architecture#harness.validation"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "scripts/test-all.ps1"
+      ],
+      "testSearchHints": [
+        "test",
+        "apps/desktop/renderer"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "historical.milestones",
+      "title": "Historical Evidence",
+      "aliases": [],
+      "keywords": [
+        "historical milestone",
+        "prior phase"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "historical",
+      "requiredDocuments": [
+        "context.source-of-truth"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.source-of-truth#historical.milestones"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [],
+      "testSearchHints": [],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "packaging.desktop-bundled-binary",
+      "title": "Packaging Desktop Bundled Binary",
+      "aliases": [],
+      "keywords": [
+        "bundled rust host",
+        "desktop bundled binary"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "packaging",
+      "requiredDocuments": [
+        "context.packaging"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.packaging#packaging.desktop-bundled-binary"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "package.json",
+        "scripts/package-win.ps1"
+      ],
+      "testSearchHints": [
+        "package",
+        "build"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "packaging.desktop-electron",
+      "title": "Packaging Desktop Electron",
+      "aliases": [],
+      "keywords": [
+        "package the windows desktop application",
+        "windows desktop application",
+        "desktop application",
+        "electron packaging"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "packaging",
+      "requiredDocuments": [
+        "context.packaging"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.packaging#packaging.desktop-electron"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "package.json",
+        "scripts/package-win.ps1"
+      ],
+      "testSearchHints": [
+        "package",
+        "build"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "packaging.licenses",
+      "title": "Packaging Licenses",
+      "aliases": [],
+      "keywords": [
+        "package licenses",
+        "license notices"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "packaging",
+      "requiredDocuments": [
+        "context.packaging"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.packaging#packaging.licenses"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [],
+      "testSearchHints": [
+        "package",
+        "build"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "packaging.publishing",
+      "title": "Packaging Publishing",
+      "aliases": [],
+      "keywords": [
+        "publishing"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "packaging",
+      "requiredDocuments": [
+        "context.packaging"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.packaging#packaging.publishing"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [],
+      "testSearchHints": [
+        "package",
+        "build"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "packaging.release-candidate",
+      "title": "Packaging Release Candidate",
+      "aliases": [],
+      "keywords": [
+        "release candidate"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "packaging",
+      "requiredDocuments": [
+        "context.packaging"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.packaging#packaging.release-candidate"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [],
+      "testSearchHints": [
+        "package",
+        "build"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "packaging.roblox-asset",
+      "title": "Packaging Roblox Asset",
+      "aliases": [],
+      "keywords": [
+        "roblox asset"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "packaging",
+      "requiredDocuments": [
+        "context.packaging"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.packaging#packaging.roblox-asset"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [],
+      "testSearchHints": [
+        "package",
+        "build"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "packaging.roblox-model",
+      "title": "Packaging Roblox Model",
+      "aliases": [],
+      "keywords": [
+        "package a reusable roblox model",
+        "reusable roblox model",
+        "roblox model"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "packaging",
+      "requiredDocuments": [
+        "context.packaging"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.packaging#packaging.roblox-model"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [],
+      "testSearchHints": [
+        "package",
+        "build"
+      ],
+      "entityTypes": [
+        "module"
+      ],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "packaging.roblox-package",
+      "title": "Packaging Roblox Package",
+      "aliases": [],
+      "keywords": [
+        "roblox package"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "packaging",
+      "requiredDocuments": [
+        "context.packaging"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.packaging#packaging.roblox-package"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [],
+      "testSearchHints": [
+        "package",
+        "build"
+      ],
+      "entityTypes": [
+        "module"
+      ],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "packaging.roblox-place-build",
+      "title": "Packaging Roblox Place Build",
+      "aliases": [],
+      "keywords": [
+        "build a roblox place with rojo",
+        "roblox place with rojo",
+        "roblox place build"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "packaging",
+      "requiredDocuments": [
+        "context.packaging"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.packaging#packaging.roblox-place-build"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "default.project.json",
+        "rojo"
+      ],
+      "testSearchHints": [
+        "package",
+        "build"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "packaging.roblox-studio-plugin",
+      "title": "Packaging Roblox Studio Plugin",
+      "aliases": [],
+      "keywords": [
+        "roblox studio plugin"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "packaging",
+      "requiredDocuments": [
+        "context.packaging"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.packaging#packaging.roblox-studio-plugin"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [],
+      "testSearchHints": [
+        "package",
+        "build"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "packaging.rojo-project",
+      "title": "Packaging Rojo Project",
+      "aliases": [],
+      "keywords": [
+        "rojo project"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "packaging",
+      "requiredDocuments": [
+        "context.packaging"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.packaging#packaging.rojo-project"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "default.project.json",
+        "rojo"
+      ],
+      "testSearchHints": [
+        "package",
+        "build"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "packaging.signing",
+      "title": "Packaging Signing",
+      "aliases": [],
+      "keywords": [
+        "code signing",
+        "signing"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "packaging",
+      "requiredDocuments": [
+        "context.packaging"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.packaging#packaging.signing"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [],
+      "testSearchHints": [
+        "package",
+        "build"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "packaging.test-harness",
+      "title": "Packaging Test Harness",
+      "aliases": [],
+      "keywords": [
+        "test harness package"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "packaging",
+      "requiredDocuments": [
+        "context.packaging"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.packaging#packaging.test-harness"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [],
+      "testSearchHints": [
+        "package",
+        "build"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "packaging.wally-library",
+      "title": "Packaging Wally Library",
+      "aliases": [],
+      "keywords": [
+        "publish a wally package",
+        "wally package",
+        "wally library"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "packaging",
+      "requiredDocuments": [
+        "context.packaging"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.packaging#packaging.wally-library"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [],
+      "testSearchHints": [
+        "package",
+        "build"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "packaging.windows-installer",
+      "title": "Packaging Windows Installer",
+      "aliases": [],
+      "keywords": [
+        "windows installer",
+        "nsis installer"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "packaging",
+      "requiredDocuments": [
+        "context.packaging"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.packaging#packaging.windows-installer"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "package.json",
+        "scripts/package-win.ps1"
+      ],
+      "testSearchHints": [
+        "package",
+        "build"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "packaging.windows-portable",
+      "title": "Packaging Windows Portable",
+      "aliases": [],
+      "keywords": [
+        "windows portable",
+        "portable zip"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "packaging",
+      "requiredDocuments": [
+        "context.packaging"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.packaging#packaging.windows-portable"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "package.json",
+        "scripts/package-win.ps1"
+      ],
+      "testSearchHints": [
+        "package",
+        "build"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "performance.general",
+      "title": "Performance Investigation",
+      "aliases": [],
+      "keywords": [
+        "performance issue",
+        "profiling"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "performance",
+      "requiredDocuments": [
+        "context.known-limitations"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.known-limitations#performance.general"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [],
+      "testSearchHints": [],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "performance.memory-lifetime",
+      "title": "Memory Lifetime Investigation",
+      "aliases": [],
+      "keywords": [
+        "player lifecycle memory leak",
+        "memory leak",
+        "retention path"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "performance",
+      "requiredDocuments": [
+        "context.known-limitations"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.known-limitations#performance.memory-lifetime"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [],
+      "testSearchHints": [],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "memory",
+        "performance"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "project-architecture.current",
+      "title": "Current Project Architecture",
+      "aliases": [],
+      "keywords": [
+        "project architecture",
+        "current architecture"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "project-architecture",
+      "requiredDocuments": [
+        "context.current-architecture"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.current-architecture#project-architecture.current"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [],
+      "testSearchHints": [],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "release.gates",
+      "title": "Release Gates",
+      "aliases": [],
+      "keywords": [
+        "release gate",
+        "publish release"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "release",
+      "requiredDocuments": [
+        "context.packaging"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.packaging#release.gates"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [],
+      "testSearchHints": [],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.accessibility",
+      "title": "Roblox Accessibility",
+      "aliases": [],
+      "keywords": [
+        "roblox accessibility"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.accessibility"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "accessibility"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.analytics",
+      "title": "Roblox Analytics",
+      "aliases": [],
+      "keywords": [
+        "roblox analytics"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.analytics"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "analytics"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.animation",
+      "title": "Roblox Animation",
+      "aliases": [],
+      "keywords": [
+        "roblox animation"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.animation"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "animation"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.assets",
+      "title": "Roblox Assets",
+      "aliases": [],
+      "keywords": [
+        "roblox assets"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.assets"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "assets"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.audio",
+      "title": "Roblox Audio",
+      "aliases": [],
+      "keywords": [
+        "roblox audio"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.audio"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "audio"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.camera",
+      "title": "Roblox Camera",
+      "aliases": [],
+      "keywords": [
+        "roblox camera"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.camera"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "camera"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.characters",
+      "title": "Roblox Characters",
+      "aliases": [
+        "player lifecycle",
+        "character lifecycle"
+      ],
+      "keywords": [
+        "player lifecycle",
+        "character lifecycle"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.characters"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "characters"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "characters"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.chat",
+      "title": "Roblox Chat",
+      "aliases": [],
+      "keywords": [
+        "roblox chat"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.chat"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "chat"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.client-server",
+      "title": "Roblox Client Server",
+      "aliases": [
+        "server authority"
+      ],
+      "keywords": [
+        "client server",
+        "server authority"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.client-server"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "client server"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "client-server",
+        "security"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.creator-store",
+      "title": "Roblox Creator Store",
+      "aliases": [],
+      "keywords": [
+        "roblox creator store"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.creator-store"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "creator store"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.data-store",
+      "title": "Roblox Data Store",
+      "aliases": [],
+      "keywords": [
+        "roblox data store"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.data-store"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "data store"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.deprecations",
+      "title": "Roblox Deprecations",
+      "aliases": [
+        "deprecated api"
+      ],
+      "keywords": [
+        "api deprecated",
+        "deprecated roblox api",
+        "is this roblox api deprecated"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.deprecations"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "deprecations"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "deprecations",
+        "engine-api"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.engine-api",
+      "title": "Roblox Engine Api",
+      "aliases": [
+        "roblox api",
+        "engine member"
+      ],
+      "keywords": [
+        "roblox api",
+        "engine api",
+        "api member"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.engine-api"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "engine api"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "engine-api"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.gamepad",
+      "title": "Roblox Gamepad",
+      "aliases": [],
+      "keywords": [
+        "roblox gamepad"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.gamepad"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "gamepad"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.humanoid",
+      "title": "Roblox Humanoid",
+      "aliases": [],
+      "keywords": [
+        "roblox humanoid"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.humanoid"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "humanoid"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.input",
+      "title": "Roblox Input",
+      "aliases": [],
+      "keywords": [
+        "roblox input"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.input"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "input"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.localization",
+      "title": "Roblox Localization",
+      "aliases": [],
+      "keywords": [
+        "roblox localization"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.localization"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "localization"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.luau",
+      "title": "Roblox Luau",
+      "aliases": [
+        "luau language",
+        "strict luau"
+      ],
+      "keywords": [
+        "luau",
+        "strict type"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.luau"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "*.luau"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "luau"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.matchmaking",
+      "title": "Roblox Matchmaking",
+      "aliases": [],
+      "keywords": [
+        "roblox matchmaking"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.matchmaking"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "matchmaking"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.memory",
+      "title": "Roblox Memory",
+      "aliases": [
+        "roblox memory"
+      ],
+      "keywords": [
+        "roblox memory",
+        "memory leak"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.memory"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "memory"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "memory",
+        "performance"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.memory-store",
+      "title": "Roblox Memory Store",
+      "aliases": [],
+      "keywords": [
+        "roblox memory store"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.memory-store"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "memory store"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.messaging",
+      "title": "Roblox Messaging",
+      "aliases": [],
+      "keywords": [
+        "roblox messaging"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.messaging"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "messaging"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.mobile",
+      "title": "Roblox Mobile",
+      "aliases": [],
+      "keywords": [
+        "roblox mobile"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.mobile"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "mobile"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.monetization",
+      "title": "Roblox Monetization",
+      "aliases": [],
+      "keywords": [
+        "roblox monetization"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.monetization"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "monetization"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.network-ownership",
+      "title": "Roblox Network Ownership",
+      "aliases": [
+        "physics ownership"
+      ],
+      "keywords": [
+        "network ownership"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.network-ownership"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "network ownership"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "network-ownership",
+        "physics"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.open-cloud",
+      "title": "Roblox Open Cloud",
+      "aliases": [
+        "open cloud"
+      ],
+      "keywords": [
+        "open cloud"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.open-cloud"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "open cloud"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "open-cloud"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.packages",
+      "title": "Roblox Packages",
+      "aliases": [],
+      "keywords": [
+        "roblox packages"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.packages"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "packages"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.parallel-luau",
+      "title": "Roblox Parallel Luau",
+      "aliases": [],
+      "keywords": [
+        "roblox parallel luau"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.parallel-luau"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "parallel luau"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.performance",
+      "title": "Roblox Performance",
+      "aliases": [
+        "roblox performance"
+      ],
+      "keywords": [
+        "roblox performance"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.performance"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "performance"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "performance"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.physics",
+      "title": "Roblox Physics",
+      "aliases": [
+        "roblox physics"
+      ],
+      "keywords": [
+        "roblox physics"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.physics"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "physics"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "physics"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.receipts",
+      "title": "Roblox Receipts",
+      "aliases": [],
+      "keywords": [
+        "roblox receipts"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.receipts"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "receipts"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.release-notes",
+      "title": "Roblox Release Notes",
+      "aliases": [
+        "roblox release notes"
+      ],
+      "keywords": [
+        "release notes",
+        "recent roblox change"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.release-notes"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "release notes"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "release-notes"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.remotes",
+      "title": "Roblox Remotes",
+      "aliases": [
+        "remote events",
+        "remote functions"
+      ],
+      "keywords": [
+        "remote event",
+        "remote function",
+        "remotes"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.remotes"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "remotes"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "remotes",
+        "security"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.rojo",
+      "title": "Roblox Rojo",
+      "aliases": [
+        "rojo plugin",
+        "rojo server"
+      ],
+      "keywords": [
+        "connect the rojo plugin",
+        "rojo plugin",
+        "rojo"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.rojo"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "rojo"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.security",
+      "title": "Roblox Security",
+      "aliases": [
+        "roblox security"
+      ],
+      "keywords": [
+        "roblox security",
+        "client abuse"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.security"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "security"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "security"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.streaming",
+      "title": "Roblox Streaming",
+      "aliases": [],
+      "keywords": [
+        "roblox streaming"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.streaming"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "streaming"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.studio",
+      "title": "Roblox Studio",
+      "aliases": [
+        "roblox studio"
+      ],
+      "keywords": [
+        "roblox studio"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.studio"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "studio"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.studio-mcp",
+      "title": "Roblox Studio Mcp",
+      "aliases": [
+        "studio mcp"
+      ],
+      "keywords": [
+        "studio mcp"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.studio-mcp"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "studio mcp"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.teleport",
+      "title": "Roblox Teleport",
+      "aliases": [],
+      "keywords": [
+        "roblox teleport"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.teleport"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "teleport"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.text-filtering",
+      "title": "Roblox Text Filtering",
+      "aliases": [],
+      "keywords": [
+        "roblox text filtering"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.text-filtering"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "text filtering"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "roblox.platform.ui",
+      "title": "Roblox Ui",
+      "aliases": [],
+      "keywords": [
+        "roblox ui"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "roblox-platform",
+      "requiredDocuments": [
+        "context.roblox-platform"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.roblox-platform#roblox.platform.ui"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [
+        "ui"
+      ],
+      "testSearchHints": [
+        "*.spec.luau"
+      ],
+      "entityTypes": [],
+      "officialSourceAreas": [
+        "creator-docs"
+      ],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "security.trust-boundaries",
+      "title": "Security Trust Boundaries",
+      "aliases": [],
+      "keywords": [
+        "security boundary",
+        "trust boundary",
+        "client abuse"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "security",
+      "requiredDocuments": [
+        "context.implementation-invariants"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.implementation-invariants#security.trust-boundaries"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [],
+      "testSearchHints": [],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "testing.general",
+      "title": "Testing and Validation",
+      "aliases": [],
+      "keywords": [
+        "what tests",
+        "test coverage",
+        "validation"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "testing",
+      "requiredDocuments": [
+        "context.implementation-invariants"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.implementation-invariants#testing.general"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [],
+      "testSearchHints": [],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    },
+    {
+      "id": "tooling.roblox",
+      "title": "Roblox Tooling",
+      "aliases": [],
+      "keywords": [
+        "roblox toolchain",
+        "rojo plugin"
+      ],
+      "questionTypes": [
+        "implementation",
+        "debugging",
+        "review",
+        "testing",
+        "documentation"
+      ],
+      "scope": "tooling",
+      "requiredDocuments": [
+        "context.current-architecture"
+      ],
+      "optionalDocuments": [],
+      "requiredSections": [
+        "context.current-architecture#tooling.roblox"
+      ],
+      "optionalSections": [],
+      "codeSearchHints": [],
+      "testSearchHints": [],
+      "entityTypes": [],
+      "officialSourceAreas": [],
+      "maxDocuments": 4,
+      "maxSourceSnippets": 5,
+      "status": "active"
+    }
+  ]
+}

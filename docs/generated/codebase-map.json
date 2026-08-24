@@ -1,0 +1,258 @@
+{
+  "generatedFrom": {
+    "sourceDigest": "ae393f61c1fcf6007b85eef015fd9cbfa316b334af8fd91e0ac5d930cf2913e2",
+    "algorithm": "sha256-path-content-manifest-v1"
+  },
+  "rustCrates": [
+    "crates/control-cli"
+  ],
+  "javascriptModules": [
+    "src/codex-app-server.js",
+    "src/codex-desktop-contract.cjs",
+    "src/codex-ipc.js",
+    "src/codex-preload-api.cjs",
+    "src/codex-ui-controller.js",
+    "src/control-desktop-contract.cjs",
+    "src/control-host-supervisor.js",
+    "src/control-ipc.js",
+    "src/control-preload-api.cjs",
+    "src/control-ui-controller.js",
+    "src/mac-titlebar.js",
+    "src/main.js",
+    "src/preload.bundle.cjs",
+    "src/preload.cjs",
+    "src/renderer-security.js",
+    "src/window-lifecycle.js",
+    "src/window-options.js"
+  ],
+  "typescriptModules": [
+    "apps/desktop/renderer/ActivityPage.tsx",
+    "apps/desktop/renderer/AgentPage.test.tsx",
+    "apps/desktop/renderer/AgentPage.tsx",
+    "apps/desktop/renderer/app-model.ts",
+    "apps/desktop/renderer/app-preferences.ts",
+    "apps/desktop/renderer/App.test.tsx",
+    "apps/desktop/renderer/App.tsx",
+    "apps/desktop/renderer/codex-client.ts",
+    "apps/desktop/renderer/codex-types.ts",
+    "apps/desktop/renderer/ConnectionsPage.tsx",
+    "apps/desktop/renderer/ContextPage.test.tsx",
+    "apps/desktop/renderer/ContextPage.tsx",
+    "apps/desktop/renderer/control-client.ts",
+    "apps/desktop/renderer/control-types.ts",
+    "apps/desktop/renderer/ControlPages.test.tsx",
+    "apps/desktop/renderer/HostProtocolCompatibility.test.ts",
+    "apps/desktop/renderer/main.tsx",
+    "apps/desktop/renderer/OverviewPage.tsx",
+    "apps/desktop/renderer/SettingsPage.tsx",
+    "apps/desktop/renderer/test/codex-fixtures.ts",
+    "apps/desktop/renderer/test/control-fixtures.ts",
+    "apps/desktop/renderer/test/match-media-fixture.ts",
+    "apps/desktop/renderer/test/setup.ts",
+    "apps/desktop/renderer/ui-components.tsx",
+    "apps/desktop/renderer/use-codex-client.ts",
+    "apps/desktop/renderer/use-context-inspector.ts",
+    "apps/desktop/renderer/use-control-client.ts",
+    "apps/desktop/vite.config.ts"
+  ],
+  "electronEntryPoints": [
+    "src/main.js",
+    "src/preload.cjs",
+    "apps/desktop/renderer/main.tsx"
+  ],
+  "preloadOperations": {
+    "control": [
+      "getSnapshot",
+      "listProjects",
+      "selectProject",
+      "refresh",
+      "cancelRefresh",
+      "getActivityPage",
+      "previewContext"
+    ],
+    "codex": [
+      "getSnapshot",
+      "refresh",
+      "retryStart",
+      "createThread",
+      "openThread",
+      "sendMessage",
+      "cancelActiveTurn"
+    ]
+  },
+  "ipcHandlers": [
+    {
+      "owner": "control",
+      "source": "src/control-ipc.js"
+    },
+    {
+      "owner": "codex",
+      "source": "src/codex-ipc.js"
+    }
+  ],
+  "protocol": {
+    "activeVersion": "1.1",
+    "methods": [
+      "initialize",
+      "health/get",
+      "snapshot/get",
+      "projects/list",
+      "project/get",
+      "toolchain/get",
+      "studio/list",
+      "studio/get",
+      "rojo/get",
+      "studioMcp/get",
+      "activity/list",
+      "refresh/start",
+      "refresh/cancel",
+      "shutdown",
+      "context/routes",
+      "context/resolve",
+      "context/search",
+      "context/document/get",
+      "context/entity/get",
+      "context/source/status"
+    ],
+    "notifications": [
+      "host/statusChanged",
+      "snapshot/updated",
+      "refresh/started",
+      "refresh/progress",
+      "refresh/completed",
+      "activity/added",
+      "provider/degraded",
+      "provider/recovered"
+    ]
+  },
+  "providerImplementations": [
+    {
+      "id": "project",
+      "source": "crates/control-cli/src/host/providers.rs"
+    },
+    {
+      "id": "toolchain",
+      "source": "crates/control-cli/src/host/providers.rs"
+    },
+    {
+      "id": "studio",
+      "source": "crates/control-cli/src/host/providers.rs"
+    },
+    {
+      "id": "rojo",
+      "source": "crates/control-cli/src/host/providers.rs"
+    },
+    {
+      "id": "studioMcp",
+      "source": "crates/control-cli/src/host/providers.rs"
+    },
+    {
+      "id": "context",
+      "source": "crates/control-cli/src/host/context"
+    }
+  ],
+  "rendererPages": [
+    "apps/desktop/renderer/ActivityPage.tsx",
+    "apps/desktop/renderer/AgentPage.tsx",
+    "apps/desktop/renderer/ConnectionsPage.tsx",
+    "apps/desktop/renderer/ContextPage.tsx",
+    "apps/desktop/renderer/OverviewPage.tsx",
+    "apps/desktop/renderer/SettingsPage.tsx"
+  ],
+  "sqliteTables": [],
+  "childProcesses": [
+    {
+      "owner": "Electron main host supervisor",
+      "identity": "resolved roblox-control executable",
+      "arguments": [
+        "host",
+        "--stdio"
+      ],
+      "source": "src/control-host-supervisor.js"
+    },
+    {
+      "owner": "Electron main Codex inspection controller",
+      "identity": "reviewed Codex executable",
+      "arguments": [
+        "app-server",
+        "--listen",
+        "stdio://"
+      ],
+      "source": "src/codex-app-server.js"
+    },
+    {
+      "owner": "Rust bounded provider probes",
+      "identity": "lockfile-selected tool executable",
+      "arguments": [
+        "version/help probes only"
+      ],
+      "source": "crates/control-cli/src/bounded_process.rs"
+    }
+  ],
+  "tests": [
+    "apps/desktop/renderer/AgentPage.test.tsx",
+    "apps/desktop/renderer/App.test.tsx",
+    "apps/desktop/renderer/ContextPage.test.tsx",
+    "apps/desktop/renderer/ControlPages.test.tsx",
+    "apps/desktop/renderer/HostProtocolCompatibility.test.ts",
+    "crates/control-cli/tests/context_contract.rs",
+    "crates/control-cli/tests/doctor_contract.rs",
+    "crates/control-cli/tests/host_contract.rs",
+    "test/branding.test.js",
+    "test/codex-app-server.test.js",
+    "test/codex-ipc.test.js",
+    "test/codex-preload.test.js",
+    "test/codex-ui-controller.test.js",
+    "test/context-generation.test.js",
+    "test/context-router.test.js",
+    "test/control-host-fixtures.test.js",
+    "test/control-host-supervisor.test.js",
+    "test/control-ipc.test.js",
+    "test/control-main-integration.test.js",
+    "test/control-preload.test.js",
+    "test/control-ui-controller.test.js",
+    "test/fixtures/context-router-acceptance.json",
+    "test/fixtures/studio-mcp-script-read-fixtures.json",
+    "test/mac-titlebar.test.js",
+    "test/phase10b-studio-readonly-gate.test.js",
+    "test/renderer-security.test.js",
+    "test/roblox-docs-cache.test.js",
+    "test/roblox-toolchain-doctor.test.js",
+    "test/roblox-toolchain-lock.test.js",
+    "test/window-lifecycle.test.js",
+    "test/window-options.test.js",
+    "test/windows-workspace-paths.test.js"
+  ],
+  "packagingInputs": {
+    "files": [
+      "src/**/*",
+      "config/**/*",
+      "protocol/**/*",
+      "context/**/*",
+      "docs/context/**/*",
+      "docs/generated/**/*",
+      "apps/desktop/dist/**/*",
+      "assets/icon.png",
+      "assets/tray.png",
+      "assets/trayTemplate.png",
+      "assets/trayTemplate@2x.png",
+      "package.json",
+      "LICENSE",
+      "NOTICE.md",
+      "THIRD_PARTY_NOTICES.md",
+      "UPSTREAM.md",
+      "third-party-licenses/**/*",
+      "!third-party-licenses/nodejs-LICENSE"
+    ],
+    "extraResources": [
+      {
+        "from": "target/release",
+        "to": "bin",
+        "filter": [
+          "roblox-control.exe",
+          "roblox-control"
+        ]
+      }
+    ]
+  }
+}

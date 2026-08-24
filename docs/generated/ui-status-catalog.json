@@ -1,0 +1,57 @@
+{
+  "generatedFrom": {
+    "sourceDigest": "ae393f61c1fcf6007b85eef015fd9cbfa316b334af8fd91e0ac5d930cf2913e2",
+    "algorithm": "sha256-path-content-manifest-v1"
+  },
+  "availability": [
+    "ready",
+    "degraded",
+    "unavailable",
+    "unknown"
+  ],
+  "evidence": [
+    "verified",
+    "observed",
+    "inferred",
+    "unknown"
+  ],
+  "ownership": [
+    "appOwned",
+    "phaseOwned",
+    "previousTaskOwned",
+    "userOwned",
+    "unknown"
+  ],
+  "refreshStates": [
+    "Queued",
+    "Acquiring",
+    "Running",
+    "Cancelling",
+    "Completed"
+  ],
+  "refreshOutcomes": [
+    "Succeeded",
+    "Failed",
+    "Cancelled",
+    "TimedOut",
+    "Rejected"
+  ],
+  "documentationVerification": [
+    "verified-current",
+    "verified-with-limitations",
+    "needs-review",
+    "conflicted",
+    "superseded",
+    "removed",
+    "unavailable",
+    "unverified",
+    "project-specific",
+    "not-applicable"
+  ],
+  "rules": [
+    "Use text and icons in addition to color.",
+    "Unknown, unavailable, degraded, and ready are distinct.",
+    "Missing validation never displays as passed.",
+    "Process presence never implies ownership, connection, synchronization, or control eligibility."
+  ]
+}

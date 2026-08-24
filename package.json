@@ -1,0 +1,189 @@
+{
+  "name": "rbx-control-desktop",
+  "version": "0.1.0",
+  "private": true,
+  "packageManager": "npm@11.17.0",
+  "engines": {
+    "node": ">=24.19.0 <25",
+    "npm": ">=11.17.0 <12"
+  },
+  "workspaces": [
+    "apps/desktop"
+  ],
+  "description": "Local Roblox development control center.",
+  "type": "module",
+  "main": "src/main.js",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Thebullfighter9/Harness.git"
+  },
+  "homepage": "https://github.com/Thebullfighter9/Harness",
+  "bugs": {
+    "url": "https://github.com/Thebullfighter9/Harness/issues"
+  },
+  "scripts": {
+    "start": "npm run build && electron .",
+    "electron:install": "node node_modules/electron/install.js",
+    "dev:renderer": "npm run dev --workspace=@rbx-control/desktop",
+    "build": "npm run check:context && npm run build:host && npm run build:preload && npm run build:renderer",
+    "build:host": "cargo build --release --package roblox-control",
+    "build:preload": "node scripts/build-preload.mjs",
+    "build:renderer": "npm run build --workspace=@rbx-control/desktop",
+    "generate:icons": "node scripts/generate-icons.mjs",
+    "generate:context": "node scripts/generate-context.mjs",
+    "check:context": "node scripts/generate-context.mjs --check",
+    "format": "biome format --write .",
+    "format:check": "biome format .",
+    "lint": "biome lint .",
+    "typecheck": "npm run typecheck --workspace=@rbx-control/desktop",
+    "test": "npm run test:branding && npm run test:upstream && npm run test:renderer",
+    "test:branding": "node scripts/check-branding.mjs",
+    "test:upstream": "node --test test/*.test.js",
+    "test:electron": "npm run build:preload && electron scripts/smoke-preload-electron.mjs",
+    "test:renderer": "npm run test --workspace=@rbx-control/desktop",
+    "test:ui": "npm run build && electron scripts/smoke-ui-electron.mjs",
+    "smoke:codex-app-server": "node scripts/smoke-codex-app-server.mjs",
+    "smoke:codex-desktop": "npm run build && electron scripts/smoke-codex-desktop-electron.mjs",
+    "smoke:host-protocol": "npm run build:host && node scripts/smoke-host-protocol.mjs",
+    "pack": "npm run build && electron-builder --dir",
+    "dist": "npm run build && electron-builder",
+    "dist:mac": "npm run dist:mac:arm64",
+    "dist:mac:arm64": "npm run build && electron-builder --mac dmg zip --arm64 --publish never",
+    "dist:mac:x64": "npm run build && electron-builder --mac dmg zip --x64 --publish never",
+    "dist:win": "npm audit --audit-level=low && npm run build && electron-builder --win nsis zip --x64 --publish never",
+    "dist:linux": "npm run build && electron-builder --linux AppImage deb --x64 --publish never"
+  },
+  "devDependencies": {
+    "@biomejs/biome": "2.5.10",
+    "electron": "43.4.1",
+    "electron-builder": "26.15.3"
+  },
+  "build": {
+    "afterSign": "scripts/after-pack.cjs",
+    "appId": "local.rbxcontrol.desktop",
+    "productName": "RBX Control",
+    "artifactName": "RBX-Control-${version}-${os}-${arch}.${ext}",
+    "asar": false,
+    "files": [
+      "src/**/*",
+      "config/**/*",
+      "protocol/**/*",
+      "context/**/*",
+      "docs/context/**/*",
+      "docs/generated/**/*",
+      "apps/desktop/dist/**/*",
+      "assets/icon.png",
+      "assets/tray.png",
+      "assets/trayTemplate.png",
+      "assets/trayTemplate@2x.png",
+      "package.json",
+      "LICENSE",
+      "NOTICE.md",
+      "THIRD_PARTY_NOTICES.md",
+      "UPSTREAM.md",
+      "third-party-licenses/**/*",
+      "!third-party-licenses/nodejs-LICENSE"
+    ],
+    "extraResources": [
+      {
+        "from": "target/release",
+        "to": "bin",
+        "filter": [
+          "roblox-control.exe",
+          "roblox-control"
+        ]
+      }
+    ],
+    "directories": {
+      "output": "dist",
+      "buildResources": "assets"
+    },
+    "mac": {
+      "category": "public.app-category.developer-tools",
+      "icon": "assets/icon.icns",
+      "hardenedRuntime": false,
+      "gatekeeperAssess": false,
+      "identity": null,
+      "target": [
+        {
+          "target": "dmg",
+          "arch": [
+            "arm64"
+          ]
+        },
+        {
+          "target": "zip",
+          "arch": [
+            "arm64"
+          ]
+        }
+      ]
+    },
+    "win": {
+      "icon": "assets/icon.ico",
+      "artifactName": "RBX-Control-${version}-windows-${arch}.${ext}",
+      "target": [
+        {
+          "target": "nsis",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "zip",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "nsis": {
+      "oneClick": false,
+      "allowToChangeInstallationDirectory": true,
+      "createDesktopShortcut": true,
+      "createStartMenuShortcut": true,
+      "runAfterFinish": false
+    },
+    "linux": {
+      "icon": "assets/icon.png",
+      "category": "Development",
+      "executableName": "rbx-control",
+      "artifactName": "RBX-Control-${version}-linux-${arch}.${ext}",
+      "target": [
+        {
+          "target": "AppImage",
+          "arch": [
+            "x64"
+          ]
+        },
+        {
+          "target": "deb",
+          "arch": [
+            "x64"
+          ]
+        }
+      ]
+    },
+    "dmg": {
+      "title": "RBX Control ${version}",
+      "backgroundColor": "#f5f7fb",
+      "window": {
+        "width": 540,
+        "height": 380
+      },
+      "contents": [
+        {
+          "x": 140,
+          "y": 185
+        },
+        {
+          "x": 400,
+          "y": 185,
+          "type": "link",
+          "path": "/Applications"
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "fixtureVersion": 1,
+  "fixtures": [
+    {
+      "id": "current-runtime-padded-numbered-text-v1",
+      "metadata": {
+        "studioVersionFamily": "0.735",
+        "studioMcpVersionFamily": "1.0",
+        "toolName": "script_read",
+        "responseShapeId": "studio-mcp.script-read.padded-numbered-text.v1",
+        "sanitization": "Preserves the exact JSON-RPC success envelope, result and content-block keys, six-column right-aligned line-number field, arrow delimiter, LF record separators, and explicit final empty numbered record. Replaces the runtime request ID with a fixed synthetic value, replaces the smoke-project source with a fixed safe sample, and omits runtime identities.",
+        "originalEvidenceSha256": "605e3bd11ee014420a07804c95f5ba06680539bb5481a1e81471e6545aaffd7d",
+        "capturedDate": "2026-08-24",
+        "evidenceClass": "current-runtime"
+      },
+      "wireResponse": {
+        "jsonrpc": "2.0",
+        "id": 1,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "     1→--!strict\n     2→return true\n     3→"
+            }
+          ],
+          "isError": false
+        }
+      },
+      "expected": {
+        "shapeId": "studio-mcp.script-read.padded-numbered-text.v1",
+        "source": "--!strict\nreturn true\n",
+        "sourceBytes": 22,
+        "representedLineCount": 3,
+        "startLine": 1,
+        "endLine": 3,
+        "newlineRepresentation": "LF",
+        "hasFinalNewline": true
+      }
+    },
+    {
+      "id": "legacy-numbered-text-v1",
+      "metadata": {
+        "studioVersionFamily": "synthetic",
+        "studioMcpVersionFamily": "synthetic",
+        "toolName": "script_read",
+        "responseShapeId": "studio-mcp.script-read.numbered-text.v1",
+        "sanitization": "Retains the previously tested unpadded numbered-text compatibility shape in a fixed synthetic JSON-RPC success envelope with a fixed safe sample.",
+        "originalEvidenceSha256": null,
+        "capturedDate": null,
+        "evidenceClass": "synthetic-compatibility"
+      },
+      "wireResponse": {
+        "jsonrpc": "2.0",
+        "id": 2,
+        "result": {
+          "content": [
+            {
+              "type": "text",
+              "text": "1→--!strict\n2→return true"
+            }
+          ],
+          "isError": false
+        }
+      },
+      "expected": {
+        "shapeId": "studio-mcp.script-read.numbered-text.v1",
+        "source": "--!strict\nreturn true",
+        "sourceBytes": 21,
+        "representedLineCount": 2,
+        "startLine": 1,
+        "endLine": 2,
+        "newlineRepresentation": "LF",
+        "hasFinalNewline": false
+      }
+    }
+  ]
+}

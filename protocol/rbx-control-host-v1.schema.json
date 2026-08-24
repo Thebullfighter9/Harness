@@ -1,0 +1,812 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rbx-control.local/protocol/rbx-control-host-v1.schema.json",
+  "title": "RBX Control Host Protocol v1",
+  "description": "Canonical machine-readable contract for the read-only RBX Control host. This is an original v1 contract, not a recovered copy of the unavailable prior specification.",
+  "type": "object",
+  "required": ["protocolVersion", "transport", "limits", "methods", "notifications", "$defs"],
+  "properties": {
+    "protocolVersion": { "const": "1.0" },
+    "transport": { "const": "jsonrpc-2.0-utf8-jsonl-stdio" },
+    "limits": { "$ref": "#/$defs/protocolLimits" },
+    "methods": {
+      "const": [
+        "initialize",
+        "health/get",
+        "snapshot/get",
+        "projects/list",
+        "project/get",
+        "toolchain/get",
+        "studio/list",
+        "studio/get",
+        "rojo/get",
+        "studioMcp/get",
+        "activity/list",
+        "refresh/start",
+        "refresh/cancel",
+        "shutdown"
+      ]
+    },
+    "notifications": {
+      "const": [
+        "host/statusChanged",
+        "snapshot/updated",
+        "refresh/started",
+        "refresh/progress",
+        "refresh/completed",
+        "activity/added",
+        "provider/degraded",
+        "provider/recovered"
+      ]
+    }
+  },
+  "additionalProperties": false,
+  "$defs": {
+    "protocolLimits": {
+      "type": "object",
+      "required": [
+        "requestLineBytes",
+        "responseLineBytes",
+        "notificationLineBytes",
+        "maxNestingDepth",
+        "maxStringBytes",
+        "maxArrayItems",
+        "maxInFlightRequests",
+        "requestTimeoutMs",
+        "providerTimeoutMs",
+        "refreshTimeoutMs",
+        "activityCapacity",
+        "activityPageSize",
+        "maxProjects",
+        "maxStudios",
+        "maxWarnings",
+        "stderrCaptureBytes"
+      ],
+      "properties": {
+        "requestLineBytes": { "const": 65536 },
+        "responseLineBytes": { "const": 262144 },
+        "notificationLineBytes": { "const": 32768 },
+        "maxNestingDepth": { "const": 16 },
+        "maxStringBytes": { "const": 4096 },
+        "maxArrayItems": { "const": 128 },
+        "maxInFlightRequests": { "const": 1 },
+        "requestTimeoutMs": { "const": 5000 },
+        "providerTimeoutMs": { "const": 3000 },
+        "refreshTimeoutMs": { "const": 15000 },
+        "activityCapacity": { "const": 200 },
+        "activityPageSize": { "const": 50 },
+        "maxProjects": { "const": 8 },
+        "maxStudios": { "const": 16 },
+        "maxWarnings": { "const": 32 },
+        "stderrCaptureBytes": { "const": 65536 }
+      },
+      "additionalProperties": false
+    },
+    "requestId": {
+      "type": "integer",
+      "minimum": 1,
+      "maximum": 9007199254740991
+    },
+    "token": {
+      "type": "string",
+      "minLength": 5,
+      "maxLength": 80,
+      "pattern": "^[a-z]+_[a-f0-9]{16}$"
+    },
+    "timestampMs": {
+      "type": "integer",
+      "minimum": 0,
+      "maximum": 9007199254740991
+    },
+    "availability": {
+      "enum": ["ready", "degraded", "unavailable", "unknown"]
+    },
+    "evidenceLevel": {
+      "enum": ["verified", "observed", "inferred", "unknown"]
+    },
+    "ownershipClass": {
+      "enum": ["appOwned", "phaseOwned", "previousTaskOwned", "userOwned", "unknown"]
+    },
+    "reason": {
+      "type": ["string", "null"],
+      "maxLength": 512
+    },
+    "reasonCategory": {
+      "type": ["string", "null"],
+      "minLength": 3,
+      "maxLength": 64,
+      "pattern": "^[a-z][a-z0-9_]*$"
+    },
+    "observationMeta": {
+      "type": "object",
+      "required": ["availability", "evidence", "checkedAtMs", "reasonCategory", "reason"],
+      "properties": {
+        "availability": { "$ref": "#/$defs/availability" },
+        "evidence": { "$ref": "#/$defs/evidenceLevel" },
+        "checkedAtMs": { "$ref": "#/$defs/timestampMs" },
+        "reasonCategory": { "$ref": "#/$defs/reasonCategory" },
+        "reason": { "$ref": "#/$defs/reason" }
+      },
+      "allOf": [
+        {
+          "if": {
+            "properties": {
+              "availability": { "enum": ["degraded", "unavailable"] }
+            },
+            "required": ["availability"]
+          },
+          "then": {
+            "properties": {
+              "reasonCategory": { "type": "string" },
+              "reason": { "type": "string", "minLength": 1 }
+            }
+          }
+        }
+      ],
+      "additionalProperties": true
+    },
+    "initializeParams": {
+      "type": "object",
+      "required": ["protocolVersion", "clientName", "clientVersion", "capabilities"],
+      "properties": {
+        "protocolVersion": { "const": "1.0" },
+        "clientName": { "const": "rbx-control-desktop" },
+        "clientVersion": { "type": "string", "minLength": 1, "maxLength": 128 },
+        "capabilities": {
+          "type": "object",
+          "required": ["notifications", "cancellation", "required"],
+          "properties": {
+            "notifications": { "type": "boolean" },
+            "cancellation": { "type": "boolean" },
+            "required": {
+              "type": "array",
+              "maxItems": 2,
+              "uniqueItems": true,
+              "items": { "enum": ["notifications", "cancellation"] }
+            }
+          },
+          "additionalProperties": false
+        }
+      },
+      "additionalProperties": false
+    },
+    "initializeResult": {
+      "type": "object",
+      "required": [
+        "protocolVersion",
+        "protocolFingerprint",
+        "serverName",
+        "serverVersion",
+        "sessionNonce",
+        "implementedCapabilities",
+        "limits",
+        "initializedAtMs"
+      ],
+      "properties": {
+        "protocolVersion": { "const": "1.0" },
+        "protocolFingerprint": {
+          "type": "string",
+          "pattern": "^fnv1a64:[a-f0-9]{16}$"
+        },
+        "serverName": { "const": "roblox-control" },
+        "serverVersion": { "type": "string", "minLength": 1, "maxLength": 64 },
+        "sessionNonce": { "$ref": "#/$defs/token" },
+        "implementedCapabilities": {
+          "const": ["notifications", "cancellation", "read_only_observation"]
+        },
+        "limits": { "$ref": "#/$defs/protocolLimits" },
+        "initializedAtMs": { "$ref": "#/$defs/timestampMs" }
+      },
+      "additionalProperties": true
+    },
+    "hostHealth": {
+      "allOf": [
+        { "$ref": "#/$defs/observationMeta" },
+        {
+          "type": "object",
+          "required": [
+            "status",
+            "protocolVersion",
+            "protocolFingerprint",
+            "buildVersion",
+            "uptimeMs",
+            "lastSuccessfulRefreshAtMs",
+            "lastFailureCategory",
+            "refreshActive",
+            "shutdownPending"
+          ],
+          "properties": {
+            "status": { "enum": ["ready", "degraded", "shutting_down"] },
+            "protocolVersion": { "const": "1.0" },
+            "protocolFingerprint": { "type": "string", "pattern": "^fnv1a64:[a-f0-9]{16}$" },
+            "buildVersion": { "type": "string", "maxLength": 64 },
+            "uptimeMs": { "type": "integer", "minimum": 0, "maximum": 86400000 },
+            "lastSuccessfulRefreshAtMs": { "oneOf": [{ "$ref": "#/$defs/timestampMs" }, { "type": "null" }] },
+            "lastFailureCategory": { "type": ["string", "null"], "maxLength": 64 },
+            "refreshActive": { "type": "boolean" },
+            "shutdownPending": { "type": "boolean" }
+          }
+        }
+      ]
+    },
+    "projectSummary": {
+      "allOf": [
+        { "$ref": "#/$defs/observationMeta" },
+        {
+          "type": "object",
+          "required": [
+            "token",
+            "displayName",
+            "projectType",
+            "configurationPresent",
+            "sourceTreeAvailable",
+            "fingerprintState",
+            "buildArtifactAvailable",
+            "validationState",
+            "developmentOnly"
+          ],
+          "properties": {
+            "token": { "$ref": "#/$defs/token" },
+            "displayName": { "type": "string", "minLength": 1, "maxLength": 128 },
+            "projectType": { "enum": ["rojo"] },
+            "configurationPresent": { "type": "boolean" },
+            "sourceTreeAvailable": { "type": "boolean" },
+            "fingerprintState": { "enum": ["match", "mismatch", "missing", "unknown"] },
+            "buildArtifactAvailable": { "type": "boolean" },
+            "validationState": { "enum": ["validated", "stale", "unavailable", "unknown"] },
+            "developmentOnly": { "type": "boolean" }
+          }
+        }
+      ]
+    },
+    "toolchainItem": {
+      "allOf": [
+        { "$ref": "#/$defs/observationMeta" },
+        {
+          "type": "object",
+          "required": ["id", "displayName", "expectedVersion", "observedVersion", "hashState", "signatureState"],
+          "properties": {
+            "id": { "enum": ["rokit", "rojo", "wally", "selene", "stylua", "luau"] },
+            "displayName": { "type": "string", "maxLength": 64 },
+            "expectedVersion": { "type": "string", "maxLength": 32 },
+            "observedVersion": { "type": ["string", "null"], "maxLength": 512 },
+            "hashState": { "enum": ["match", "mismatch", "missing", "unknown"] },
+            "signatureState": { "enum": ["valid", "invalid", "not_signed", "not_applicable", "unknown"] }
+          }
+        }
+      ]
+    },
+    "toolchainSummary": {
+      "allOf": [
+        { "$ref": "#/$defs/observationMeta" },
+        {
+          "type": "object",
+          "required": ["items"],
+          "properties": {
+            "items": {
+              "type": "array",
+              "minItems": 6,
+              "maxItems": 6,
+              "items": { "$ref": "#/$defs/toolchainItem" }
+            }
+          }
+        }
+      ]
+    },
+    "studioSession": {
+      "allOf": [
+        { "$ref": "#/$defs/observationMeta" },
+        {
+          "type": "object",
+          "required": ["token", "version", "signatureState", "ownership", "mode", "placeDisplayName", "projectMatch", "controlEligible"],
+          "properties": {
+            "token": { "$ref": "#/$defs/token" },
+            "version": { "type": ["string", "null"], "maxLength": 64 },
+            "signatureState": { "enum": ["valid", "invalid", "unknown"] },
+            "ownership": { "$ref": "#/$defs/ownershipClass" },
+            "mode": { "enum": ["edit", "play", "unknown"] },
+            "placeDisplayName": { "type": ["string", "null"], "maxLength": 128 },
+            "projectMatch": { "enum": ["match", "mismatch", "unknown"] },
+            "controlEligible": { "const": false }
+          }
+        }
+      ]
+    },
+    "studioSummary": {
+      "allOf": [
+        { "$ref": "#/$defs/observationMeta" },
+        {
+          "type": "object",
+          "required": ["sessions", "selected"],
+          "properties": {
+            "sessions": { "type": "array", "maxItems": 16, "items": { "$ref": "#/$defs/studioSession" } },
+            "selected": { "oneOf": [{ "$ref": "#/$defs/studioSession" }, { "type": "null" }] }
+          }
+        }
+      ]
+    },
+    "rojoSummary": {
+      "allOf": [
+        { "$ref": "#/$defs/observationMeta" },
+        {
+          "type": "object",
+          "required": ["expectedVersion", "observedVersion", "processPresent", "projectMatch", "listenerState", "pluginConnection", "endpointClass"],
+          "properties": {
+            "expectedVersion": { "const": "7.7.0" },
+            "observedVersion": { "type": ["string", "null"], "maxLength": 64 },
+            "processPresent": { "type": "boolean" },
+            "projectMatch": { "enum": ["match", "mismatch", "unknown"] },
+            "listenerState": { "enum": ["loopback", "not_listening", "unknown"] },
+            "pluginConnection": { "enum": ["connected", "disconnected", "unknown"] },
+            "endpointClass": { "enum": ["expected_loopback", "other_loopback", "unavailable", "unknown"] }
+          }
+        }
+      ]
+    },
+    "studioMcpSummary": {
+      "allOf": [
+        { "$ref": "#/$defs/observationMeta" },
+        {
+          "type": "object",
+          "required": ["executableVerification", "processPresent", "clientConnected", "selectedStudioMatch", "toolInventoryCount", "readOnlyProbeAvailability", "lastProbe"],
+          "properties": {
+            "executableVerification": { "enum": ["verified", "mismatch", "unavailable", "unknown"] },
+            "processPresent": { "type": "boolean" },
+            "clientConnected": { "enum": ["yes", "no", "unknown"] },
+            "selectedStudioMatch": { "enum": ["match", "mismatch", "unknown"] },
+            "toolInventoryCount": { "type": ["integer", "null"], "minimum": 0, "maximum": 128 },
+            "readOnlyProbeAvailability": { "enum": ["available", "unavailable", "unknown"] },
+            "lastProbe": { "enum": ["succeeded", "failed", "not_run", "unknown"] }
+          }
+        }
+      ]
+    },
+    "warning": {
+      "type": "object",
+      "required": ["code", "message", "evidence"],
+      "properties": {
+        "code": { "type": "string", "pattern": "^RBX_[A-Z0-9_]+$", "maxLength": 64 },
+        "message": { "type": "string", "maxLength": 512 },
+        "evidence": { "$ref": "#/$defs/evidenceLevel" }
+      },
+      "additionalProperties": false
+    },
+    "activitySummary": {
+      "type": "object",
+      "required": ["retainedCount", "capacity", "lastEventAtMs"],
+      "properties": {
+        "retainedCount": { "type": "integer", "minimum": 0, "maximum": 200 },
+        "capacity": { "const": 200 },
+        "lastEventAtMs": { "oneOf": [{ "$ref": "#/$defs/timestampMs" }, { "type": "null" }] }
+      },
+      "additionalProperties": false
+    },
+    "activeRefresh": {
+      "type": "object",
+      "required": ["operationToken", "state", "startedAtMs", "deadlineAtMs"],
+      "properties": {
+        "operationToken": { "$ref": "#/$defs/token" },
+        "state": { "enum": ["Queued", "Acquiring", "Running", "Cancelling"] },
+        "startedAtMs": { "$ref": "#/$defs/timestampMs" },
+        "deadlineAtMs": { "$ref": "#/$defs/timestampMs" }
+      },
+      "additionalProperties": false
+    },
+    "terminalRefresh": {
+      "type": "object",
+      "required": ["operationToken", "state", "outcome", "startedAtMs", "deadlineAtMs", "completedAtMs"],
+      "properties": {
+        "operationToken": { "$ref": "#/$defs/token" },
+        "state": { "const": "Completed" },
+        "outcome": { "enum": ["Succeeded", "Failed", "Cancelled", "TimedOut", "Rejected"] },
+        "startedAtMs": { "$ref": "#/$defs/timestampMs" },
+        "deadlineAtMs": { "$ref": "#/$defs/timestampMs" },
+        "completedAtMs": { "$ref": "#/$defs/timestampMs" }
+      },
+      "additionalProperties": false
+    },
+    "snapshot": {
+      "type": "object",
+      "required": [
+        "snapshotToken",
+        "overall",
+        "host",
+        "projects",
+        "selectedProject",
+        "toolchain",
+        "studio",
+        "rojo",
+        "studioMcp",
+        "warnings",
+        "activity",
+        "activeRefresh",
+        "lastRefresh",
+        "timestamps",
+        "providerTimedOut"
+      ],
+      "properties": {
+        "snapshotToken": { "$ref": "#/$defs/token" },
+        "overall": { "$ref": "#/$defs/availability" },
+        "host": { "$ref": "#/$defs/hostHealth" },
+        "projects": { "type": "array", "maxItems": 8, "items": { "$ref": "#/$defs/projectSummary" } },
+        "selectedProject": { "oneOf": [{ "$ref": "#/$defs/projectSummary" }, { "type": "null" }] },
+        "toolchain": { "$ref": "#/$defs/toolchainSummary" },
+        "studio": { "$ref": "#/$defs/studioSummary" },
+        "rojo": { "$ref": "#/$defs/rojoSummary" },
+        "studioMcp": { "$ref": "#/$defs/studioMcpSummary" },
+        "warnings": { "type": "array", "maxItems": 32, "items": { "$ref": "#/$defs/warning" } },
+        "activity": { "$ref": "#/$defs/activitySummary" },
+        "activeRefresh": { "oneOf": [{ "$ref": "#/$defs/activeRefresh" }, { "type": "null" }] },
+        "lastRefresh": { "oneOf": [{ "$ref": "#/$defs/terminalRefresh" }, { "type": "null" }] },
+        "timestamps": {
+          "type": "object",
+          "required": ["capturedAtMs", "dataAgeMs"],
+          "properties": {
+            "capturedAtMs": { "$ref": "#/$defs/timestampMs" },
+            "dataAgeMs": { "type": "integer", "minimum": 0, "maximum": 86400000 }
+          },
+          "additionalProperties": false
+        },
+        "providerTimedOut": { "type": "boolean" }
+      },
+      "additionalProperties": true
+    },
+    "activityEvent": {
+      "type": "object",
+      "required": ["token", "timestampMs", "category", "severity", "message", "projectToken", "studioToken"],
+      "properties": {
+        "token": { "$ref": "#/$defs/token" },
+        "timestampMs": { "$ref": "#/$defs/timestampMs" },
+        "category": { "enum": ["host", "project", "toolchain", "studio", "rojo", "studio_mcp", "refresh", "security"] },
+        "severity": { "enum": ["info", "warning", "error"] },
+        "message": { "type": "string", "minLength": 1, "maxLength": 512 },
+        "projectToken": { "oneOf": [{ "$ref": "#/$defs/token" }, { "type": "null" }] },
+        "studioToken": { "oneOf": [{ "$ref": "#/$defs/token" }, { "type": "null" }] }
+      },
+      "additionalProperties": false
+    },
+    "structuredError": {
+      "type": "object",
+      "required": ["code", "category", "retryable"],
+      "properties": {
+        "code": { "type": "string", "pattern": "^RBX_[A-Z0-9_]+$", "maxLength": 64 },
+        "category": { "type": "string", "maxLength": 64 },
+        "retryable": { "type": "boolean" },
+        "publicDetails": { "type": "object", "maxProperties": 8 },
+        "operationToken": { "oneOf": [{ "$ref": "#/$defs/token" }, { "type": "null" }] }
+      },
+      "additionalProperties": false
+    },
+    "jsonRpcError": {
+      "type": "object",
+      "required": ["code", "message", "data"],
+      "properties": {
+        "code": { "type": "integer", "minimum": -32768, "maximum": -32000 },
+        "message": { "type": "string", "maxLength": 512 },
+        "data": { "$ref": "#/$defs/structuredError" }
+      },
+      "additionalProperties": false
+    },
+    "notificationBase": {
+      "type": "object",
+      "required": ["sessionNonce", "sequence", "atMs"],
+      "properties": {
+        "sessionNonce": { "$ref": "#/$defs/token" },
+        "sequence": { "type": "integer", "minimum": 1, "maximum": 9007199254740991 },
+        "atMs": { "$ref": "#/$defs/timestampMs" }
+      },
+      "additionalProperties": true
+    },
+    "emptyParams": {
+      "type": ["object", "null"],
+      "maxProperties": 0
+    },
+    "projectTokenParams": {
+      "type": "object",
+      "required": ["projectToken"],
+      "properties": { "projectToken": { "$ref": "#/$defs/token" } },
+      "additionalProperties": false
+    },
+    "studioTokenParams": {
+      "type": "object",
+      "required": ["studioToken"],
+      "properties": { "studioToken": { "$ref": "#/$defs/token" } },
+      "additionalProperties": false
+    },
+    "activityListParams": {
+      "type": ["object", "null"],
+      "properties": {
+        "offset": { "type": "integer", "minimum": 0, "maximum": 200 },
+        "limit": { "type": "integer", "minimum": 1, "maximum": 50 },
+        "category": { "enum": ["host", "project", "toolchain", "studio", "rojo", "studio_mcp", "refresh", "security"] },
+        "severity": { "enum": ["info", "warning", "error"] }
+      },
+      "additionalProperties": false
+    },
+    "refreshStartParams": {
+      "type": ["object", "null"],
+      "properties": {
+        "deadlineMs": { "type": "integer", "minimum": 1000, "maximum": 15000 }
+      },
+      "additionalProperties": false
+    },
+    "refreshCancelParams": {
+      "type": "object",
+      "required": ["operationToken"],
+      "properties": { "operationToken": { "$ref": "#/$defs/token" } },
+      "additionalProperties": false
+    },
+    "cancelRequestParams": {
+      "type": "object",
+      "required": ["id"],
+      "properties": { "id": { "$ref": "#/$defs/requestId" } },
+      "additionalProperties": false
+    },
+    "projectsListResult": {
+      "type": "object",
+      "required": ["projects", "selectedProjectToken"],
+      "properties": {
+        "projects": { "type": "array", "maxItems": 8, "items": { "$ref": "#/$defs/projectSummary" } },
+        "selectedProjectToken": { "oneOf": [{ "$ref": "#/$defs/token" }, { "type": "null" }] }
+      },
+      "additionalProperties": false
+    },
+    "activityListResult": {
+      "type": "object",
+      "required": ["events", "offset", "limit", "total", "nextOffset"],
+      "properties": {
+        "events": { "type": "array", "maxItems": 50, "items": { "$ref": "#/$defs/activityEvent" } },
+        "offset": { "type": "integer", "minimum": 0, "maximum": 200 },
+        "limit": { "type": "integer", "minimum": 1, "maximum": 50 },
+        "total": { "type": "integer", "minimum": 0, "maximum": 200 },
+        "nextOffset": { "type": ["integer", "null"], "minimum": 0, "maximum": 200 }
+      },
+      "additionalProperties": false
+    },
+    "refreshCancelResult": {
+      "type": "object",
+      "required": ["operationToken", "state", "cancellationRequested"],
+      "properties": {
+        "operationToken": { "$ref": "#/$defs/token" },
+        "state": { "const": "Cancelling" },
+        "cancellationRequested": { "const": true }
+      },
+      "additionalProperties": false
+    },
+    "shutdownResult": {
+      "type": "object",
+      "required": ["accepted"],
+      "properties": { "accepted": { "const": true } },
+      "additionalProperties": false
+    },
+    "jsonRpcRequest": {
+      "oneOf": [
+        {
+          "type": "object",
+          "required": ["jsonrpc", "id", "method", "params"],
+          "properties": {
+            "jsonrpc": { "const": "2.0" },
+            "id": { "$ref": "#/$defs/requestId" },
+            "method": { "const": "initialize" },
+            "params": { "$ref": "#/$defs/initializeParams" }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": ["jsonrpc", "id", "method"],
+          "properties": {
+            "jsonrpc": { "const": "2.0" },
+            "id": { "$ref": "#/$defs/requestId" },
+            "method": { "enum": ["health/get", "snapshot/get", "projects/list", "toolchain/get", "studio/list", "rojo/get", "studioMcp/get", "shutdown"] },
+            "params": { "$ref": "#/$defs/emptyParams" }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": ["jsonrpc", "id", "method", "params"],
+          "properties": {
+            "jsonrpc": { "const": "2.0" },
+            "id": { "$ref": "#/$defs/requestId" },
+            "method": { "const": "project/get" },
+            "params": { "$ref": "#/$defs/projectTokenParams" }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": ["jsonrpc", "id", "method", "params"],
+          "properties": {
+            "jsonrpc": { "const": "2.0" },
+            "id": { "$ref": "#/$defs/requestId" },
+            "method": { "const": "studio/get" },
+            "params": { "$ref": "#/$defs/studioTokenParams" }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": ["jsonrpc", "id", "method"],
+          "properties": {
+            "jsonrpc": { "const": "2.0" },
+            "id": { "$ref": "#/$defs/requestId" },
+            "method": { "const": "activity/list" },
+            "params": { "$ref": "#/$defs/activityListParams" }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": ["jsonrpc", "id", "method"],
+          "properties": {
+            "jsonrpc": { "const": "2.0" },
+            "id": { "$ref": "#/$defs/requestId" },
+            "method": { "const": "refresh/start" },
+            "params": { "$ref": "#/$defs/refreshStartParams" }
+          },
+          "additionalProperties": false
+        },
+        {
+          "type": "object",
+          "required": ["jsonrpc", "id", "method", "params"],
+          "properties": {
+            "jsonrpc": { "const": "2.0" },
+            "id": { "$ref": "#/$defs/requestId" },
+            "method": { "const": "refresh/cancel" },
+            "params": { "$ref": "#/$defs/refreshCancelParams" }
+          },
+          "additionalProperties": false
+        }
+      ]
+    },
+    "clientNotification": {
+      "type": "object",
+      "required": ["jsonrpc", "method", "params"],
+      "properties": {
+        "jsonrpc": { "const": "2.0" },
+        "method": { "const": "$/cancelRequest" },
+        "params": { "$ref": "#/$defs/cancelRequestParams" }
+      },
+      "additionalProperties": false
+    },
+    "jsonRpcSuccessResponse": {
+      "type": "object",
+      "required": ["jsonrpc", "id", "result"],
+      "properties": {
+        "jsonrpc": { "const": "2.0" },
+        "id": { "$ref": "#/$defs/requestId" },
+        "result": {
+          "anyOf": [
+            { "$ref": "#/$defs/initializeResult" },
+            { "$ref": "#/$defs/hostHealth" },
+            { "$ref": "#/$defs/snapshot" },
+            { "$ref": "#/$defs/projectsListResult" },
+            { "$ref": "#/$defs/projectSummary" },
+            { "$ref": "#/$defs/toolchainSummary" },
+            { "$ref": "#/$defs/studioSummary" },
+            { "$ref": "#/$defs/studioSession" },
+            { "$ref": "#/$defs/rojoSummary" },
+            { "$ref": "#/$defs/studioMcpSummary" },
+            { "$ref": "#/$defs/activityListResult" },
+            { "$ref": "#/$defs/activeRefresh" },
+            { "$ref": "#/$defs/refreshCancelResult" },
+            { "$ref": "#/$defs/shutdownResult" }
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "jsonRpcErrorResponse": {
+      "type": "object",
+      "required": ["jsonrpc", "id", "error"],
+      "properties": {
+        "jsonrpc": { "const": "2.0" },
+        "id": { "oneOf": [{ "$ref": "#/$defs/requestId" }, { "type": "null" }] },
+        "error": { "$ref": "#/$defs/jsonRpcError" }
+      },
+      "additionalProperties": false
+    },
+    "hostStatusChangedParams": {
+      "allOf": [
+        { "$ref": "#/$defs/notificationBase" },
+        { "type": "object", "required": ["host"], "properties": { "host": { "$ref": "#/$defs/hostHealth" } } }
+      ]
+    },
+    "snapshotUpdatedParams": {
+      "allOf": [
+        { "$ref": "#/$defs/notificationBase" },
+        {
+          "type": "object",
+          "required": ["snapshotToken", "overall", "capturedAtMs"],
+          "properties": {
+            "snapshotToken": { "$ref": "#/$defs/token" },
+            "overall": { "$ref": "#/$defs/availability" },
+            "capturedAtMs": { "$ref": "#/$defs/timestampMs" }
+          }
+        }
+      ]
+    },
+    "refreshStartedParams": {
+      "allOf": [
+        { "$ref": "#/$defs/notificationBase" },
+        {
+          "type": "object",
+          "required": ["operationToken", "state", "startedAtMs", "deadlineAtMs"],
+          "properties": {
+            "operationToken": { "$ref": "#/$defs/token" },
+            "state": { "const": "Acquiring" },
+            "startedAtMs": { "$ref": "#/$defs/timestampMs" },
+            "deadlineAtMs": { "$ref": "#/$defs/timestampMs" }
+          }
+        }
+      ]
+    },
+    "refreshProgressParams": {
+      "allOf": [
+        { "$ref": "#/$defs/notificationBase" },
+        {
+          "type": "object",
+          "required": ["operationToken", "state", "provider", "availability", "completedProviders", "totalProviders"],
+          "properties": {
+            "operationToken": { "$ref": "#/$defs/token" },
+            "state": { "const": "Running" },
+            "provider": { "enum": ["project", "toolchain", "studio", "rojo", "studioMcp"] },
+            "availability": { "$ref": "#/$defs/availability" },
+            "completedProviders": { "type": "integer", "minimum": 1, "maximum": 5 },
+            "totalProviders": { "const": 5 }
+          }
+        }
+      ]
+    },
+    "refreshCompletedParams": {
+      "allOf": [
+        { "$ref": "#/$defs/notificationBase" },
+        {
+          "type": "object",
+          "required": ["operationToken", "state", "outcome", "startedAtMs", "deadlineAtMs", "completedAtMs"],
+          "properties": {
+            "operationToken": { "$ref": "#/$defs/token" },
+            "state": { "const": "Completed" },
+            "outcome": { "enum": ["Succeeded", "Failed", "Cancelled", "TimedOut", "Rejected"] },
+            "startedAtMs": { "$ref": "#/$defs/timestampMs" },
+            "deadlineAtMs": { "$ref": "#/$defs/timestampMs" },
+            "completedAtMs": { "$ref": "#/$defs/timestampMs" }
+          }
+        }
+      ]
+    },
+    "activityAddedParams": {
+      "allOf": [
+        { "$ref": "#/$defs/notificationBase" },
+        { "type": "object", "required": ["event"], "properties": { "event": { "$ref": "#/$defs/activityEvent" } } }
+      ]
+    },
+    "providerStatusParams": {
+      "allOf": [
+        { "$ref": "#/$defs/notificationBase" },
+        {
+          "type": "object",
+          "required": ["provider", "previousAvailability", "availability", "reason"],
+          "properties": {
+            "provider": { "enum": ["project", "toolchain", "studio", "rojo", "studioMcp"] },
+            "previousAvailability": { "$ref": "#/$defs/availability" },
+            "availability": { "$ref": "#/$defs/availability" },
+            "reason": { "$ref": "#/$defs/reason" }
+          }
+        }
+      ]
+    },
+    "serverNotification": {
+      "oneOf": [
+        { "type": "object", "required": ["jsonrpc", "method", "params"], "properties": { "jsonrpc": { "const": "2.0" }, "method": { "const": "host/statusChanged" }, "params": { "$ref": "#/$defs/hostStatusChangedParams" } }, "additionalProperties": false },
+        { "type": "object", "required": ["jsonrpc", "method", "params"], "properties": { "jsonrpc": { "const": "2.0" }, "method": { "const": "snapshot/updated" }, "params": { "$ref": "#/$defs/snapshotUpdatedParams" } }, "additionalProperties": false },
+        { "type": "object", "required": ["jsonrpc", "method", "params"], "properties": { "jsonrpc": { "const": "2.0" }, "method": { "const": "refresh/started" }, "params": { "$ref": "#/$defs/refreshStartedParams" } }, "additionalProperties": false },
+        { "type": "object", "required": ["jsonrpc", "method", "params"], "properties": { "jsonrpc": { "const": "2.0" }, "method": { "const": "refresh/progress" }, "params": { "$ref": "#/$defs/refreshProgressParams" } }, "additionalProperties": false },
+        { "type": "object", "required": ["jsonrpc", "method", "params"], "properties": { "jsonrpc": { "const": "2.0" }, "method": { "const": "refresh/completed" }, "params": { "$ref": "#/$defs/refreshCompletedParams" } }, "additionalProperties": false },
+        { "type": "object", "required": ["jsonrpc", "method", "params"], "properties": { "jsonrpc": { "const": "2.0" }, "method": { "const": "activity/added" }, "params": { "$ref": "#/$defs/activityAddedParams" } }, "additionalProperties": false },
+        { "type": "object", "required": ["jsonrpc", "method", "params"], "properties": { "jsonrpc": { "const": "2.0" }, "method": { "enum": ["provider/degraded", "provider/recovered"] }, "params": { "$ref": "#/$defs/providerStatusParams" } }, "additionalProperties": false }
+      ]
+    }
+  }
+}

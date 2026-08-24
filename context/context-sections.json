@@ -1,0 +1,4786 @@
+{
+  "version": 1,
+  "generatedFrom": {
+    "sourceDigest": "ae393f61c1fcf6007b85eef015fd9cbfa316b334af8fd91e0ac5d930cf2913e2",
+    "algorithm": "sha256-path-content-manifest-v1"
+  },
+  "documents": [
+    {
+      "id": "context.current-architecture",
+      "title": "Current Architecture",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "scope": "project-architecture",
+      "status": "current",
+      "aliases": [
+        "architecture"
+      ],
+      "routes": [
+        "project-architecture.current",
+        "harness"
+      ],
+      "contentHash": "d77ebce207f89793c561e497f503aeb359b1fa4efd11f3d3599199fafd6dd489"
+    },
+    {
+      "id": "context.entity",
+      "title": "Entity Context",
+      "file": "docs/context/ENTITY_CONTEXT.md",
+      "scope": "game-entity",
+      "status": "current",
+      "aliases": [
+        "exact entity routing"
+      ],
+      "routes": [
+        "game-entity.exact"
+      ],
+      "contentHash": "d4f9f51bb5984d66136a3f20d0216c421a72a894fceb49641e475f4d16973a23"
+    },
+    {
+      "id": "context.error-catalog",
+      "title": "Error Catalog",
+      "file": "docs/context/ERROR_CATALOG.md",
+      "scope": "host-errors",
+      "status": "current-read-only",
+      "aliases": [
+        "error codes",
+        "host failures"
+      ],
+      "routes": [
+        "harness.host-protocol",
+        "harness.diagnostics"
+      ],
+      "contentHash": "bde80cbd637f894a60566836e92a868301e3d3a08ad94b4e0db29bd7a0a108ab"
+    },
+    {
+      "id": "context.game-system",
+      "title": "Game System Context",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "scope": "game-system",
+      "status": "current",
+      "aliases": [
+        "game systems"
+      ],
+      "routes": [
+        "game.character",
+        "game.movement",
+        "game.camera",
+        "game.inventory",
+        "game.equipment",
+        "game.items",
+        "game.economy",
+        "game.shops",
+        "game.rewards",
+        "game.progression",
+        "game.quests",
+        "game.match",
+        "game.round",
+        "game.lobby",
+        "game.matchmaking",
+        "game.world",
+        "game.interactions",
+        "game.npc",
+        "game.enemy-ai",
+        "game.combat",
+        "game.vehicles",
+        "game.weapons",
+        "game.abilities",
+        "game.status-effects",
+        "game.building",
+        "game.admin",
+        "game.analytics",
+        "game.ui",
+        "game.input",
+        "game.audio",
+        "game.animation",
+        "game.combat.architecture",
+        "game.combat.server-authority",
+        "game.combat.health",
+        "game.combat.damage",
+        "game.combat.melee",
+        "game.combat.ranged",
+        "game.combat.projectiles",
+        "game.combat.hit-detection",
+        "game.combat.hitboxes",
+        "game.combat.raycasting",
+        "game.combat.cooldowns",
+        "game.combat.combos",
+        "game.combat.blocking",
+        "game.combat.parrying",
+        "game.combat.abilities",
+        "game.combat.status-effects",
+        "game.combat.team-rules",
+        "game.combat.kill-credit",
+        "game.combat.rewards",
+        "game.combat.animation",
+        "game.combat.effects",
+        "game.combat.camera",
+        "game.combat.networking",
+        "game.combat.anti-abuse",
+        "game.combat.performance",
+        "game.combat.testing",
+        "game.vehicles.architecture",
+        "game.vehicles.chassis",
+        "game.vehicles.body",
+        "game.vehicles.engine",
+        "game.vehicles.motor",
+        "game.vehicles.transmission",
+        "game.vehicles.drivetrain",
+        "game.vehicles.differential",
+        "game.vehicles.axles",
+        "game.vehicles.suspension",
+        "game.vehicles.spring-damper",
+        "game.vehicles.wheels",
+        "game.vehicles.tires",
+        "game.vehicles.traction",
+        "game.vehicles.steering",
+        "game.vehicles.brakes",
+        "game.vehicles.handbrake",
+        "game.vehicles.seats",
+        "game.vehicles.input",
+        "game.vehicles.mobile-input",
+        "game.vehicles.gamepad-input",
+        "game.vehicles.camera",
+        "game.vehicles.physics",
+        "game.vehicles.network-ownership",
+        "game.vehicles.replication",
+        "game.vehicles.damage",
+        "game.vehicles.repair",
+        "game.vehicles.fuel",
+        "game.vehicles.customization",
+        "game.vehicles.paint",
+        "game.vehicles.upgrades",
+        "game.vehicles.audio",
+        "game.vehicles.effects",
+        "game.vehicles.spawn",
+        "game.vehicles.despawn",
+        "game.vehicles.persistence",
+        "game.vehicles.shop",
+        "game.vehicles.performance",
+        "game.vehicles.testing"
+      ],
+      "contentHash": "982146f5fbb8b20e74e561612d1a9958534a7fb53e44c9fa6fd30e8dd81a7efd"
+    },
+    {
+      "id": "context.implementation-invariants",
+      "title": "Implementation Invariants",
+      "file": "docs/context/IMPLEMENTATION_INVARIANTS.md",
+      "scope": "harness",
+      "status": "current",
+      "aliases": [
+        "non-negotiable rules"
+      ],
+      "routes": [
+        "project-architecture.current",
+        "code-quality.general",
+        "security.trust-boundaries",
+        "testing.general"
+      ],
+      "contentHash": "15e9f296994f09a548d29eadbfbcf3c01d350ad7c90578379bf990237c04b4c5"
+    },
+    {
+      "id": "context.index",
+      "title": "Context Documentation Index",
+      "file": "docs/context/README.md",
+      "scope": "documentation",
+      "status": "current",
+      "aliases": [
+        "context index",
+        "knowledge index"
+      ],
+      "routes": [
+        "documentation.context-system"
+      ],
+      "contentHash": "178f3bfab7eccb722ebdc0ec30a3395009247f31a623a1f526a6f23d420d2972"
+    },
+    {
+      "id": "context.known-limitations",
+      "title": "Known Limitations",
+      "file": "docs/context/KNOWN_LIMITATIONS.md",
+      "scope": "documentation",
+      "status": "current",
+      "aliases": [
+        "current blockers"
+      ],
+      "routes": [
+        "performance.general",
+        "performance.memory-lifetime"
+      ],
+      "contentHash": "b2e55e0495f964d30f3884fea339ab49ccdfdb356ebf8084cb0e29d80e4f9006"
+    },
+    {
+      "id": "context.loading-policy",
+      "title": "Context Loading Policy",
+      "file": "docs/context/CONTEXT_LOADING_POLICY.md",
+      "scope": "documentation",
+      "status": "current",
+      "aliases": [
+        "loading limits"
+      ],
+      "routes": [
+        "documentation.context-system",
+        "debugging.root-cause"
+      ],
+      "contentHash": "c47c1466e92fe82fa4e7ae8516d0c93d1b83435f69848ece62e9cb1edd1dec06"
+    },
+    {
+      "id": "context.mutation-authorization-model",
+      "title": "Mutation Authorization Model",
+      "file": "docs/context/MUTATION_AUTHORIZATION_MODEL.md",
+      "scope": "security-architecture",
+      "status": "planned-inactive",
+      "aliases": [
+        "mutation authorization",
+        "write authority"
+      ],
+      "routes": [
+        "harness.control-mcp",
+        "harness.security"
+      ],
+      "contentHash": "83421bfec5167964aab31cc7769c04084d6db13e4413ed04b46262b6e5499bae"
+    },
+    {
+      "id": "context.packaging",
+      "title": "Packaging Context",
+      "file": "docs/context/PACKAGING_CONTEXT.md",
+      "scope": "packaging",
+      "status": "current",
+      "aliases": [
+        "package disambiguation"
+      ],
+      "routes": [
+        "packaging.desktop-electron",
+        "packaging.windows-installer",
+        "packaging.windows-portable",
+        "packaging.desktop-bundled-binary",
+        "packaging.roblox-place-build",
+        "packaging.roblox-model",
+        "packaging.roblox-package",
+        "packaging.roblox-asset",
+        "packaging.roblox-studio-plugin",
+        "packaging.wally-library",
+        "packaging.rojo-project",
+        "packaging.test-harness",
+        "packaging.release-candidate",
+        "packaging.publishing",
+        "packaging.signing",
+        "packaging.licenses"
+      ],
+      "contentHash": "876f6f197c34e5f45f5a53a3e1ea41755955ecbb6a0ee102b5badc4eeab0b1f0"
+    },
+    {
+      "id": "context.packaging-runtime-contract",
+      "title": "Packaging Runtime Contract",
+      "file": "docs/context/PACKAGING_RUNTIME_CONTRACT.md",
+      "scope": "desktop-packaging",
+      "status": "planned-unaccepted",
+      "aliases": [
+        "packaged runtime",
+        "desktop acceptance"
+      ],
+      "routes": [
+        "harness.packaging",
+        "harness.releases"
+      ],
+      "contentHash": "28e82223e22bd13492f0d74427a0f4d95c65211ed3f6e6ddd7d019e6cd4f26cf"
+    },
+    {
+      "id": "context.provider-evidence",
+      "title": "Host Provider Evidence Model",
+      "file": "docs/context/HOST_PROVIDER_EVIDENCE_MODEL.md",
+      "scope": "harness",
+      "status": "current",
+      "aliases": [
+        "provider evidence"
+      ],
+      "routes": [
+        "harness.diagnostics",
+        "harness.host-state"
+      ],
+      "contentHash": "5fd587217c1c43837bf9993d1ba05dfa98400fee7b8522505387553fac96df81"
+    },
+    {
+      "id": "context.roblox-platform",
+      "title": "Roblox Platform Context",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "scope": "roblox-platform",
+      "status": "current",
+      "aliases": [
+        "Roblox platform routing"
+      ],
+      "routes": [
+        "roblox.platform.luau",
+        "roblox.platform.engine-api",
+        "roblox.platform.studio",
+        "roblox.platform.studio-mcp",
+        "roblox.platform.rojo",
+        "roblox.platform.client-server",
+        "roblox.platform.remotes",
+        "roblox.platform.security",
+        "roblox.platform.data-store",
+        "roblox.platform.memory-store",
+        "roblox.platform.messaging",
+        "roblox.platform.teleport",
+        "roblox.platform.matchmaking",
+        "roblox.platform.streaming",
+        "roblox.platform.physics",
+        "roblox.platform.network-ownership",
+        "roblox.platform.characters",
+        "roblox.platform.humanoid",
+        "roblox.platform.ui",
+        "roblox.platform.input",
+        "roblox.platform.mobile",
+        "roblox.platform.gamepad",
+        "roblox.platform.accessibility",
+        "roblox.platform.audio",
+        "roblox.platform.animation",
+        "roblox.platform.camera",
+        "roblox.platform.assets",
+        "roblox.platform.packages",
+        "roblox.platform.creator-store",
+        "roblox.platform.monetization",
+        "roblox.platform.receipts",
+        "roblox.platform.chat",
+        "roblox.platform.text-filtering",
+        "roblox.platform.localization",
+        "roblox.platform.analytics",
+        "roblox.platform.performance",
+        "roblox.platform.memory",
+        "roblox.platform.parallel-luau",
+        "roblox.platform.open-cloud",
+        "roblox.platform.release-notes",
+        "roblox.platform.deprecations"
+      ],
+      "contentHash": "d62700b56769ad25ef2e3a9eaa7faefd05070baf12f2894b3b039897c920750a"
+    },
+    {
+      "id": "context.rojo-authority-and-sync",
+      "title": "Rojo Authority and Synchronization",
+      "file": "docs/context/ROJO_AUTHORITY_AND_SYNC.md",
+      "scope": "rojo-control",
+      "status": "planned-inactive",
+      "aliases": [
+        "rojo authority",
+        "rojo sync proof"
+      ],
+      "routes": [
+        "harness.rojo-supervisor",
+        "harness.control-mcp"
+      ],
+      "contentHash": "7ee1a6fedee4b505e63563288fc1defa62fd3058059726a9a359e935c44b54a3"
+    },
+    {
+      "id": "context.router",
+      "title": "Context Router",
+      "file": "docs/context/CONTEXT_ROUTER.md",
+      "scope": "documentation",
+      "status": "current",
+      "aliases": [
+        "router",
+        "context planner"
+      ],
+      "routes": [
+        "documentation.context-system"
+      ],
+      "contentHash": "3e5b0dfbb0df34cf624ad950ac74a934ba910ae56b57716e27fb4ef0817567d5"
+    },
+    {
+      "id": "context.source-of-truth",
+      "title": "Source of Truth",
+      "file": "docs/context/SOURCE_OF_TRUTH.md",
+      "scope": "documentation",
+      "status": "current",
+      "aliases": [
+        "truth policy",
+        "evidence precedence"
+      ],
+      "routes": [
+        "documentation.context-system",
+        "historical.milestones"
+      ],
+      "contentHash": "d7bb7ed9d07072da834e5d6a57b8e6c024ab256c0e8c10af479c1d7f5ca4a2da"
+    },
+    {
+      "id": "context.status-vocabulary",
+      "title": "Status Vocabulary",
+      "file": "docs/context/STATUS_VOCABULARY.md",
+      "scope": "documentation",
+      "status": "current",
+      "aliases": [
+        "status meanings"
+      ],
+      "routes": [
+        "harness.host-state"
+      ],
+      "contentHash": "7cd07a8963fffc23434622082787d1eccb2c5e3dda31a0603ac2e769f30f05eb"
+    },
+    {
+      "id": "context.studio-control-contract",
+      "title": "Studio Control Contract",
+      "file": "docs/context/STUDIO_CONTROL_CONTRACT.md",
+      "scope": "studio-control",
+      "status": "planned-inactive",
+      "aliases": [
+        "studio authority",
+        "studio control"
+      ],
+      "routes": [
+        "harness.studio-mcp-client",
+        "harness.control-mcp"
+      ],
+      "contentHash": "bf21a4aa54e6b770f570afd7c5bc8bf9aa8e30227916404c89b961c4f2fc24c8"
+    },
+    {
+      "id": "context.test-execution-policy",
+      "title": "Test Execution Policy",
+      "file": "docs/context/TEST_EXECUTION_POLICY.md",
+      "scope": "test-orchestration",
+      "status": "planned-inactive",
+      "aliases": [
+        "studio test policy",
+        "test execution"
+      ],
+      "routes": [
+        "harness.test-orchestrator",
+        "harness.validation"
+      ],
+      "contentHash": "088552e395afc4e51ed2c50cbfaa93d9f2213cfed00a36a94280fb0f15954454"
+    },
+    {
+      "id": "template.entity-context",
+      "title": "Entity Context Template",
+      "file": "docs/context/templates/ENTITY_CONTEXT_TEMPLATE.md",
+      "scope": "documentation",
+      "status": "template",
+      "aliases": [
+        "entity template"
+      ],
+      "routes": [],
+      "contentHash": "12b42f23b6a2ba5f0cade068ca0691f03933d982b16d88d889489c0db5fe2674"
+    },
+    {
+      "id": "template.feature-context",
+      "title": "Feature Context Template",
+      "file": "docs/context/templates/FEATURE_CONTEXT_TEMPLATE.md",
+      "scope": "documentation",
+      "status": "template",
+      "aliases": [
+        "feature template"
+      ],
+      "routes": [],
+      "contentHash": "3b93fa439333fc0c1ae7455d01d33ced0d9aa915af7219695a468dca4b7653a5"
+    },
+    {
+      "id": "template.source-research",
+      "title": "Source Research Template",
+      "file": "docs/context/templates/SOURCE_RESEARCH_TEMPLATE.md",
+      "scope": "documentation",
+      "status": "template",
+      "aliases": [
+        "research template"
+      ],
+      "routes": [],
+      "contentHash": "251634704032081a2f0d72ec833f2c3f610d7eb2c74e6d2259cc18bc05c6d4da"
+    },
+    {
+      "id": "template.system-context",
+      "title": "System Context Template",
+      "file": "docs/context/templates/SYSTEM_CONTEXT_TEMPLATE.md",
+      "scope": "documentation",
+      "status": "template",
+      "aliases": [
+        "system template"
+      ],
+      "routes": [],
+      "contentHash": "ebfa13f273a9c0d847e448bb4d55d3d55598226af24c1b27cdb21461cea5c71a"
+    },
+    {
+      "id": "template.topic-context",
+      "title": "Topic Context Template",
+      "file": "docs/context/templates/TOPIC_CONTEXT_TEMPLATE.md",
+      "scope": "documentation",
+      "status": "template",
+      "aliases": [
+        "topic template"
+      ],
+      "routes": [],
+      "contentHash": "58b252d7717ed7560910a468e5985bd16f46cfc803266342c02530147b8478a1"
+    },
+    {
+      "id": "template.vehicle-context",
+      "title": "Vehicle Context Template",
+      "file": "docs/context/templates/VEHICLE_CONTEXT_TEMPLATE.md",
+      "scope": "documentation",
+      "status": "template",
+      "aliases": [
+        "vehicle template"
+      ],
+      "routes": [],
+      "contentHash": "1b9aab1f33d6ff043cb3294a2f3d141a730e6f1fa40c5be131fa98122255f01e"
+    },
+    {
+      "id": "template.weapon-context",
+      "title": "Weapon Context Template",
+      "file": "docs/context/templates/WEAPON_CONTEXT_TEMPLATE.md",
+      "scope": "documentation",
+      "status": "template",
+      "aliases": [
+        "weapon template"
+      ],
+      "routes": [],
+      "contentHash": "b7bd678052c335e7f35c4e9dd78a46d2cc38c6b4fc1f5233a76b2d0e08d57175"
+    }
+  ],
+  "sections": [
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "context.current-architecture.contracts",
+      "heading": "Existing contracts",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 406,
+      "lineEnd": 409,
+      "byteStart": 25430,
+      "byteEnd": 25885,
+      "contentHash": "8a331c555519b7766bb53e1172c10b4303a06f357f0994fcea0f336b3f8d128a",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.host-protocol"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "context.current-architecture.packaging-runtime",
+      "heading": "Missing package runtime",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 424,
+      "lineEnd": 427,
+      "byteStart": 27010,
+      "byteEnd": 27294,
+      "contentHash": "741d5720906df14a5a28857bd09adf7ef814bff43098c3414138ae306bf26b13",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.packaging"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "context.current-architecture.rust-host",
+      "heading": "Rust host",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 389,
+      "lineEnd": 403,
+      "byteStart": 24312,
+      "byteEnd": 25307,
+      "contentHash": "090554eb2d708d70d14b3c7c2c07f2e0a38fa0ffe644dbc5326dc5dbaccbd285",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.host-state"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "context.current-architecture.smoke-project",
+      "heading": "Existing smoke project",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 412,
+      "lineEnd": 415,
+      "byteStart": 26012,
+      "byteEnd": 26488,
+      "contentHash": "4da67758b23df3789208ad726c7e8fd753327e1e74044294f19dd4fd7e52e08a",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.project-index"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "context.current-architecture.ui-controller",
+      "heading": "UI controller",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 372,
+      "lineEnd": 386,
+      "byteStart": 23090,
+      "byteEnd": 24192,
+      "contentHash": "a1a67c1c138f5721cc6169bd04f7d59e4a3daed07da1dbe1eb4eb9b00ba4649a",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.renderer",
+        "harness.ipc"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "harness.assets",
+      "heading": "Desktop assets",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 287,
+      "lineEnd": 301,
+      "byteStart": 18272,
+      "byteEnd": 18945,
+      "contentHash": "a4b62c1bfce3eca7126f3b27c1dc96bee84248f28323206a07bac1a2ff9dde8c",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.assets"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "harness.codex-app-server",
+      "heading": "Codex inspection integration",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 151,
+      "lineEnd": 165,
+      "byteStart": 10348,
+      "byteEnd": 11348,
+      "contentHash": "79efdc8ae5562820fb5bbe8bd5e61603c3a53b7a6e24bb38a2be172c1cab18c4",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.codex-app-server"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "harness.control-mcp",
+      "heading": "RBX Control MCP",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 168,
+      "lineEnd": 182,
+      "byteStart": 11450,
+      "byteEnd": 12147,
+      "contentHash": "2da26f168c7459926c51033eec37a9f8914720bd2bba3b65d7154d6cefc7258f",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.control-mcp"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "harness.diagnostics",
+      "heading": "Provider refresh and activity",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 355,
+      "lineEnd": 369,
+      "byteStart": 21999,
+      "byteEnd": 22954,
+      "contentHash": "489a8b9f1f1431ac4ea1aedc4dc40a90875f24369a3dad130fa3f28eece043cb",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.diagnostics"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "harness.electron-main",
+      "heading": "Electron main",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 15,
+      "lineEnd": 29,
+      "byteStart": 1634,
+      "byteEnd": 2602,
+      "contentHash": "26313419b705d8132c286c8ad2e468eadb9bf241149f698b914f8795d02288d4",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.electron-main"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "harness.host-protocol",
+      "heading": "Read-only protocol",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 83,
+      "lineEnd": 97,
+      "byteStart": 6018,
+      "byteEnd": 7433,
+      "contentHash": "9fabeb1e0b3857dbd016255d049f759e83a0b6112e929142fb84f5b6398bd964",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.host-protocol"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "harness.host-state",
+      "heading": "Host state",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 100,
+      "lineEnd": 114,
+      "byteStart": 7533,
+      "byteEnd": 8461,
+      "contentHash": "8e846f64f443f8dfda2bb50254bb0f55af0dd9b9d3157e62ff01ebc2a2ec8b47",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.host-state"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "harness.ipc",
+      "heading": "IPC handlers",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 66,
+      "lineEnd": 80,
+      "byteStart": 5024,
+      "byteEnd": 5912,
+      "contentHash": "de70ed4636f5aee7ef095b8fe05e119c8762feb8aae03c475d5ed4b69228bf2b",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.ipc"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "harness.packaging",
+      "heading": "Packaging inputs",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 321,
+      "lineEnd": 335,
+      "byteStart": 19879,
+      "byteEnd": 20765,
+      "contentHash": "3fadefe32757c64f102f0101de4bbf2cf8c2e6e953de64f0ee584ca89eeaca46",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.packaging"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "harness.plugin-system",
+      "heading": "Plugin system",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 134,
+      "lineEnd": 148,
+      "byteStart": 9703,
+      "byteEnd": 10236,
+      "contentHash": "ac5ad251b36370fce163fb6fa8a166e8551244539f2922e39c25839c9f1bd672",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.plugin-system"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "harness.preload",
+      "heading": "Preload",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 49,
+      "lineEnd": 63,
+      "byteStart": 3907,
+      "byteEnd": 4938,
+      "contentHash": "c31699db917b7dea7ca10474f6f47d5271da2323205ffcfa2b58254cccca7c5c",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.preload"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "harness.process-supervision",
+      "heading": "Host supervisor",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 117,
+      "lineEnd": 131,
+      "byteStart": 8579,
+      "byteEnd": 9597,
+      "contentHash": "cf721b7532f94bf320b84a3ae0806cc914494a68d2f8d97f7f1da7562f035a32",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.process-supervision"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "harness.project-index",
+      "heading": "Project registry",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 219,
+      "lineEnd": 233,
+      "byteStart": 14323,
+      "byteEnd": 15202,
+      "contentHash": "e46ce483ea14506fd10066e7f983743c652921a83f0fb9810bdfb0293f14bbe2",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.project-index"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "harness.recovery",
+      "heading": "Recovery",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 270,
+      "lineEnd": 284,
+      "byteStart": 17204,
+      "byteEnd": 18180,
+      "contentHash": "3b23cde8f8efe648851ccf3a22647f0ba8ededdc49cd225152809a529d2f65a5",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.recovery"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "harness.releases",
+      "heading": "Release workflow",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 304,
+      "lineEnd": 318,
+      "byteStart": 19041,
+      "byteEnd": 19781,
+      "contentHash": "3df1ccc869df7a94dc738c51bfbb85fdab6fd9213832ef0a9c5c1404bea52b73",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.releases"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "harness.renderer",
+      "heading": "Renderer",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 32,
+      "lineEnd": 46,
+      "byteStart": 2698,
+      "byteEnd": 3813,
+      "contentHash": "89f24a976d189cdac4d743e4b43bc0815ba4de657e3f9d407f9a909ab86277f2",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.renderer"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "harness.rojo-supervisor",
+      "heading": "Rojo supervisor",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 202,
+      "lineEnd": 216,
+      "byteStart": 13263,
+      "byteEnd": 14217,
+      "contentHash": "88d05f9a7958bfbff75d1743a1dce935fd0935c462bff7368ef2fc4ac4c2e968",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.rojo-supervisor"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "harness.security",
+      "heading": "Path safety and renderer security",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 338,
+      "lineEnd": 352,
+      "byteStart": 20861,
+      "byteEnd": 21897,
+      "contentHash": "cbfa0123f910424ec739c24b4aace2430d0ba4bd2738dcdf75b6784ee72f86b8",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.security"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "harness.studio-mcp-client",
+      "heading": "Studio MCP client",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 185,
+      "lineEnd": 199,
+      "byteStart": 12261,
+      "byteEnd": 13153,
+      "contentHash": "cb07fe62c07eeaddd21b5c1676f8f7f23111420980e3e2d04e0a86a9f4a45f43",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.studio-mcp-client"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "harness.test-orchestrator",
+      "heading": "Test orchestrator",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 253,
+      "lineEnd": 267,
+      "byteStart": 16222,
+      "byteEnd": 17108,
+      "contentHash": "c579e7e61e875c7da7e155ca8d7a60c1430c577af603b7722f96c1acb6ea9cbf",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.test-orchestrator"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "harness.validation",
+      "heading": "Validation",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 236,
+      "lineEnd": 250,
+      "byteStart": 15302,
+      "byteEnd": 16108,
+      "contentHash": "9630d035233d3082de079eb24d9bd1d30a946d1c160494f20a244660a84ebe8b",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.validation"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "project-architecture.current",
+      "heading": "Architecture summary",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 9,
+      "lineEnd": 12,
+      "byteStart": 1017,
+      "byteEnd": 1528,
+      "contentHash": "10bd42a902c8f505c743bbe5e53e3798cbcd0039acfe4cbd8325affb1c100c20",
+      "aliases": [],
+      "relatedRoutes": [
+        "project-architecture.current"
+      ]
+    },
+    {
+      "documentId": "context.current-architecture",
+      "sectionId": "tooling.roblox",
+      "heading": "Roblox tooling",
+      "file": "docs/context/CURRENT_ARCHITECTURE.md",
+      "lineStart": 418,
+      "lineEnd": 421,
+      "byteStart": 26580,
+      "byteEnd": 26883,
+      "contentHash": "fdca202f78f8559fb529e2010ecc8ed5732bb24cae60c66c757e68b70fc63c18",
+      "aliases": [],
+      "relatedRoutes": [
+        "tooling.roblox"
+      ]
+    },
+    {
+      "documentId": "context.entity",
+      "sectionId": "context.entity.lifecycle",
+      "heading": "Index lifecycle",
+      "file": "docs/context/ENTITY_CONTEXT.md",
+      "lineStart": 27,
+      "lineEnd": 30,
+      "byteStart": 2074,
+      "byteEnd": 2337,
+      "contentHash": "a69ec17871b9174aa8759a0d7258d08fb28151ec222b572c30e4df8b8a33aea6",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.entity.lifecycle"
+      ]
+    },
+    {
+      "documentId": "context.entity",
+      "sectionId": "context.entity.record",
+      "heading": "Entity record",
+      "file": "docs/context/ENTITY_CONTEXT.md",
+      "lineStart": 15,
+      "lineEnd": 18,
+      "byteStart": 1141,
+      "byteEnd": 1565,
+      "contentHash": "5115362f1924c2fde6218b7fb5b07d416b3003dc0b0de550855278404b4d7e79",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.entity.record"
+      ]
+    },
+    {
+      "documentId": "context.entity",
+      "sectionId": "context.entity.selection",
+      "heading": "Selection behavior",
+      "file": "docs/context/ENTITY_CONTEXT.md",
+      "lineStart": 21,
+      "lineEnd": 24,
+      "byteStart": 1677,
+      "byteEnd": 1962,
+      "contentHash": "87a270383f74b623ab6b24fd4ec48c690fe80b245e4672c9828ac61427142acf",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.entity.selection"
+      ]
+    },
+    {
+      "documentId": "context.entity",
+      "sectionId": "game-entity.exact",
+      "heading": "Exact entity resolution",
+      "file": "docs/context/ENTITY_CONTEXT.md",
+      "lineStart": 9,
+      "lineEnd": 12,
+      "byteStart": 687,
+      "byteEnd": 1035,
+      "contentHash": "f080c1ea483eb5f7b0ef150ae85e308c0f38f360c9bdd7bbaf4fad6a3a19c8c1",
+      "aliases": [],
+      "relatedRoutes": [
+        "game-entity.exact"
+      ]
+    },
+    {
+      "documentId": "context.error-catalog",
+      "sectionId": "context.error-catalog.context",
+      "heading": "Context planning",
+      "file": "docs/context/ERROR_CATALOG.md",
+      "lineStart": 25,
+      "lineEnd": 28,
+      "byteStart": 2436,
+      "byteEnd": 2841,
+      "contentHash": "653708935418ac38efa66c153adc08769ba1494f5e0bf16b7d2cbaa1c68ce148",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.host-protocol",
+        "harness.renderer"
+      ]
+    },
+    {
+      "documentId": "context.error-catalog",
+      "sectionId": "context.error-catalog.future",
+      "heading": "Future mutation error rules",
+      "file": "docs/context/ERROR_CATALOG.md",
+      "lineStart": 31,
+      "lineEnd": 36,
+      "byteStart": 2971,
+      "byteEnd": 3707,
+      "contentHash": "820233177150a597b91ce62c4787b0dcac9df0572d7c95708bb53b3340608793",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.control-mcp",
+        "harness.recovery"
+      ]
+    },
+    {
+      "documentId": "context.error-catalog",
+      "sectionId": "context.error-catalog.project-provider",
+      "heading": "Project and provider state",
+      "file": "docs/context/ERROR_CATALOG.md",
+      "lineStart": 17,
+      "lineEnd": 22,
+      "byteStart": 1757,
+      "byteEnd": 2303,
+      "contentHash": "4d8fefbf242a8b03521d6fb9f551170ed0a8356e5d8877a92943b2a88e80fb3e",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.host-state",
+        "harness.diagnostics"
+      ]
+    },
+    {
+      "documentId": "context.error-catalog",
+      "sectionId": "context.error-catalog.protocol",
+      "heading": "Protocol and lifecycle",
+      "file": "docs/context/ERROR_CATALOG.md",
+      "lineStart": 9,
+      "lineEnd": 14,
+      "byteStart": 873,
+      "byteEnd": 1615,
+      "contentHash": "61cc9eabfeba52e83c3ad2ccb99d3f4b26f05d5eef3fb9293d05db4e5b251128",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.host-protocol"
+      ]
+    },
+    {
+      "documentId": "context.error-catalog",
+      "sectionId": "context.error-catalog.unknowns",
+      "heading": "Unresolved decisions",
+      "file": "docs/context/ERROR_CATALOG.md",
+      "lineStart": 39,
+      "lineEnd": 44,
+      "byteStart": 3820,
+      "byteEnd": 4205,
+      "contentHash": "19295adba93828aaa559d63f248b9d1d064f7ab4087837e38f8d2b705d646c99",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.control-mcp"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.abilities",
+      "heading": "Game Abilities",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 141,
+      "lineEnd": 144,
+      "byteStart": 9213,
+      "byteEnd": 9408,
+      "contentHash": "04f53e6b8ed0fefe3fbf23d47712fcb12eab1565140acecb92979b071fc3378e",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.abilities"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.admin",
+      "heading": "Game Admin",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 159,
+      "lineEnd": 162,
+      "byteStart": 10060,
+      "byteEnd": 10269,
+      "contentHash": "c9cf7d31f35237e9c9dd89922d8f4d0cbbb69fa96e0affd19c0fd6d5dc01ccd4",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.admin"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.analytics",
+      "heading": "Game Analytics",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 165,
+      "lineEnd": 168,
+      "byteStart": 10361,
+      "byteEnd": 10567,
+      "contentHash": "c10a06c25653c83296b3405ed7c90b3dd6b5126f7de6e6acf72111c578d2b802",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.analytics"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.animation",
+      "heading": "Game Animation",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 189,
+      "lineEnd": 192,
+      "byteStart": 11487,
+      "byteEnd": 11675,
+      "contentHash": "24a3caeca90e0f0b5e287438904f7d24aec574de03ae5cc3b6341ecb6dc06678",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.animation"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.audio",
+      "heading": "Game Audio",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 183,
+      "lineEnd": 186,
+      "byteStart": 11201,
+      "byteEnd": 11395,
+      "contentHash": "e4b4ff1f91383ba46e4979a8d1421f3b368b74d9d524de8ece51b611330cb2d9",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.audio"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.building",
+      "heading": "Game Building",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 153,
+      "lineEnd": 156,
+      "byteStart": 9803,
+      "byteEnd": 9976,
+      "contentHash": "6e1422aef7625464e3c64df44ac2511c0046975a845577676f0a0dfd257fc04c",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.building"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.camera",
+      "heading": "Game Camera",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 21,
+      "lineEnd": 24,
+      "byteStart": 3387,
+      "byteEnd": 3633,
+      "contentHash": "515d4b33d50d98d4c4e520675d2bc547673320f8a30cbe0f491831cfecf85a30",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.camera"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.character",
+      "heading": "Game Character",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 9,
+      "lineEnd": 12,
+      "byteStart": 2711,
+      "byteEnd": 2978,
+      "contentHash": "a4c1ccf32294284f287f36cc0413c406c6bbabd75194a34103077b33afe78302",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.character"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat",
+      "heading": "Game Combat",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 123,
+      "lineEnd": 126,
+      "byteStart": 8289,
+      "byteEnd": 8515,
+      "contentHash": "8d6157e7f28961551120b654d4f445079590ae8aa4bc852b0007bf34639fa1eb",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.abilities",
+      "heading": "Combat Abilities",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 279,
+      "lineEnd": 282,
+      "byteStart": 16605,
+      "byteEnd": 16766,
+      "contentHash": "ca6609d748e9cbe7afb1d841c2b9e132f33ac0bcc7b15bef811ff307f1a924f6",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.abilities"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.animation",
+      "heading": "Combat Animation",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 309,
+      "lineEnd": 312,
+      "byteStart": 18065,
+      "byteEnd": 18286,
+      "contentHash": "ae1175c1db80df92c794a162750c7b22df8839e33c4cc8ea0adce29e59f35ab7",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.animation"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.anti-abuse",
+      "heading": "Combat Anti Abuse",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 333,
+      "lineEnd": 336,
+      "byteStart": 19286,
+      "byteEnd": 19522,
+      "contentHash": "5d8a3a9f2898e03d63b43409c7e2df4083ee1fa0c316a422d6b9c2b6daf32bb0",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.anti-abuse"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.architecture",
+      "heading": "Combat Architecture",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 195,
+      "lineEnd": 198,
+      "byteStart": 11787,
+      "byteEnd": 12087,
+      "contentHash": "37dd3b437e0953b2c608c27c7bcfcea62b5dda0a5530f06d0a08fc7b81b57563",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.architecture"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.blocking",
+      "heading": "Combat Blocking",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 267,
+      "lineEnd": 270,
+      "byteStart": 15919,
+      "byteEnd": 16168,
+      "contentHash": "49bc0b6eadffcbba49f3606dbc08f9aeddc637245affe0a55c97a9a9332b45e0",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.blocking"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.camera",
+      "heading": "Combat Camera",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 321,
+      "lineEnd": 324,
+      "byteStart": 18680,
+      "byteEnd": 18868,
+      "contentHash": "15eacab31577e66533687e63b327478c2ede207c1fbc0693de8c93df384010e7",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.camera"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.combos",
+      "heading": "Combat Combos",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 261,
+      "lineEnd": 264,
+      "byteStart": 15618,
+      "byteEnd": 15815,
+      "contentHash": "e494e0f934867dd7b2e9890fdb9ede851e15b984c211196bc684cfd8386aea20",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.combos"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.cooldowns",
+      "heading": "Combat Cooldowns",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 255,
+      "lineEnd": 258,
+      "byteStart": 15310,
+      "byteEnd": 15518,
+      "contentHash": "c6b5f01d6b39499c9731cc90f85ae0e0963649bd73bca4f59d7b0e2159a37bf9",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.cooldowns"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.damage",
+      "heading": "Combat Damage",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 213,
+      "lineEnd": 216,
+      "byteStart": 12935,
+      "byteEnd": 13183,
+      "contentHash": "398982e5eecf017e26b530249057a370b4bd61c45c0ca69bd21232cdcb64adcc",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.damage"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.effects",
+      "heading": "Combat Effects",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 315,
+      "lineEnd": 318,
+      "byteStart": 18388,
+      "byteEnd": 18580,
+      "contentHash": "88cb564c02126c1c7bd3e27626995cab57973d6530072b54d8237b5969555e5e",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.effects"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.health",
+      "heading": "Combat Health",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 207,
+      "lineEnd": 210,
+      "byteStart": 12570,
+      "byteEnd": 12835,
+      "contentHash": "7a980691dea34b48a84757bd76de72bfefde56a408a4073d1cf27e4c5277041f",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.health"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.hit-detection",
+      "heading": "Combat Hit Detection",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 237,
+      "lineEnd": 240,
+      "byteStart": 14287,
+      "byteEnd": 14540,
+      "contentHash": "3cb5dd405a17306cdb60ab73a165dc3903242cec98f9f5f071a2503260dc9999",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.hit-detection"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.hitboxes",
+      "heading": "Combat Hitboxes",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 243,
+      "lineEnd": 246,
+      "byteStart": 14644,
+      "byteEnd": 14841,
+      "contentHash": "d2b9ea2325f3975eaa92b1e3fae1193f093460276bb92b1b831a5981c1465916",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.hitboxes"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.kill-credit",
+      "heading": "Combat Kill Credit",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 297,
+      "lineEnd": 300,
+      "byteStart": 17446,
+      "byteEnd": 17641,
+      "contentHash": "5fb486996321afd1dc5971b939006e3d2832959046fe25c033bc5fdcd7a88c8c",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.kill-credit"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.melee",
+      "heading": "Combat Melee",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 219,
+      "lineEnd": 222,
+      "byteStart": 13281,
+      "byteEnd": 13534,
+      "contentHash": "a420f623cd2829492b5d2b2168410a2d789ac1a228d149f2ea6401169580ac02",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.melee"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.networking",
+      "heading": "Combat Networking",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 327,
+      "lineEnd": 330,
+      "byteStart": 18976,
+      "byteEnd": 19178,
+      "contentHash": "7d4ee6e326374f3777a8e7c5a8f297d6efa16f6673b20b86dbc8c4815f96d8f4",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.networking"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.parrying",
+      "heading": "Combat Parrying",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 273,
+      "lineEnd": 276,
+      "byteStart": 16272,
+      "byteEnd": 16499,
+      "contentHash": "52a72d0d93a68e9e8f1917cd8e8c38e4360e91c965f580182e680eba5d431e20",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.parrying"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.performance",
+      "heading": "Combat Performance",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 339,
+      "lineEnd": 342,
+      "byteStart": 19632,
+      "byteEnd": 19852,
+      "contentHash": "2c64c585cf1268d608122f7324f96ee17fb3cfc300f0c3099ed21049e023b067",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.performance"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.projectiles",
+      "heading": "Combat Projectiles",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 231,
+      "lineEnd": 234,
+      "byteStart": 13934,
+      "byteEnd": 14173,
+      "contentHash": "60a4aa51ca3f5eb29a971f9f34774c7b2b7b15501f5b15601a23e67c06ca4f15",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.projectiles"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.ranged",
+      "heading": "Combat Ranged",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 225,
+      "lineEnd": 228,
+      "byteStart": 13634,
+      "byteEnd": 13824,
+      "contentHash": "d8c772966ee256aea02870364b616557cacf7e34e4e76ca04bb733a0a8b7ce02",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.ranged"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.raycasting",
+      "heading": "Combat Raycasting",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 249,
+      "lineEnd": 252,
+      "byteStart": 14949,
+      "byteEnd": 15204,
+      "contentHash": "f27be65aea20fcfe6bee187f58d721be4dfbf60915c8aa4316274ca5a60f8f64",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.raycasting"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.rewards",
+      "heading": "Combat Rewards",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 303,
+      "lineEnd": 306,
+      "byteStart": 17743,
+      "byteEnd": 17959,
+      "contentHash": "58b186fca273adcc54da6fbb31cb29367b6315eed6b03a93ef14f6922f82a8c0",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.rewards"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.server-authority",
+      "heading": "Combat Server Authority",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 201,
+      "lineEnd": 204,
+      "byteStart": 12207,
+      "byteEnd": 12470,
+      "contentHash": "1bfa9bf7a06e83ff998880e16b8a4ef2704a1167cb2db07523f94d50b49adf65",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.server-authority"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.status-effects",
+      "heading": "Combat Status Effects",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 285,
+      "lineEnd": 288,
+      "byteStart": 16882,
+      "byteEnd": 17047,
+      "contentHash": "8541e6a0cd7d2703577b8ecb5477bd94befd91a3d09edc9042d906488378e9d4",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.status-effects"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.team-rules",
+      "heading": "Combat Team Rules",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 291,
+      "lineEnd": 294,
+      "byteStart": 17155,
+      "byteEnd": 17336,
+      "contentHash": "80ec9e15fc3cdaf952cea5bdf840a47db05160e4f22d5338f064a20fc4fb8a21",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.team-rules"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.combat.testing",
+      "heading": "Combat Testing",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 345,
+      "lineEnd": 348,
+      "byteStart": 19954,
+      "byteEnd": 20196,
+      "contentHash": "045948bb6f1c87bde8b58aeb187bc41e26d72d9f3a7e331063b1af1bd93c02cb",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.combat.testing"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.economy",
+      "heading": "Game Economy",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 45,
+      "lineEnd": 48,
+      "byteStart": 4655,
+      "byteEnd": 4858,
+      "contentHash": "3b82d62a97f9b2de201a524b93552b5570b06ed885fad4f0a98925387f79d5cc",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.economy"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.enemy-ai",
+      "heading": "Game Enemy Ai",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 117,
+      "lineEnd": 120,
+      "byteStart": 8005,
+      "byteEnd": 8203,
+      "contentHash": "b57a389160bcf955af58dc5bfa1d1761e57bc1f722b18b3c3b00105711ede546",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.enemy-ai"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.equipment",
+      "heading": "Game Equipment",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 33,
+      "lineEnd": 36,
+      "byteStart": 4029,
+      "byteEnd": 4252,
+      "contentHash": "66d225c927fa531553c57326565aaa482560fd23b2bced01589545d5efd3553f",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.equipment"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.input",
+      "heading": "Game Input",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 177,
+      "lineEnd": 180,
+      "byteStart": 10899,
+      "byteEnd": 11117,
+      "contentHash": "b41d9648fb5059b4b96e150d6dae0ca563693fe2a5d9f2e0490972b55b4b33c9",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.input"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.interactions",
+      "heading": "Game Interactions",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 105,
+      "lineEnd": 108,
+      "byteStart": 7488,
+      "byteEnd": 7664,
+      "contentHash": "c1f707d8252e6f68dfa5d6a00da58586a1ebf39f48739c64f9aa45a0967f8f86",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.interactions"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.inventory",
+      "heading": "Game Inventory",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 27,
+      "lineEnd": 30,
+      "byteStart": 3725,
+      "byteEnd": 3937,
+      "contentHash": "1828e4b632e588eafe5c4943f4c8b52871b9f28fcfa0c8328942541ec58b85fe",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.inventory"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.items",
+      "heading": "Game Items",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 39,
+      "lineEnd": 42,
+      "byteStart": 4336,
+      "byteEnd": 4567,
+      "contentHash": "dadf8c76212a4be310c76e4475985578e242ac3b1ac04ea410397a0bc3f91b7b",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.items"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.lobby",
+      "heading": "Game Lobby",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 87,
+      "lineEnd": 90,
+      "byteStart": 6658,
+      "byteEnd": 6795,
+      "contentHash": "7e0a62ffe5a036c975aa11d3fc6dfb8d5881a5d4c8698876e9c821396f437887",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.lobby"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.match",
+      "heading": "Game Match",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 75,
+      "lineEnd": 78,
+      "byteStart": 6137,
+      "byteEnd": 6309,
+      "contentHash": "c54e941e6f7f363fab3ec4307cdb806a0c99381588ab94d271fc2fc8511db411",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.match"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.matchmaking",
+      "heading": "Game Matchmaking",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 93,
+      "lineEnd": 96,
+      "byteStart": 6891,
+      "byteEnd": 7132,
+      "contentHash": "011019d845e8a7b3f6f5e1c3bba86d25367daccb6db4e0022247ac1c4ac7848a",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.matchmaking"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.movement",
+      "heading": "Game Movement",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 15,
+      "lineEnd": 18,
+      "byteStart": 3068,
+      "byteEnd": 3301,
+      "contentHash": "82570ac2b7d6607c5f0fcecd0d6cd1f47d0f78fabb25d4c53f5a509cdc353907",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.movement"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.npc",
+      "heading": "Game Npc",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 111,
+      "lineEnd": 114,
+      "byteStart": 7744,
+      "byteEnd": 7915,
+      "contentHash": "d7e0f108640787a7f17e77434f73f244eeaebdf75e9192d663ede95ff1578c59",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.npc"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.progression",
+      "heading": "Game Progression",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 63,
+      "lineEnd": 66,
+      "byteStart": 5554,
+      "byteEnd": 5777,
+      "contentHash": "7b6f8f26c45083661d5d1c875916be7daee579088254492e03225f354594200b",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.progression"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.quests",
+      "heading": "Game Quests",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 69,
+      "lineEnd": 72,
+      "byteStart": 5863,
+      "byteEnd": 6053,
+      "contentHash": "13f360d20e80b54221a3f140c3eca116815357a2941b6c7bab52d2373a9a0240",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.quests"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.rewards",
+      "heading": "Game Rewards",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 57,
+      "lineEnd": 60,
+      "byteStart": 5241,
+      "byteEnd": 5458,
+      "contentHash": "b7672c85a3bc95c637aed019fd2d86ce92b397e366fd75d88d0754067609d11b",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.rewards"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.round",
+      "heading": "Game Round",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 81,
+      "lineEnd": 84,
+      "byteStart": 6393,
+      "byteEnd": 6574,
+      "contentHash": "8cb18343c650f84747d4b6ab0636541872e16e7ae90823b5b7fdd3c7ad3c88d7",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.round"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.shops",
+      "heading": "Game Shops",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 51,
+      "lineEnd": 54,
+      "byteStart": 4942,
+      "byteEnd": 5153,
+      "contentHash": "8a8456390b0aae24ac8968ae96321ff02c9ada23b6fa448843f5d24f849471b3",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.shops"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.status-effects",
+      "heading": "Game Status Effects",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 147,
+      "lineEnd": 150,
+      "byteStart": 9510,
+      "byteEnd": 9713,
+      "contentHash": "e10b7216ff31a574bb22a83b75e6f24d6be9f79e14ccc17449e6c326fd0ca539",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.status-effects"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.ui",
+      "heading": "Game Ui",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 171,
+      "lineEnd": 174,
+      "byteStart": 10645,
+      "byteEnd": 10815,
+      "contentHash": "6549885caab4d6a2476b64650e75924ff25a4445759ef1f6e741a63488b2be13",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.ui"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles",
+      "heading": "Game Vehicles",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 129,
+      "lineEnd": 132,
+      "byteStart": 8605,
+      "byteEnd": 8823,
+      "contentHash": "51c348abe650aed1886d9a0981a518167b7886cb7ba43f44c2861155ccb4063f",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.architecture",
+      "heading": "Vehicle Architecture",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 351,
+      "lineEnd": 354,
+      "byteStart": 20312,
+      "byteEnd": 20571,
+      "contentHash": "f0ec0b397c6e34ef3bcf73e43c72b6d7e8658417501caf1e00522d84e86f4890",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.architecture"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.audio",
+      "heading": "Vehicle Audio",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 537,
+      "lineEnd": 540,
+      "byteStart": 29891,
+      "byteEnd": 30059,
+      "contentHash": "8aa44189f9f93ffcfed40c99640b49687b08d9450f61742bfd1b6e71fad6ed0a",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.audio"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.axles",
+      "heading": "Vehicle Axles",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 399,
+      "lineEnd": 402,
+      "byteStart": 22887,
+      "byteEnd": 23053,
+      "contentHash": "c9e5427a682da24eb5a4e9c60b3c78a4b89e9a93cd5508a6cfa292f07a0dadb9",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.axles"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.body",
+      "heading": "Vehicle Body",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 363,
+      "lineEnd": 366,
+      "byteStart": 20984,
+      "byteEnd": 21186,
+      "contentHash": "bbdf7e0e34a1e8cc686170915f67be390abda1cceb3fda2789b9cbe00eebe4a7",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.body"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.brakes",
+      "heading": "Vehicle Brakes",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 441,
+      "lineEnd": 444,
+      "byteStart": 25013,
+      "byteEnd": 25176,
+      "contentHash": "d9f4b70088c929d6552398175c8d059ad29107f784c5115df0aa33a74e5d1522",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.brakes"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.camera",
+      "heading": "Vehicle Camera",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 477,
+      "lineEnd": 480,
+      "byteStart": 26855,
+      "byteEnd": 27033,
+      "contentHash": "8181ba3d82cd89863979964650362a3e70a393994412a571dfad7f515f59b957",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.camera"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.chassis",
+      "heading": "Vehicle Chassis",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 357,
+      "lineEnd": 360,
+      "byteStart": 20677,
+      "byteEnd": 20884,
+      "contentHash": "c26c9a2d2762aa4d874d499151b92c31b1a09f27ef8e69caf6645b4507027208",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.chassis"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.customization",
+      "heading": "Vehicle Customization",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 519,
+      "lineEnd": 522,
+      "byteStart": 29033,
+      "byteEnd": 29222,
+      "contentHash": "8384d56302661307981d335e39f222391ae6ed30e9e5b0fe7fe026e0c2191ec3",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.customization"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.damage",
+      "heading": "Vehicle Damage",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 501,
+      "lineEnd": 504,
+      "byteStart": 28156,
+      "byteEnd": 28339,
+      "contentHash": "b4811a7910eebdf07996303e4a519b97728b141b6c7fdd71fac0ef8d3fee2493",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.damage"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.despawn",
+      "heading": "Vehicle Despawn",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 555,
+      "lineEnd": 558,
+      "byteStart": 30740,
+      "byteEnd": 30913,
+      "contentHash": "8bf6c3f35f1913f09913f6d62859d078bae3c451573d1faae0197a37ead6b92a",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.despawn"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.differential",
+      "heading": "Vehicle Differential",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 393,
+      "lineEnd": 396,
+      "byteStart": 22559,
+      "byteEnd": 22785,
+      "contentHash": "7279c388e5aba7a78969814681f86846a7c9ef22a44e05182c0b4c3232b34702",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.differential"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.drivetrain",
+      "heading": "Vehicle Drivetrain",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 387,
+      "lineEnd": 390,
+      "byteStart": 22241,
+      "byteEnd": 22443,
+      "contentHash": "18757fc83dee791f4c9796bf9557ffe60028fdd00fe04e6c084c7434a347f7f5",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.drivetrain"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.effects",
+      "heading": "Vehicle Effects",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 543,
+      "lineEnd": 546,
+      "byteStart": 30165,
+      "byteEnd": 30356,
+      "contentHash": "640aab6d7e445d9bc3cb799f691cce44e5065e9879264d6f5bb2f897858e8f5a",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.effects"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.engine",
+      "heading": "Vehicle Engine",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 369,
+      "lineEnd": 372,
+      "byteStart": 21290,
+      "byteEnd": 21472,
+      "contentHash": "2f31b0b2a1f21d9a067854a74a2a2c19382a4302e58cbee56c402cdd9d3f7329",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.engine"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.fuel",
+      "heading": "Vehicle Fuel",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 513,
+      "lineEnd": 516,
+      "byteStart": 28706,
+      "byteEnd": 28915,
+      "contentHash": "37d0ad38b106fd7bac666ec84d12ecc6279d57bd24c66c9d1cfa91fee6881474",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.fuel"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.gamepad-input",
+      "heading": "Vehicle Gamepad Input",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 471,
+      "lineEnd": 474,
+      "byteStart": 26556,
+      "byteEnd": 26751,
+      "contentHash": "d5b77e360a68a0a60bcbc07560ad13ff9a7d271f05caead6c1b1f69346278bb1",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.gamepad-input"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.handbrake",
+      "heading": "Vehicle Handbrake",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 447,
+      "lineEnd": 450,
+      "byteStart": 25286,
+      "byteEnd": 25440,
+      "contentHash": "762e4a51cd39095da35d606d8c4ece5f6a528e5003acc55398b025826fda8adb",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.handbrake"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.input",
+      "heading": "Vehicle Input",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 459,
+      "lineEnd": 462,
+      "byteStart": 25852,
+      "byteEnd": 26067,
+      "contentHash": "619c76cb71f239ff70355e3674409dd49f6b4ac141c9471f2aaa63ee7860da4d",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.input"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.mobile-input",
+      "heading": "Vehicle Mobile Input",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 465,
+      "lineEnd": 468,
+      "byteStart": 26183,
+      "byteEnd": 26438,
+      "contentHash": "9c5ee1b16568e1a9977fb2922d4e8aeef7f128269c2dd433a39d131adc5cf1f7",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.mobile-input"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.motor",
+      "heading": "Vehicle Motor",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 375,
+      "lineEnd": 378,
+      "byteStart": 21574,
+      "byteEnd": 21765,
+      "contentHash": "f8716812a7eecea448404d7cb9af2fe93ddd2a25264b1acf15170a8834549b17",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.motor"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.network-ownership",
+      "heading": "Vehicle Network Ownership",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 489,
+      "lineEnd": 492,
+      "byteStart": 27483,
+      "byteEnd": 27724,
+      "contentHash": "d754444faecbf6b88ca526df26f42f0faa8c319e7ca88622cc93b3f679e5df8f",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.network-ownership"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.paint",
+      "heading": "Vehicle Paint",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 525,
+      "lineEnd": 528,
+      "byteStart": 29324,
+      "byteEnd": 29500,
+      "contentHash": "4c544e7aaeea6250d9fac964b6b6c03c78df0cf19f05b34d5285a4412d0a72c6",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.paint"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.performance",
+      "heading": "Vehicle Performance",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 573,
+      "lineEnd": 576,
+      "byteStart": 31636,
+      "byteEnd": 31890,
+      "contentHash": "cf8defaedce31eae14fcbd2566224d972a473d26fb257418f69b947e8ca14471",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.performance"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.persistence",
+      "heading": "Vehicle Persistence",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 561,
+      "lineEnd": 564,
+      "byteStart": 31027,
+      "byteEnd": 31254,
+      "contentHash": "7db2943c8f4183f8608473da91c79386feebc4684fb23bc0f3eba50e019bc073",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.persistence"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.physics",
+      "heading": "Vehicle Physics",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 483,
+      "lineEnd": 486,
+      "byteStart": 27139,
+      "byteEnd": 27357,
+      "contentHash": "1c974605ac932510f40d6bf4845782317e99a14d55b581cc0d961561e83e2f41",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.physics"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.repair",
+      "heading": "Vehicle Repair",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 507,
+      "lineEnd": 510,
+      "byteStart": 28443,
+      "byteEnd": 28606,
+      "contentHash": "804b80adc3955257326b67c75e18c7ef4d60d0528d04c1fe65a8323120d64e44",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.repair"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.replication",
+      "heading": "Vehicle Replication",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 495,
+      "lineEnd": 498,
+      "byteStart": 27838,
+      "byteEnd": 28052,
+      "contentHash": "72e7c4b00d55a8abfcd93e487d65e4baddf498a43baaa5210d5d01e3a668b23d",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.replication"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.seats",
+      "heading": "Vehicle Seats",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 453,
+      "lineEnd": 456,
+      "byteStart": 25542,
+      "byteEnd": 25750,
+      "contentHash": "f6bb5c463d99c39344da199dd31489354e91a5819d07a6fc7a72fa4b48fdd7ea",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.seats"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.shop",
+      "heading": "Vehicle Shop",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 567,
+      "lineEnd": 570,
+      "byteStart": 31354,
+      "byteEnd": 31522,
+      "contentHash": "e06f2d5d705d2a3d5afe313b288243fdb59d9a716bf002776c86b1c467cb09a6",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.shop"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.spawn",
+      "heading": "Vehicle Spawn",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 549,
+      "lineEnd": 552,
+      "byteStart": 30458,
+      "byteEnd": 30634,
+      "contentHash": "a5f11fe0553da851263a4941073135fd7f1d10ffb6a084ec12f3cb9372424204",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.spawn"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.spring-damper",
+      "heading": "Vehicle Spring Damper",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 411,
+      "lineEnd": 414,
+      "byteStart": 23538,
+      "byteEnd": 23795,
+      "contentHash": "ede4a39bd460a8a64d975381a81d08c00e934cef520a5ba35703f65e56cd9583",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.spring-damper"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.steering",
+      "heading": "Vehicle Steering",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 435,
+      "lineEnd": 438,
+      "byteStart": 24735,
+      "byteEnd": 24909,
+      "contentHash": "029ec09c91067674d1e17bc62700e26c5a8e51e85aa1f17ba01899575fe205ed",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.steering"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.suspension",
+      "heading": "Vehicle Suspension",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 405,
+      "lineEnd": 408,
+      "byteStart": 23165,
+      "byteEnd": 23420,
+      "contentHash": "817817e02ee5f4824c825e2c5e0b3ab45e7acc2a664de95a44c596e94e592841",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.suspension"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.testing",
+      "heading": "Vehicle Testing",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 579,
+      "lineEnd": 582,
+      "byteStart": 31996,
+      "byteEnd": 32233,
+      "contentHash": "95ae2cf57617e9ecca392f31b50df4cf4b9a519aac658bf455e4bc6cec3d6085",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.testing"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.tires",
+      "heading": "Vehicle Tires",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 423,
+      "lineEnd": 426,
+      "byteStart": 24150,
+      "byteEnd": 24352,
+      "contentHash": "080e7f28eb3757040a1a21157dabd41404e8c7817323a554c70295ea77a9fee7",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.tires"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.traction",
+      "heading": "Vehicle Traction",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 429,
+      "lineEnd": 432,
+      "byteStart": 24460,
+      "byteEnd": 24627,
+      "contentHash": "73940299d0c7562742f1aabada143ed45003c92c9ad41eda5e25bdb1c7aa78f5",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.traction"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.transmission",
+      "heading": "Vehicle Transmission",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 381,
+      "lineEnd": 384,
+      "byteStart": 21881,
+      "byteEnd": 22129,
+      "contentHash": "aa30ee1f645f510946ea47b5af941ad84fabda11813778437b04d8770c120b55",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.transmission"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.upgrades",
+      "heading": "Vehicle Upgrades",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 531,
+      "lineEnd": 534,
+      "byteStart": 29608,
+      "byteEnd": 29789,
+      "contentHash": "777c7af379e2395fa2765bdad81a754b6d2c33fa362770c0c519adbd95062507",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.upgrades"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.vehicles.wheels",
+      "heading": "Vehicle Wheels",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 417,
+      "lineEnd": 420,
+      "byteStart": 23899,
+      "byteEnd": 24048,
+      "contentHash": "55a33a4975dc4e2e50aeffe16b9e8c27cbebd78ad202d83aaab1aa972300c591",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.vehicles.wheels"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.weapons",
+      "heading": "Game Weapons",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 135,
+      "lineEnd": 138,
+      "byteStart": 8911,
+      "byteEnd": 9121,
+      "contentHash": "44e7c4bf4e4770d08d928bd379fd533fd175f5986b3838a93eece50f33d51811",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.weapons"
+      ]
+    },
+    {
+      "documentId": "context.game-system",
+      "sectionId": "game.world",
+      "heading": "Game World",
+      "file": "docs/context/GAME_SYSTEM_CONTEXT.md",
+      "lineStart": 99,
+      "lineEnd": 102,
+      "byteStart": 7216,
+      "byteEnd": 7390,
+      "contentHash": "73487d3c512b4b2e5c2cc878f3062175fb8bb6bbb0ef701f3021bb094398e6ea",
+      "aliases": [],
+      "relatedRoutes": [
+        "game.world"
+      ]
+    },
+    {
+      "documentId": "context.implementation-invariants",
+      "sectionId": "code-quality.general",
+      "heading": "Complete focused changes",
+      "file": "docs/context/IMPLEMENTATION_INVARIANTS.md",
+      "lineStart": 15,
+      "lineEnd": 18,
+      "byteStart": 1048,
+      "byteEnd": 1360,
+      "contentHash": "2c10b3b8b82276de96b7bc9ac743f2f5a61ee819ee2b3289fb868eca2e9d1abd",
+      "aliases": [],
+      "relatedRoutes": [
+        "code-quality.general"
+      ]
+    },
+    {
+      "documentId": "context.implementation-invariants",
+      "sectionId": "context.implementation-invariants.fail-closed",
+      "heading": "Fail closed",
+      "file": "docs/context/IMPLEMENTATION_INVARIANTS.md",
+      "lineStart": 33,
+      "lineEnd": 36,
+      "byteStart": 2271,
+      "byteEnd": 2563,
+      "contentHash": "15ff1037ffea4b70eee44472dcde1b90837d365e7228af1f7ae61d74043bf452",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.implementation-invariants.fail-closed"
+      ]
+    },
+    {
+      "documentId": "context.implementation-invariants",
+      "sectionId": "context.implementation-invariants.roblox",
+      "heading": "Roblox authority",
+      "file": "docs/context/IMPLEMENTATION_INVARIANTS.md",
+      "lineStart": 39,
+      "lineEnd": 42,
+      "byteStart": 2707,
+      "byteEnd": 3024,
+      "contentHash": "3ab91ae6cc7b59af7f40b3bd5d6699506d7e11514c00694d2226740569cb3fde",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.implementation-invariants.roblox"
+      ]
+    },
+    {
+      "documentId": "context.implementation-invariants",
+      "sectionId": "project-architecture.current",
+      "heading": "Authoritative architecture",
+      "file": "docs/context/IMPLEMENTATION_INVARIANTS.md",
+      "lineStart": 9,
+      "lineEnd": 12,
+      "byteStart": 679,
+      "byteEnd": 944,
+      "contentHash": "81c22a253039afbdec513e299bbabf34170b4eeb5c8abc85e02dbe9a36befe19",
+      "aliases": [],
+      "relatedRoutes": [
+        "project-architecture.current"
+      ]
+    },
+    {
+      "documentId": "context.implementation-invariants",
+      "sectionId": "security.trust-boundaries",
+      "heading": "Trust boundaries",
+      "file": "docs/context/IMPLEMENTATION_INVARIANTS.md",
+      "lineStart": 21,
+      "lineEnd": 24,
+      "byteStart": 1474,
+      "byteEnd": 1776,
+      "contentHash": "c0b659860fefb43d4d0a408db53976272cf30bd4d21013ccbc7ca70dbb00d635",
+      "aliases": [],
+      "relatedRoutes": [
+        "security.trust-boundaries"
+      ]
+    },
+    {
+      "documentId": "context.implementation-invariants",
+      "sectionId": "testing.general",
+      "heading": "Validation honesty",
+      "file": "docs/context/IMPLEMENTATION_INVARIANTS.md",
+      "lineStart": 27,
+      "lineEnd": 30,
+      "byteStart": 1870,
+      "byteEnd": 2117,
+      "contentHash": "9c6fa962b565e55e80888b8c104bab974bbc605e4afbe876c403a92923776abd",
+      "aliases": [],
+      "relatedRoutes": [
+        "testing.general"
+      ]
+    },
+    {
+      "documentId": "context.index",
+      "sectionId": "context.index.artifacts",
+      "heading": "Artifact map",
+      "file": "docs/context/README.md",
+      "lineStart": 15,
+      "lineEnd": 18,
+      "byteStart": 1297,
+      "byteEnd": 1579,
+      "contentHash": "95560d6cb99314cc8e8689b47899c9942ef2afe0604885fb7c9f0aef9c4e72c3",
+      "aliases": [],
+      "relatedRoutes": [
+        "documentation.context-system"
+      ]
+    },
+    {
+      "documentId": "context.index",
+      "sectionId": "context.index.boundary",
+      "heading": "Authority boundary",
+      "file": "docs/context/README.md",
+      "lineStart": 21,
+      "lineEnd": 24,
+      "byteStart": 1690,
+      "byteEnd": 1906,
+      "contentHash": "2df03522950ca9628589664480d9645b2ad105ce9b8a9ab0a08dce1725cf576d",
+      "aliases": [],
+      "relatedRoutes": [
+        "security.trust-boundaries"
+      ]
+    },
+    {
+      "documentId": "context.index",
+      "sectionId": "context.index.reading-order",
+      "heading": "Reading order",
+      "file": "docs/context/README.md",
+      "lineStart": 9,
+      "lineEnd": 12,
+      "byteStart": 835,
+      "byteEnd": 1182,
+      "contentHash": "282a1bfca4ae2383db8fd1306e236038b1ace8d86708634e5219e1c9dcee0523",
+      "aliases": [],
+      "relatedRoutes": [
+        "documentation.context-system"
+      ]
+    },
+    {
+      "documentId": "context.known-limitations",
+      "sectionId": "context.known-limitations.codex",
+      "heading": "Codex restriction",
+      "file": "docs/context/KNOWN_LIMITATIONS.md",
+      "lineStart": 15,
+      "lineEnd": 18,
+      "byteStart": 1157,
+      "byteEnd": 1354,
+      "contentHash": "ad244b3b9bdb62489f2505a4eb48ecfc7c9408bc603b473d162b84f64268920f",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.known-limitations.codex"
+      ]
+    },
+    {
+      "documentId": "context.known-limitations",
+      "sectionId": "context.known-limitations.delivery",
+      "heading": "Delivery boundary",
+      "file": "docs/context/KNOWN_LIMITATIONS.md",
+      "lineStart": 29,
+      "lineEnd": 32,
+      "byteStart": 2417,
+      "byteEnd": 2660,
+      "contentHash": "d478576e1fcdeab531d93819a1af5610f7d859ddeb1bc0cbfcaca14d644c3815",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.known-limitations.delivery"
+      ]
+    },
+    {
+      "documentId": "context.known-limitations",
+      "sectionId": "context.known-limitations.host",
+      "heading": "Read-only host boundary",
+      "file": "docs/context/KNOWN_LIMITATIONS.md",
+      "lineStart": 9,
+      "lineEnd": 12,
+      "byteStart": 585,
+      "byteEnd": 1031,
+      "contentHash": "92123a6f2f0234230d6094f8c1647fbd3e984827b0f18a7f847cd90624933989",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.known-limitations.host"
+      ]
+    },
+    {
+      "documentId": "context.known-limitations",
+      "sectionId": "context.known-limitations.integration",
+      "heading": "Real integration evidence",
+      "file": "docs/context/KNOWN_LIMITATIONS.md",
+      "lineStart": 21,
+      "lineEnd": 26,
+      "byteStart": 1492,
+      "byteEnd": 2285,
+      "contentHash": "6263cb3f783278516a908ccb383745965fa7c79fa5cbd6aeeb97219036b1cdf5",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.known-limitations.integration"
+      ]
+    },
+    {
+      "documentId": "context.known-limitations",
+      "sectionId": "context.known-limitations.packaging",
+      "heading": "Packaging",
+      "file": "docs/context/KNOWN_LIMITATIONS.md",
+      "lineStart": 35,
+      "lineEnd": 38,
+      "byteStart": 2794,
+      "byteEnd": 3041,
+      "contentHash": "eff64ce5f2666d6810df515dd27ba123c9fa4324e82a00b6bbac0b6981c77113",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.known-limitations.packaging"
+      ]
+    },
+    {
+      "documentId": "context.known-limitations",
+      "sectionId": "context.known-limitations.platform",
+      "heading": "Platform facts",
+      "file": "docs/context/KNOWN_LIMITATIONS.md",
+      "lineStart": 53,
+      "lineEnd": 56,
+      "byteStart": 3989,
+      "byteEnd": 4279,
+      "contentHash": "41804a34c2e98653da87bae10ed544531630c1031e7303012885722e73de1d35",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.known-limitations.platform"
+      ]
+    },
+    {
+      "documentId": "context.known-limitations",
+      "sectionId": "context.known-limitations.project-onboarding",
+      "heading": "Per-project onboarding inventory",
+      "file": "docs/context/KNOWN_LIMITATIONS.md",
+      "lineStart": 59,
+      "lineEnd": 62,
+      "byteStart": 4476,
+      "byteEnd": 5017,
+      "contentHash": "0b04c697d5532babce70648332f843f8a7d89579003367be0534274e9a29eb39",
+      "aliases": [
+        "project onboarding inventory"
+      ],
+      "relatedRoutes": [
+        "project-architecture.current",
+        "documentation.context-system"
+      ]
+    },
+    {
+      "documentId": "context.known-limitations",
+      "sectionId": "performance.general",
+      "heading": "Performance conclusions",
+      "file": "docs/context/KNOWN_LIMITATIONS.md",
+      "lineStart": 41,
+      "lineEnd": 44,
+      "byteStart": 3143,
+      "byteEnd": 3372,
+      "contentHash": "cba27d5b30123a443079ea0836e840e023ca59635a84c839d73cea05e4961f53",
+      "aliases": [],
+      "relatedRoutes": [
+        "performance.general"
+      ]
+    },
+    {
+      "documentId": "context.known-limitations",
+      "sectionId": "performance.memory-lifetime",
+      "heading": "Memory and lifecycle conclusions",
+      "file": "docs/context/KNOWN_LIMITATIONS.md",
+      "lineStart": 47,
+      "lineEnd": 50,
+      "byteStart": 3490,
+      "byteEnd": 3857,
+      "contentHash": "a38392599215117d86f01e96ee9c5fa029968ec5c22b49fbbbd0f21b4d8c75f7",
+      "aliases": [],
+      "relatedRoutes": [
+        "performance.memory-lifetime"
+      ]
+    },
+    {
+      "documentId": "context.loading-policy",
+      "sectionId": "context.loading-policy.failure",
+      "heading": "Failure and truncation",
+      "file": "docs/context/CONTEXT_LOADING_POLICY.md",
+      "lineStart": 27,
+      "lineEnd": 30,
+      "byteStart": 1883,
+      "byteEnd": 2140,
+      "contentHash": "ba30670ca6378bbf09454e85b3b4bd41cb9e9d0501cb4285103bdf9b801a5689",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.loading-policy.failure"
+      ]
+    },
+    {
+      "documentId": "context.loading-policy",
+      "sectionId": "context.loading-policy.minimum",
+      "heading": "Minimum sufficient loading",
+      "file": "docs/context/CONTEXT_LOADING_POLICY.md",
+      "lineStart": 9,
+      "lineEnd": 12,
+      "byteStart": 645,
+      "byteEnd": 947,
+      "contentHash": "4ed204b9011e037963eab2faf12b562f2378ebe63da86e6000666e549f46002f",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.loading-policy.minimum"
+      ]
+    },
+    {
+      "documentId": "context.loading-policy",
+      "sectionId": "context.loading-policy.search",
+      "heading": "Search selection",
+      "file": "docs/context/CONTEXT_LOADING_POLICY.md",
+      "lineStart": 15,
+      "lineEnd": 18,
+      "byteStart": 1069,
+      "byteEnd": 1320,
+      "contentHash": "5afe9ec3a0eecbd59e88f16904eb4f93fd9e81768270765b5be14856daa16001",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.loading-policy.search"
+      ]
+    },
+    {
+      "documentId": "context.loading-policy",
+      "sectionId": "debugging.root-cause",
+      "heading": "Root-cause debugging",
+      "file": "docs/context/CONTEXT_LOADING_POLICY.md",
+      "lineStart": 21,
+      "lineEnd": 24,
+      "byteStart": 1424,
+      "byteEnd": 1759,
+      "contentHash": "bf1874000637a20d0cfd9ca7baed4e9c583f33510994f245a2440310e05905d7",
+      "aliases": [],
+      "relatedRoutes": [
+        "debugging.root-cause"
+      ]
+    },
+    {
+      "documentId": "context.mutation-authorization-model",
+      "sectionId": "context.mutation-authorization-model.current-posture",
+      "heading": "Current posture",
+      "file": "docs/context/MUTATION_AUTHORIZATION_MODEL.md",
+      "lineStart": 9,
+      "lineEnd": 16,
+      "byteStart": 904,
+      "byteEnd": 1453,
+      "contentHash": "98ba38a657655ef64586ef537c9c490ecb2f43b52e60d5638842a50d0c653766",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.control-mcp",
+        "harness.security"
+      ]
+    },
+    {
+      "documentId": "context.mutation-authorization-model",
+      "sectionId": "context.mutation-authorization-model.failure",
+      "heading": "Failure behavior",
+      "file": "docs/context/MUTATION_AUTHORIZATION_MODEL.md",
+      "lineStart": 43,
+      "lineEnd": 46,
+      "byteStart": 3646,
+      "byteEnd": 4024,
+      "contentHash": "076092a86bd0866a7fef4065d0d1d71a25d5c2b29bf32b15a81ca2a48e303321",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.security",
+        "harness.diagnostics"
+      ]
+    },
+    {
+      "documentId": "context.mutation-authorization-model",
+      "sectionId": "context.mutation-authorization-model.future-grant",
+      "heading": "Future grant requirements",
+      "file": "docs/context/MUTATION_AUTHORIZATION_MODEL.md",
+      "lineStart": 19,
+      "lineEnd": 32,
+      "byteStart": 1585,
+      "byteEnd": 2852,
+      "contentHash": "ea6e247893875b59f0d3781d7e378de603b395864416ac2f6aefd6c5a9c21d9a",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.control-mcp"
+      ]
+    },
+    {
+      "documentId": "context.mutation-authorization-model",
+      "sectionId": "context.mutation-authorization-model.operation-classes",
+      "heading": "Operation classes",
+      "file": "docs/context/MUTATION_AUTHORIZATION_MODEL.md",
+      "lineStart": 35,
+      "lineEnd": 40,
+      "byteStart": 3008,
+      "byteEnd": 3500,
+      "contentHash": "3b5a30f289af9c42949892f9f2d0054efddd1c4c89901dc69f4eb5bb2a5e18e4",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.control-mcp",
+        "harness.recovery"
+      ]
+    },
+    {
+      "documentId": "context.mutation-authorization-model",
+      "sectionId": "context.mutation-authorization-model.unknowns",
+      "heading": "Unresolved decisions",
+      "file": "docs/context/MUTATION_AUTHORIZATION_MODEL.md",
+      "lineStart": 49,
+      "lineEnd": 55,
+      "byteStart": 4152,
+      "byteEnd": 4722,
+      "contentHash": "af7b8743f73d743bcb7b174c7cca80a6dc73e34d4b4c67b8e97e63b449e202b5",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.control-mcp"
+      ]
+    },
+    {
+      "documentId": "context.packaging",
+      "sectionId": "assets.general",
+      "heading": "Asset handling",
+      "file": "docs/context/PACKAGING_CONTEXT.md",
+      "lineStart": 105,
+      "lineEnd": 107,
+      "byteStart": 6960,
+      "byteEnd": 7212,
+      "contentHash": "02748f429b0e4eb9cc2b50b1aed69b33b1719574ea68e3a989ceb2a40ca0fda5",
+      "aliases": [],
+      "relatedRoutes": [
+        "assets.general"
+      ]
+    },
+    {
+      "documentId": "context.packaging",
+      "sectionId": "packaging.desktop-bundled-binary",
+      "heading": "Desktop Bundled Binary",
+      "file": "docs/context/PACKAGING_CONTEXT.md",
+      "lineStart": 27,
+      "lineEnd": 30,
+      "byteStart": 2225,
+      "byteEnd": 2461,
+      "contentHash": "a68b30b9ce39c0e791fb08016a10af5eca51995a17c0d9e93dd31d93a897c63b",
+      "aliases": [],
+      "relatedRoutes": [
+        "packaging.desktop-bundled-binary"
+      ]
+    },
+    {
+      "documentId": "context.packaging",
+      "sectionId": "packaging.desktop-electron",
+      "heading": "Desktop Electron",
+      "file": "docs/context/PACKAGING_CONTEXT.md",
+      "lineStart": 9,
+      "lineEnd": 12,
+      "byteStart": 1144,
+      "byteEnd": 1382,
+      "contentHash": "370ab1e87ab31de78c8263d4f9467cd4b8da400e50f761d19f0057c477449e17",
+      "aliases": [],
+      "relatedRoutes": [
+        "packaging.desktop-electron"
+      ]
+    },
+    {
+      "documentId": "context.packaging",
+      "sectionId": "packaging.licenses",
+      "heading": "Licenses",
+      "file": "docs/context/PACKAGING_CONTEXT.md",
+      "lineStart": 99,
+      "lineEnd": 102,
+      "byteStart": 6609,
+      "byteEnd": 6868,
+      "contentHash": "0b3e7afdb6eb72e9162d5718ff5abb9e230d656a31a668edd4deff2d2282e2ad",
+      "aliases": [],
+      "relatedRoutes": [
+        "packaging.licenses"
+      ]
+    },
+    {
+      "documentId": "context.packaging",
+      "sectionId": "packaging.publishing",
+      "heading": "Publishing",
+      "file": "docs/context/PACKAGING_CONTEXT.md",
+      "lineStart": 87,
+      "lineEnd": 90,
+      "byteStart": 5931,
+      "byteEnd": 6183,
+      "contentHash": "9689fd5e37f083bbf099630ec23e0c90eaf2bd513eac8ae2b9415a176addc6ff",
+      "aliases": [],
+      "relatedRoutes": [
+        "packaging.publishing"
+      ]
+    },
+    {
+      "documentId": "context.packaging",
+      "sectionId": "packaging.release-candidate",
+      "heading": "Release Candidate",
+      "file": "docs/context/PACKAGING_CONTEXT.md",
+      "lineStart": 81,
+      "lineEnd": 84,
+      "byteStart": 5569,
+      "byteEnd": 5827,
+      "contentHash": "c0d8b93908449bbdb1c9b522c912365f7d113fd7a8ef088f9263963f884d7c2a",
+      "aliases": [],
+      "relatedRoutes": [
+        "packaging.release-candidate"
+      ]
+    },
+    {
+      "documentId": "context.packaging",
+      "sectionId": "packaging.roblox-asset",
+      "heading": "Roblox Asset",
+      "file": "docs/context/PACKAGING_CONTEXT.md",
+      "lineStart": 51,
+      "lineEnd": 54,
+      "byteStart": 3685,
+      "byteEnd": 3917,
+      "contentHash": "56f87749fc6b33e52991d492c21f39fb095a313129da869874e1946c857637b2",
+      "aliases": [],
+      "relatedRoutes": [
+        "packaging.roblox-asset"
+      ]
+    },
+    {
+      "documentId": "context.packaging",
+      "sectionId": "packaging.roblox-model",
+      "heading": "Roblox Model",
+      "file": "docs/context/PACKAGING_CONTEXT.md",
+      "lineStart": 39,
+      "lineEnd": 42,
+      "byteStart": 2960,
+      "byteEnd": 3232,
+      "contentHash": "d960a647d7828fd868766a81a3586d847e67bae40898cf205819ac10f5a9b282",
+      "aliases": [],
+      "relatedRoutes": [
+        "packaging.roblox-model"
+      ]
+    },
+    {
+      "documentId": "context.packaging",
+      "sectionId": "packaging.roblox-package",
+      "heading": "Roblox Package",
+      "file": "docs/context/PACKAGING_CONTEXT.md",
+      "lineStart": 45,
+      "lineEnd": 48,
+      "byteStart": 3344,
+      "byteEnd": 3577,
+      "contentHash": "fc2b90af27edd1df53844ac9334311ce7ab93bc31f5319a80b745825ff2db867",
+      "aliases": [],
+      "relatedRoutes": [
+        "packaging.roblox-package"
+      ]
+    },
+    {
+      "documentId": "context.packaging",
+      "sectionId": "packaging.roblox-place-build",
+      "heading": "Roblox Place Build",
+      "file": "docs/context/PACKAGING_CONTEXT.md",
+      "lineStart": 33,
+      "lineEnd": 36,
+      "byteStart": 2581,
+      "byteEnd": 2852,
+      "contentHash": "da645b8b7c10e6de0d41dce0b7f664ba6f11a97044c82645d5aa8c2f92847114",
+      "aliases": [],
+      "relatedRoutes": [
+        "packaging.roblox-place-build"
+      ]
+    },
+    {
+      "documentId": "context.packaging",
+      "sectionId": "packaging.roblox-studio-plugin",
+      "heading": "Roblox Studio Plugin",
+      "file": "docs/context/PACKAGING_CONTEXT.md",
+      "lineStart": 57,
+      "lineEnd": 60,
+      "byteStart": 4041,
+      "byteEnd": 4319,
+      "contentHash": "a6cd08ce2b8dcccc198478741c74385fc70098633e9412e2ba2a6e45151f4d84",
+      "aliases": [],
+      "relatedRoutes": [
+        "packaging.roblox-studio-plugin"
+      ]
+    },
+    {
+      "documentId": "context.packaging",
+      "sectionId": "packaging.rojo-project",
+      "heading": "Rojo Project",
+      "file": "docs/context/PACKAGING_CONTEXT.md",
+      "lineStart": 69,
+      "lineEnd": 72,
+      "byteStart": 4829,
+      "byteEnd": 5081,
+      "contentHash": "8d8aa7fbd5b42518e0c3a0a283bfee83c3871f320f0b9985198d0aa30b27aa91",
+      "aliases": [],
+      "relatedRoutes": [
+        "packaging.rojo-project"
+      ]
+    },
+    {
+      "documentId": "context.packaging",
+      "sectionId": "packaging.signing",
+      "heading": "Signing",
+      "file": "docs/context/PACKAGING_CONTEXT.md",
+      "lineStart": 93,
+      "lineEnd": 96,
+      "byteStart": 6281,
+      "byteEnd": 6509,
+      "contentHash": "eef6757c0fdc60b36f342f4044b780aa4ea4c48798ff8048c415c898bda19699",
+      "aliases": [],
+      "relatedRoutes": [
+        "packaging.signing"
+      ]
+    },
+    {
+      "documentId": "context.packaging",
+      "sectionId": "packaging.test-harness",
+      "heading": "Test Harness",
+      "file": "docs/context/PACKAGING_CONTEXT.md",
+      "lineStart": 75,
+      "lineEnd": 78,
+      "byteStart": 5189,
+      "byteEnd": 5451,
+      "contentHash": "cf6f2cf3c4ba5fa026a0d45dc3786624e63e96a441a61c5a8e50bcd6bf94dbd1",
+      "aliases": [],
+      "relatedRoutes": [
+        "packaging.test-harness"
+      ]
+    },
+    {
+      "documentId": "context.packaging",
+      "sectionId": "packaging.wally-library",
+      "heading": "Wally Library",
+      "file": "docs/context/PACKAGING_CONTEXT.md",
+      "lineStart": 63,
+      "lineEnd": 66,
+      "byteStart": 4429,
+      "byteEnd": 4721,
+      "contentHash": "ed309b418bb54b821d24c354145d1ae62463a3e8dd3e872329cab28149845ece",
+      "aliases": [],
+      "relatedRoutes": [
+        "packaging.wally-library"
+      ]
+    },
+    {
+      "documentId": "context.packaging",
+      "sectionId": "packaging.windows-installer",
+      "heading": "Windows Installer",
+      "file": "docs/context/PACKAGING_CONTEXT.md",
+      "lineStart": 15,
+      "lineEnd": 18,
+      "byteStart": 1500,
+      "byteEnd": 1765,
+      "contentHash": "134988973491171ec03ff8a4689d64c5b23f28b1063b2562a47ea7e8cf2d5ff2",
+      "aliases": [],
+      "relatedRoutes": [
+        "packaging.windows-installer"
+      ]
+    },
+    {
+      "documentId": "context.packaging",
+      "sectionId": "packaging.windows-portable",
+      "heading": "Windows Portable",
+      "file": "docs/context/PACKAGING_CONTEXT.md",
+      "lineStart": 21,
+      "lineEnd": 24,
+      "byteStart": 1881,
+      "byteEnd": 2097,
+      "contentHash": "129c81e342eed1c7ae54af2fb49762cfb3452f93b651b98c4c5cd9cc3eed66bf",
+      "aliases": [],
+      "relatedRoutes": [
+        "packaging.windows-portable"
+      ]
+    },
+    {
+      "documentId": "context.packaging",
+      "sectionId": "release.gates",
+      "heading": "Release gates",
+      "file": "docs/context/PACKAGING_CONTEXT.md",
+      "lineStart": 110,
+      "lineEnd": 113,
+      "byteStart": 7302,
+      "byteEnd": 7547,
+      "contentHash": "2e6fdc7e80bbff8a56fcfe9311b7b6ffae118458cda8ba6f58983511465a587e",
+      "aliases": [],
+      "relatedRoutes": [
+        "release.gates"
+      ]
+    },
+    {
+      "documentId": "context.packaging-runtime-contract",
+      "sectionId": "context.packaging-runtime-contract.acceptance",
+      "heading": "Acceptance matrix",
+      "file": "docs/context/PACKAGING_RUNTIME_CONTRACT.md",
+      "lineStart": 25,
+      "lineEnd": 30,
+      "byteStart": 2537,
+      "byteEnd": 3321,
+      "contentHash": "75851184fb257e08644a5772daad9e83e8e638cfffd2c65a2462b73b052f0c24",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.packaging",
+        "harness.validation"
+      ]
+    },
+    {
+      "documentId": "context.packaging-runtime-contract",
+      "sectionId": "context.packaging-runtime-contract.host",
+      "heading": "Host discovery and ownership",
+      "file": "docs/context/PACKAGING_RUNTIME_CONTRACT.md",
+      "lineStart": 17,
+      "lineEnd": 22,
+      "byteStart": 1746,
+      "byteEnd": 2390,
+      "contentHash": "abc63877b17a7f73bca25cd6779752b0b1dcdf7f2fb108b82fb687a59a23cd4e",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.packaging",
+        "harness.host-protocol"
+      ]
+    },
+    {
+      "documentId": "context.packaging-runtime-contract",
+      "sectionId": "context.packaging-runtime-contract.inputs",
+      "heading": "Allowed inputs",
+      "file": "docs/context/PACKAGING_RUNTIME_CONTRACT.md",
+      "lineStart": 9,
+      "lineEnd": 14,
+      "byteStart": 899,
+      "byteEnd": 1602,
+      "contentHash": "b0d616c8a4454b1e68f98fc9872483dfc1c1d440626b4b59cf8fff83e7d44b61",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.packaging",
+        "harness.security"
+      ]
+    },
+    {
+      "documentId": "context.packaging-runtime-contract",
+      "sectionId": "context.packaging-runtime-contract.release",
+      "heading": "Release and rollback boundary",
+      "file": "docs/context/PACKAGING_RUNTIME_CONTRACT.md",
+      "lineStart": 33,
+      "lineEnd": 36,
+      "byteStart": 3462,
+      "byteEnd": 3871,
+      "contentHash": "6696869d809662d5df8e8512571563de15c20ad4b78f0dd272888ab870856f3f",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.releases",
+        "harness.recovery"
+      ]
+    },
+    {
+      "documentId": "context.packaging-runtime-contract",
+      "sectionId": "context.packaging-runtime-contract.unknowns",
+      "heading": "Unresolved decisions",
+      "file": "docs/context/PACKAGING_RUNTIME_CONTRACT.md",
+      "lineStart": 39,
+      "lineEnd": 45,
+      "byteStart": 3995,
+      "byteEnd": 4489,
+      "contentHash": "312db79dda7d26f80ad3b22a998e8d59888a1dc35f88e27dda3b2187a9da0e61",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.packaging"
+      ]
+    },
+    {
+      "documentId": "context.provider-evidence",
+      "sectionId": "context.provider-evidence.project",
+      "heading": "Project evidence",
+      "file": "docs/context/HOST_PROVIDER_EVIDENCE_MODEL.md",
+      "lineStart": 15,
+      "lineEnd": 18,
+      "byteStart": 1187,
+      "byteEnd": 1472,
+      "contentHash": "f2ce19d9bb780e7297fe500c525c4b295db3b7ee3e155d1fae8e4377f0337e77",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.provider-evidence.project"
+      ]
+    },
+    {
+      "documentId": "context.provider-evidence",
+      "sectionId": "context.provider-evidence.providers",
+      "heading": "Provider inventory",
+      "file": "docs/context/HOST_PROVIDER_EVIDENCE_MODEL.md",
+      "lineStart": 9,
+      "lineEnd": 12,
+      "byteStart": 774,
+      "byteEnd": 1057,
+      "contentHash": "0f5057dee4744e9ff03a5c251a727e53d0988bdfb139d655460294864bb37930",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.provider-evidence.providers"
+      ]
+    },
+    {
+      "documentId": "context.provider-evidence",
+      "sectionId": "context.provider-evidence.refresh",
+      "heading": "Refresh lifecycle",
+      "file": "docs/context/HOST_PROVIDER_EVIDENCE_MODEL.md",
+      "lineStart": 39,
+      "lineEnd": 42,
+      "byteStart": 2699,
+      "byteEnd": 2971,
+      "contentHash": "3811d29226a614a9f3fcf6cc8e37d79170484dd5b26bbec26003664fbc533270",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.provider-evidence.refresh"
+      ]
+    },
+    {
+      "documentId": "context.provider-evidence",
+      "sectionId": "context.provider-evidence.rojo",
+      "heading": "Rojo evidence",
+      "file": "docs/context/HOST_PROVIDER_EVIDENCE_MODEL.md",
+      "lineStart": 27,
+      "lineEnd": 30,
+      "byteStart": 1939,
+      "byteEnd": 2153,
+      "contentHash": "ad6c82eeb1955e85ec0433b83a6fbc3f2eccd04cda6f887733a6357a84fd2542",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.provider-evidence.rojo"
+      ]
+    },
+    {
+      "documentId": "context.provider-evidence",
+      "sectionId": "context.provider-evidence.studio",
+      "heading": "Studio evidence",
+      "file": "docs/context/HOST_PROVIDER_EVIDENCE_MODEL.md",
+      "lineStart": 21,
+      "lineEnd": 24,
+      "byteStart": 1600,
+      "byteEnd": 1815,
+      "contentHash": "c2abbcbbfb66e0cf537658e784b95217fc67ec85ea2103442e4e1428cae507f2",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.provider-evidence.studio"
+      ]
+    },
+    {
+      "documentId": "context.provider-evidence",
+      "sectionId": "context.provider-evidence.studio-mcp",
+      "heading": "Studio MCP evidence",
+      "file": "docs/context/HOST_PROVIDER_EVIDENCE_MODEL.md",
+      "lineStart": 33,
+      "lineEnd": 36,
+      "byteStart": 2289,
+      "byteEnd": 2569,
+      "contentHash": "0d768f7c5c6b6ffa8c61b8356b39e79ed740b2f15ac166447d958b190c7d1046",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.provider-evidence.studio-mcp"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "context.roblox-platform.unresolved-inventory",
+      "heading": "Unresolved platform inventory",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 255,
+      "lineEnd": 258,
+      "byteStart": 17384,
+      "byteEnd": 18155,
+      "contentHash": "fa044f1885b19a23eb68af3970a16a32bb9b410fc5e0d0b40538791b59905251",
+      "aliases": [
+        "platform verification backlog"
+      ],
+      "relatedRoutes": [
+        "roblox.platform.engine-api",
+        "roblox.platform.release-notes",
+        "roblox.platform.security"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.accessibility",
+      "heading": "Roblox Accessibility",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 141,
+      "lineEnd": 144,
+      "byteStart": 10364,
+      "byteEnd": 10616,
+      "contentHash": "1c14230510da73357caa710123b96946e1de62078ec823b50ee1ec571778721b",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.accessibility"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.analytics",
+      "heading": "Roblox Analytics",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 213,
+      "lineEnd": 216,
+      "byteStart": 14533,
+      "byteEnd": 14759,
+      "contentHash": "3ea1678d704eb2e4425d68e7d339acca3eede2ba21b669e1b79d66988424b8b1",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.analytics"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.animation",
+      "heading": "Roblox Animation",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 153,
+      "lineEnd": 156,
+      "byteStart": 11045,
+      "byteEnd": 11254,
+      "contentHash": "4e2e2df55d61ea7ca487b0b37c1b3291b50d4a7be0009f12154fe763f51ff942",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.animation"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.assets",
+      "heading": "Roblox Assets",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 165,
+      "lineEnd": 168,
+      "byteStart": 11708,
+      "byteEnd": 11955,
+      "contentHash": "77d3a42f83ff79ec8dd0b518dedde54af6d85ebf34f77f0fabff0fd8baf5548f",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.assets"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.audio",
+      "heading": "Roblox Audio",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 147,
+      "lineEnd": 150,
+      "byteStart": 10722,
+      "byteEnd": 10931,
+      "contentHash": "675c8f3bfe3c48e17b8bbe256fd63f20912b1a82a093f533378027ad6c9305be",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.audio"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.camera",
+      "heading": "Roblox Camera",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 159,
+      "lineEnd": 162,
+      "byteStart": 11362,
+      "byteEnd": 11600,
+      "contentHash": "edabe09048439d13e809e411430770d61e82f61353ae7c4c6d9af8e4ffb7202b",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.camera"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.characters",
+      "heading": "Roblox Characters",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 105,
+      "lineEnd": 108,
+      "byteStart": 8447,
+      "byteEnd": 8676,
+      "contentHash": "4416e3747324a03fb7eda222aaa7842ff2f5d218e361258354d6c1c4fb1eff8e",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.characters"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.chat",
+      "heading": "Roblox Chat",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 195,
+      "lineEnd": 198,
+      "byteStart": 13520,
+      "byteEnd": 13742,
+      "contentHash": "e389bddedb3c1ac8688f304246cda35bad137997a988bb1c2350fd82d7a321b8",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.chat"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.client-server",
+      "heading": "Roblox Client Server",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 39,
+      "lineEnd": 42,
+      "byteStart": 4144,
+      "byteEnd": 4383,
+      "contentHash": "7688c9e34cab6b26e622d88ffedb0a1bf885b49c4ca030232e38db6fca586b79",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.client-server"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.creator-store",
+      "heading": "Roblox Creator Store",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 177,
+      "lineEnd": 180,
+      "byteStart": 12421,
+      "byteEnd": 12660,
+      "contentHash": "364da36582ea31b48314e992fba2abb7bcf400ee9985bfbd8da434d714eccb0a",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.creator-store"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.data-store",
+      "heading": "Roblox Data Store",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 57,
+      "lineEnd": 60,
+      "byteStart": 5291,
+      "byteEnd": 5692,
+      "contentHash": "ee6de24cfe087af293d69d356d7bdb1d4f5a48ce8016d2c382930c1cf24363f3",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.data-store"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.deprecations",
+      "heading": "Roblox Deprecations",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 249,
+      "lineEnd": 252,
+      "byteStart": 16728,
+      "byteEnd": 17160,
+      "contentHash": "3b4ddd2327ddbc348d4b5cd1696451ef2aee2c88b1493cd5838682c0af410131",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.deprecations"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.engine-api",
+      "heading": "Roblox Engine Api",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 15,
+      "lineEnd": 18,
+      "byteStart": 2509,
+      "byteEnd": 2809,
+      "contentHash": "6015e2094207170a78ae79db2b73f6501eda248500453dc1a0a72a6403f63425",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.engine-api"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.gamepad",
+      "heading": "Roblox Gamepad",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 135,
+      "lineEnd": 138,
+      "byteStart": 10062,
+      "byteEnd": 10242,
+      "contentHash": "67519e8e61088a86512dc1cb14b25d868bfbbd58c764c39ba6f54ec3f9d43f4b",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.gamepad"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.humanoid",
+      "heading": "Roblox Humanoid",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 111,
+      "lineEnd": 114,
+      "byteStart": 8788,
+      "byteEnd": 9004,
+      "contentHash": "8801a9f06d305d8c54ad51768e4f556fd73ad0acd5194342744324b3212535eb",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.humanoid"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.input",
+      "heading": "Roblox Input",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 123,
+      "lineEnd": 126,
+      "byteStart": 9422,
+      "byteEnd": 9657,
+      "contentHash": "781efc0c3a6426ce2cbff3fe759293d44a008c9fc5ba7ca41e6e0d3b045e5c01",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.input"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.localization",
+      "heading": "Roblox Localization",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 207,
+      "lineEnd": 210,
+      "byteStart": 14207,
+      "byteEnd": 14419,
+      "contentHash": "ee688c825e69c27f5406d39c9d66f663aa2b058dee656e250995adf8880c6e9d",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.localization"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.luau",
+      "heading": "Roblox Luau",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 9,
+      "lineEnd": 12,
+      "byteStart": 2048,
+      "byteEnd": 2393,
+      "contentHash": "c4f21781c7020968c8ad3d86631818683aea84d150891b627084ce54b336cb4b",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.luau"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.matchmaking",
+      "heading": "Roblox Matchmaking",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 81,
+      "lineEnd": 84,
+      "byteStart": 6919,
+      "byteEnd": 7186,
+      "contentHash": "811670cd14470d2d0604ffc904db1b1ee0b5ce227c269cd74bdff846b87ce3c2",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.matchmaking"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.memory",
+      "heading": "Roblox Memory",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 225,
+      "lineEnd": 228,
+      "byteStart": 15251,
+      "byteEnd": 15496,
+      "contentHash": "4199493386558db48e74821635f601c7b14b56f74c5aab016ee95775427095a5",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.memory"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.memory-store",
+      "heading": "Roblox Memory Store",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 63,
+      "lineEnd": 66,
+      "byteStart": 5812,
+      "byteEnd": 6080,
+      "contentHash": "4992a3ee3ffa9023cb92d0bf5561c2512655364e782c30d4706f001174f3e71d",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.memory-store"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.messaging",
+      "heading": "Roblox Messaging",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 69,
+      "lineEnd": 72,
+      "byteStart": 6194,
+      "byteEnd": 6459,
+      "contentHash": "f9d247719b3e9fd51770beb5a9437c019d3516a68aa51ff615ef92bbefa9481b",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.messaging"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.mobile",
+      "heading": "Roblox Mobile",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 129,
+      "lineEnd": 132,
+      "byteStart": 9765,
+      "byteEnd": 9952,
+      "contentHash": "6e559e7ee97e8d9ee412da969d7a5fb2838e5a92f5e7433f48bdf277f44b0dc2",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.mobile"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.monetization",
+      "heading": "Roblox Monetization",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 183,
+      "lineEnd": 186,
+      "byteStart": 12780,
+      "byteEnd": 13028,
+      "contentHash": "0d8a7904e3b3b7212d9f43c186e054b23617b636c94d81e5c426db00d5a78a03",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.monetization"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.network-ownership",
+      "heading": "Roblox Network Ownership",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 99,
+      "lineEnd": 102,
+      "byteStart": 8046,
+      "byteEnd": 8331,
+      "contentHash": "9fe86e71db2d0a53bee1b0f13b795adf420197f21ca37aef55cd48600187b874",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.network-ownership"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.open-cloud",
+      "heading": "Roblox Open Cloud",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 237,
+      "lineEnd": 240,
+      "byteStart": 15991,
+      "byteEnd": 16260,
+      "contentHash": "eca9c65e2e25dab1245fa3566948f52f721a9e64364fa876a9e68e8a7060fa50",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.open-cloud"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.packages",
+      "heading": "Roblox Packages",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 171,
+      "lineEnd": 174,
+      "byteStart": 12067,
+      "byteEnd": 12299,
+      "contentHash": "0379285f3e9aceb09a074cb1f59537e2845e490e3b2792f2700bc1451078e73b",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.packages"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.parallel-luau",
+      "heading": "Roblox Parallel Luau",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 231,
+      "lineEnd": 234,
+      "byteStart": 15618,
+      "byteEnd": 15875,
+      "contentHash": "88d56d901c2a18b2124a78661da4600b99d170dc15528f265adf48744b463b48",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.parallel-luau"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.performance",
+      "heading": "Roblox Performance",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 219,
+      "lineEnd": 222,
+      "byteStart": 14877,
+      "byteEnd": 15143,
+      "contentHash": "a86e0dc3c381f85ae00b29657c836f004911380b50db8839c5c28e6d3e07caf3",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.performance"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.physics",
+      "heading": "Roblox Physics",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 93,
+      "lineEnd": 96,
+      "byteStart": 7652,
+      "byteEnd": 7916,
+      "contentHash": "658c2c4ecad98c9df5bc6d6d8975ae45240cab086041388f2c6be04200a7e3bd",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.physics"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.receipts",
+      "heading": "Roblox Receipts",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 189,
+      "lineEnd": 192,
+      "byteStart": 13140,
+      "byteEnd": 13416,
+      "contentHash": "2a95d680b90e1814442abe863e8badaad647e3a927d22b0acc7a2aecdb705580",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.receipts"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.release-notes",
+      "heading": "Roblox Release Notes",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 243,
+      "lineEnd": 246,
+      "byteStart": 16382,
+      "byteEnd": 16608,
+      "contentHash": "33ace68f293644665100e7d007739b320afe0f1ef5b8e08f36f36b338953dbb1",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.release-notes"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.remotes",
+      "heading": "Roblox Remotes",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 45,
+      "lineEnd": 48,
+      "byteStart": 4493,
+      "byteEnd": 4770,
+      "contentHash": "7403685d6124f65c55b359c978d19618884adfbec112a951ee3ebf932998a0c3",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.remotes"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.rojo",
+      "heading": "Roblox Rojo",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 33,
+      "lineEnd": 36,
+      "byteStart": 3724,
+      "byteEnd": 4022,
+      "contentHash": "409e6049358cb802e23dabf8cc381b8ad738862453598b07132b41535c0e4888",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.rojo"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.security",
+      "heading": "Roblox Security",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 51,
+      "lineEnd": 54,
+      "byteStart": 4882,
+      "byteEnd": 5175,
+      "contentHash": "316296301aec1f5ba6a4453ba9fe11548d7691233a0e61e36c2adb7752cac585",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.security"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.streaming",
+      "heading": "Roblox Streaming",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 87,
+      "lineEnd": 90,
+      "byteStart": 7300,
+      "byteEnd": 7542,
+      "contentHash": "8895c329e9778b896aeeb5027d70d03e38cdd583cc0a1451fef1912ef67145eb",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.streaming"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.studio",
+      "heading": "Roblox Studio",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 21,
+      "lineEnd": 24,
+      "byteStart": 2917,
+      "byteEnd": 3195,
+      "contentHash": "4779700c6c6dfb7048c0c65ad0d9bd828631ef49a8fa6e4722f58ab3eeb1c352",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.studio"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.studio-mcp",
+      "heading": "Roblox Studio Mcp",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 27,
+      "lineEnd": 30,
+      "byteStart": 3311,
+      "byteEnd": 3620,
+      "contentHash": "ea51c1fc3c38fd22db834d58b2ad0c96087792f0245cf26cb0661e2750ba713d",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.studio-mcp"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.teleport",
+      "heading": "Roblox Teleport",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 75,
+      "lineEnd": 78,
+      "byteStart": 6571,
+      "byteEnd": 6801,
+      "contentHash": "cbd4926efa0053d58c4751cf878e3c17b3e863f1687b207cdfc314f476786aca",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.teleport"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.text-filtering",
+      "heading": "Roblox Text Filtering",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 201,
+      "lineEnd": 204,
+      "byteStart": 13866,
+      "byteEnd": 14087,
+      "contentHash": "a69dfa032f5ebde69087df33025678b657bcdd1580f17cb6177dcd6d444913df",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.text-filtering"
+      ]
+    },
+    {
+      "documentId": "context.roblox-platform",
+      "sectionId": "roblox.platform.ui",
+      "heading": "Roblox Ui",
+      "file": "docs/context/ROBLOX_PLATFORM_CONTEXT.md",
+      "lineStart": 117,
+      "lineEnd": 120,
+      "byteStart": 9104,
+      "byteEnd": 9316,
+      "contentHash": "8d15a1cb96bb2904164c269d2736baf1be7f611de52f30b62242b9f760bf2610",
+      "aliases": [],
+      "relatedRoutes": [
+        "roblox.platform.ui"
+      ]
+    },
+    {
+      "documentId": "context.rojo-authority-and-sync",
+      "sectionId": "context.rojo-authority-and-sync.cleanup",
+      "heading": "Cleanup and restart",
+      "file": "docs/context/ROJO_AUTHORITY_AND_SYNC.md",
+      "lineStart": 33,
+      "lineEnd": 36,
+      "byteStart": 3192,
+      "byteEnd": 3609,
+      "contentHash": "3ffaefc8b02019500bf50eee0b0d90d566fd18879144192e87b5be35b93b4a66",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.rojo-supervisor",
+        "harness.recovery"
+      ]
+    },
+    {
+      "documentId": "context.rojo-authority-and-sync",
+      "sectionId": "context.rojo-authority-and-sync.connection",
+      "heading": "Connection is not sync proof",
+      "file": "docs/context/ROJO_AUTHORITY_AND_SYNC.md",
+      "lineStart": 17,
+      "lineEnd": 22,
+      "byteStart": 1647,
+      "byteEnd": 2221,
+      "contentHash": "0dd183895f47a63e6801e39a6537730cd66d47982f62996c205d157c64850af2",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.rojo-supervisor",
+        "harness.studio-mcp-client"
+      ]
+    },
+    {
+      "documentId": "context.rojo-authority-and-sync",
+      "sectionId": "context.rojo-authority-and-sync.future-proof",
+      "heading": "Future synchronization proof",
+      "file": "docs/context/ROJO_AUTHORITY_AND_SYNC.md",
+      "lineStart": 25,
+      "lineEnd": 30,
+      "byteStart": 2373,
+      "byteEnd": 3047,
+      "contentHash": "96721589ca02fd2fe94c0b7aacd1d26a4baf308e0c6e13534759ba16c2e4f761",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.rojo-supervisor",
+        "harness.validation"
+      ]
+    },
+    {
+      "documentId": "context.rojo-authority-and-sync",
+      "sectionId": "context.rojo-authority-and-sync.owner",
+      "heading": "Single owner",
+      "file": "docs/context/ROJO_AUTHORITY_AND_SYNC.md",
+      "lineStart": 9,
+      "lineEnd": 14,
+      "byteStart": 873,
+      "byteEnd": 1490,
+      "contentHash": "edf20413a762b614948435315b5675cd99b210da39e7bb36e94e926848e6c389",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.rojo-supervisor",
+        "harness.security"
+      ]
+    },
+    {
+      "documentId": "context.rojo-authority-and-sync",
+      "sectionId": "context.rojo-authority-and-sync.unknowns",
+      "heading": "Unresolved decisions",
+      "file": "docs/context/ROJO_AUTHORITY_AND_SYNC.md",
+      "lineStart": 39,
+      "lineEnd": 45,
+      "byteStart": 3736,
+      "byteEnd": 4245,
+      "contentHash": "e2c1acf7484cde0c1039568b5d7acdc0503106fddde4b4e8bb8aecabb722d3a4",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.rojo-supervisor"
+      ]
+    },
+    {
+      "documentId": "context.router",
+      "sectionId": "context.router.algorithm",
+      "heading": "Resolution algorithm",
+      "file": "docs/context/CONTEXT_ROUTER.md",
+      "lineStart": 15,
+      "lineEnd": 18,
+      "byteStart": 1159,
+      "byteEnd": 1556,
+      "contentHash": "005d5365b758287166cf3e28a159c306494949222aa84e0c23859691700ac0d9",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.router.algorithm"
+      ]
+    },
+    {
+      "documentId": "context.router",
+      "sectionId": "context.router.bounds",
+      "heading": "Plan bounds",
+      "file": "docs/context/CONTEXT_ROUTER.md",
+      "lineStart": 33,
+      "lineEnd": 36,
+      "byteStart": 2477,
+      "byteEnd": 2738,
+      "contentHash": "d9671207812e32c0260e9f3134c04a2d1ba3eaa984816c71c5eeeb152d183760",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.router.bounds"
+      ]
+    },
+    {
+      "documentId": "context.router",
+      "sectionId": "context.router.classes",
+      "heading": "Context classes",
+      "file": "docs/context/CONTEXT_ROUTER.md",
+      "lineStart": 21,
+      "lineEnd": 24,
+      "byteStart": 1664,
+      "byteEnd": 1947,
+      "contentHash": "cbc7df07521265a37815e9f3c4e7cce1206d3337a0935fa1b2e0dcde4b6855b8",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.router.classes"
+      ]
+    },
+    {
+      "documentId": "context.router",
+      "sectionId": "context.router.matching",
+      "heading": "Route and entity matching",
+      "file": "docs/context/CONTEXT_ROUTER.md",
+      "lineStart": 27,
+      "lineEnd": 30,
+      "byteStart": 2057,
+      "byteEnd": 2371,
+      "contentHash": "2d204c539254c4dc6cfb7b48ea6055a2f04d16557e6a391d6ac1cc523c4c832b",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.router.matching"
+      ]
+    },
+    {
+      "documentId": "context.router",
+      "sectionId": "context.router.packaging",
+      "heading": "Packaging disambiguation",
+      "file": "docs/context/CONTEXT_ROUTER.md",
+      "lineStart": 39,
+      "lineEnd": 42,
+      "byteStart": 2850,
+      "byteEnd": 3133,
+      "contentHash": "cc7580cb5b07bca1da898ee86b3df4c8eeea35ef853f77241657a7847d8362d1",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.router.packaging"
+      ]
+    },
+    {
+      "documentId": "context.router",
+      "sectionId": "context.router.platform-verification",
+      "heading": "Platform verification",
+      "file": "docs/context/CONTEXT_ROUTER.md",
+      "lineStart": 45,
+      "lineEnd": 48,
+      "byteStart": 3269,
+      "byteEnd": 3558,
+      "contentHash": "1603de7d34d9edf8aea262643e6c11fda50e749385e75b2c5b6aa4ea8c64d20c",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.router.platform-verification"
+      ]
+    },
+    {
+      "documentId": "context.router",
+      "sectionId": "documentation.context-system",
+      "heading": "Routing contract",
+      "file": "docs/context/CONTEXT_ROUTER.md",
+      "lineStart": 9,
+      "lineEnd": 12,
+      "byteStart": 685,
+      "byteEnd": 1047,
+      "contentHash": "8c8dd31b6de5515b53c60330c002b2a28f889290dc9429c68ee3984b3c197094",
+      "aliases": [],
+      "relatedRoutes": [
+        "documentation.context-system"
+      ]
+    },
+    {
+      "documentId": "context.source-of-truth",
+      "sectionId": "context.source-of-truth.conflicts",
+      "heading": "Conflict handling",
+      "file": "docs/context/SOURCE_OF_TRUTH.md",
+      "lineStart": 39,
+      "lineEnd": 42,
+      "byteStart": 3460,
+      "byteEnd": 3711,
+      "contentHash": "d919ec90ef6f4b20773b473b8db43688ab881920228c3421ba5f7b5a4cb3a9c4",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.source-of-truth.conflicts"
+      ]
+    },
+    {
+      "documentId": "context.source-of-truth",
+      "sectionId": "context.source-of-truth.implementation",
+      "heading": "Current implementation precedence",
+      "file": "docs/context/SOURCE_OF_TRUTH.md",
+      "lineStart": 9,
+      "lineEnd": 12,
+      "byteStart": 667,
+      "byteEnd": 1127,
+      "contentHash": "21d9ce12457169be32b87ea54a9f591929cea7a713c4e32b9c38b633b59a01e5",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.source-of-truth.implementation"
+      ]
+    },
+    {
+      "documentId": "context.source-of-truth",
+      "sectionId": "context.source-of-truth.intent",
+      "heading": "Intended behavior precedence",
+      "file": "docs/context/SOURCE_OF_TRUTH.md",
+      "lineStart": 15,
+      "lineEnd": 18,
+      "byteStart": 1251,
+      "byteEnd": 1547,
+      "contentHash": "0e3558bbaab8f409bd1fb16061c0bfe421d7af7924d0e7370b3a19c713b0e89e",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.source-of-truth.intent"
+      ]
+    },
+    {
+      "documentId": "context.source-of-truth",
+      "sectionId": "context.source-of-truth.interpretation",
+      "heading": "Evidence interpretation",
+      "file": "docs/context/SOURCE_OF_TRUTH.md",
+      "lineStart": 21,
+      "lineEnd": 24,
+      "byteStart": 1687,
+      "byteEnd": 2116,
+      "contentHash": "3731742803f4ad4bffb953b8c4690baf93d1a4457d0d23f67015d4c714df72c1",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.source-of-truth.interpretation"
+      ]
+    },
+    {
+      "documentId": "context.source-of-truth",
+      "sectionId": "context.source-of-truth.local-corpus",
+      "heading": "Local Roblox documentation corpus",
+      "file": "docs/context/SOURCE_OF_TRUTH.md",
+      "lineStart": 33,
+      "lineEnd": 36,
+      "byteStart": 2683,
+      "byteEnd": 3330,
+      "contentHash": "d3ff58ded1dd10df02f5848c15f9657ba89f0683e0ae76ea695158b6703a5b60",
+      "aliases": [
+        "Roblox documentation corpus",
+        "house standards"
+      ],
+      "relatedRoutes": [
+        "roblox.platform.engine-api",
+        "documentation.context-system"
+      ]
+    },
+    {
+      "documentId": "context.source-of-truth",
+      "sectionId": "historical.milestones",
+      "heading": "Historical evidence",
+      "file": "docs/context/SOURCE_OF_TRUTH.md",
+      "lineStart": 27,
+      "lineEnd": 30,
+      "byteStart": 2222,
+      "byteEnd": 2479,
+      "contentHash": "aae0a7d0279b51ed32ef43409debccf456e38f5b02f4ac8801e1ba20b2ad9b6c",
+      "aliases": [],
+      "relatedRoutes": [
+        "historical.milestones"
+      ]
+    },
+    {
+      "documentId": "context.status-vocabulary",
+      "sectionId": "context.status-vocabulary.availability",
+      "heading": "Availability",
+      "file": "docs/context/STATUS_VOCABULARY.md",
+      "lineStart": 9,
+      "lineEnd": 12,
+      "byteStart": 618,
+      "byteEnd": 908,
+      "contentHash": "5b1222a362edd12ba45b18f51854d9c1f31e94b0cab0973a25669b394d4a2102",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.host-state"
+      ]
+    },
+    {
+      "documentId": "context.status-vocabulary",
+      "sectionId": "context.status-vocabulary.evidence",
+      "heading": "Evidence",
+      "file": "docs/context/STATUS_VOCABULARY.md",
+      "lineStart": 15,
+      "lineEnd": 18,
+      "byteStart": 1040,
+      "byteEnd": 1302,
+      "contentHash": "fae19fb20398721314ddcea1bb680cce0490ffdedfbaf42322d08548596b8fea",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.status-vocabulary.evidence"
+      ]
+    },
+    {
+      "documentId": "context.status-vocabulary",
+      "sectionId": "context.status-vocabulary.ownership",
+      "heading": "Ownership",
+      "file": "docs/context/STATUS_VOCABULARY.md",
+      "lineStart": 21,
+      "lineEnd": 24,
+      "byteStart": 1436,
+      "byteEnd": 1663,
+      "contentHash": "2e30766b6ce093d08df89bb6b4c9ab88b955a0d1c292b1829ef8733096487976",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.status-vocabulary.ownership"
+      ]
+    },
+    {
+      "documentId": "context.status-vocabulary",
+      "sectionId": "context.status-vocabulary.verification",
+      "heading": "Documentation verification",
+      "file": "docs/context/STATUS_VOCABULARY.md",
+      "lineStart": 27,
+      "lineEnd": 30,
+      "byteStart": 1803,
+      "byteEnd": 2098,
+      "contentHash": "1ed348b3de0d0938b2795fc7bd854dc8edaa4b44af1e5647dd9687603418910e",
+      "aliases": [],
+      "relatedRoutes": [
+        "context.status-vocabulary.verification"
+      ]
+    },
+    {
+      "documentId": "context.studio-control-contract",
+      "sectionId": "context.studio-control-contract.identity",
+      "heading": "Exact ownership and identity",
+      "file": "docs/context/STUDIO_CONTROL_CONTRACT.md",
+      "lineStart": 9,
+      "lineEnd": 14,
+      "byteStart": 920,
+      "byteEnd": 1600,
+      "contentHash": "72a2b25b1da08c41a746f42b46a35ab71b9892fc37252f84c360fe250d43cd7c",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.studio-mcp-client",
+        "harness.security"
+      ]
+    },
+    {
+      "documentId": "context.studio-control-contract",
+      "sectionId": "context.studio-control-contract.lifecycle",
+      "heading": "Lifecycle and cleanup",
+      "file": "docs/context/STUDIO_CONTROL_CONTRACT.md",
+      "lineStart": 36,
+      "lineEnd": 41,
+      "byteStart": 3248,
+      "byteEnd": 3874,
+      "contentHash": "88ea231370b034e8c50e2e6d780f6b160f42930aa6430949ad9a190bbbea8d51",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.studio-mcp-client",
+        "harness.recovery"
+      ]
+    },
+    {
+      "documentId": "context.studio-control-contract",
+      "sectionId": "context.studio-control-contract.state",
+      "heading": "DataModel state",
+      "file": "docs/context/STUDIO_CONTROL_CONTRACT.md",
+      "lineStart": 17,
+      "lineEnd": 22,
+      "byteStart": 1754,
+      "byteEnd": 2223,
+      "contentHash": "ea94feda7c54fb36754b9e499552aa6f2307412ee7f118e38b1ab8b9b30fd8d2",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.studio-mcp-client",
+        "harness.test-orchestrator"
+      ]
+    },
+    {
+      "documentId": "context.studio-control-contract",
+      "sectionId": "context.studio-control-contract.tools",
+      "heading": "Tool and request boundary",
+      "file": "docs/context/STUDIO_CONTROL_CONTRACT.md",
+      "lineStart": 25,
+      "lineEnd": 33,
+      "byteStart": 2371,
+      "byteEnd": 3099,
+      "contentHash": "a431be9cb7996dba75c53729b682a7f7a2ac031781910a5778cd2bfeca9e6198",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.studio-mcp-client",
+        "harness.control-mcp"
+      ]
+    },
+    {
+      "documentId": "context.studio-control-contract",
+      "sectionId": "context.studio-control-contract.unknowns",
+      "heading": "Unresolved decisions",
+      "file": "docs/context/STUDIO_CONTROL_CONTRACT.md",
+      "lineStart": 44,
+      "lineEnd": 50,
+      "byteStart": 4003,
+      "byteEnd": 4581,
+      "contentHash": "98a5d0a1ef6f9dbe75265d8a6c470a7c5cd49fbaf1cbdedaf2ec163c80e3dc21",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.studio-mcp-client"
+      ]
+    },
+    {
+      "documentId": "context.test-execution-policy",
+      "sectionId": "context.test-execution-policy.cleanup",
+      "heading": "Bounds and cleanup",
+      "file": "docs/context/TEST_EXECUTION_POLICY.md",
+      "lineStart": 30,
+      "lineEnd": 33,
+      "byteStart": 3147,
+      "byteEnd": 3557,
+      "contentHash": "9dc3b99ca6ae47f28adc077872cdc02f4819165452d02287698d720f95282d0a",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.test-orchestrator",
+        "harness.recovery"
+      ]
+    },
+    {
+      "documentId": "context.test-execution-policy",
+      "sectionId": "context.test-execution-policy.reporting",
+      "heading": "Reporting",
+      "file": "docs/context/TEST_EXECUTION_POLICY.md",
+      "lineStart": 36,
+      "lineEnd": 39,
+      "byteStart": 3700,
+      "byteEnd": 4010,
+      "contentHash": "573a67340a60b9b24a4690ea2b22e94ba1d1f2b23815d6444213be639fcbcf61",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.validation",
+        "harness.diagnostics"
+      ]
+    },
+    {
+      "documentId": "context.test-execution-policy",
+      "sectionId": "context.test-execution-policy.studio-state",
+      "heading": "Future Studio test state machine",
+      "file": "docs/context/TEST_EXECUTION_POLICY.md",
+      "lineStart": 22,
+      "lineEnd": 27,
+      "byteStart": 2288,
+      "byteEnd": 3002,
+      "contentHash": "d34e5e9894db675b5c451377c1891c43ddba1972a6796346805ce9e33e8024c7",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.test-orchestrator",
+        "harness.studio-mcp-client"
+      ]
+    },
+    {
+      "documentId": "context.test-execution-policy",
+      "sectionId": "context.test-execution-policy.tiers",
+      "heading": "Evidence tiers",
+      "file": "docs/context/TEST_EXECUTION_POLICY.md",
+      "lineStart": 9,
+      "lineEnd": 19,
+      "byteStart": 951,
+      "byteEnd": 2129,
+      "contentHash": "867f2de37bddba61ffac8384e073bb74f11e244de02cde31ae788dcbf4431030",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.test-orchestrator",
+        "harness.validation"
+      ]
+    },
+    {
+      "documentId": "context.test-execution-policy",
+      "sectionId": "context.test-execution-policy.unknowns",
+      "heading": "Unresolved decisions",
+      "file": "docs/context/TEST_EXECUTION_POLICY.md",
+      "lineStart": 42,
+      "lineEnd": 48,
+      "byteStart": 4137,
+      "byteEnd": 4633,
+      "contentHash": "932a6e6146575f387bb413440e6b45c3de88fe96a1e9cf1d488e4d6d75f27be2",
+      "aliases": [],
+      "relatedRoutes": [
+        "harness.test-orchestrator"
+      ]
+    },
+    {
+      "documentId": "template.entity-context",
+      "sectionId": "template.entity-context.behavior",
+      "heading": "Behavior and ownership",
+      "file": "docs/context/templates/ENTITY_CONTEXT_TEMPLATE.md",
+      "lineStart": 15,
+      "lineEnd": 18,
+      "byteStart": 867,
+      "byteEnd": 1056,
+      "contentHash": "11b7f56820c95a52718e5d03f3d0615f24d7b9f797e736436d978d832e70069b",
+      "aliases": [],
+      "relatedRoutes": []
+    },
+    {
+      "documentId": "template.entity-context",
+      "sectionId": "template.entity-context.record",
+      "heading": "Entity record",
+      "file": "docs/context/templates/ENTITY_CONTEXT_TEMPLATE.md",
+      "lineStart": 9,
+      "lineEnd": 12,
+      "byteStart": 545,
+      "byteEnd": 773,
+      "contentHash": "1fdb8df3dace2b067a8dcbe0be9165e896b2d4d38486cd3558e6d6fbaa802a19",
+      "aliases": [],
+      "relatedRoutes": []
+    },
+    {
+      "documentId": "template.entity-context",
+      "sectionId": "template.entity-context.verification",
+      "heading": "Verification",
+      "file": "docs/context/templates/ENTITY_CONTEXT_TEMPLATE.md",
+      "lineStart": 21,
+      "lineEnd": 24,
+      "byteStart": 1154,
+      "byteEnd": 1313,
+      "contentHash": "b3a5614cedcbf4cbc4616cd69f64822570cdfb0ef03d07ac0446c77f9858cb17",
+      "aliases": [],
+      "relatedRoutes": []
+    },
+    {
+      "documentId": "template.feature-context",
+      "sectionId": "template.feature-context.acceptance",
+      "heading": "Acceptance evidence",
+      "file": "docs/context/templates/FEATURE_CONTEXT_TEMPLATE.md",
+      "lineStart": 21,
+      "lineEnd": 24,
+      "byteStart": 1150,
+      "byteEnd": 1330,
+      "contentHash": "a28643fde684ffe0979da79cef53835208b857502035c3f42420f87baba99646",
+      "aliases": [],
+      "relatedRoutes": []
+    },
+    {
+      "documentId": "template.feature-context",
+      "sectionId": "template.feature-context.boundaries",
+      "heading": "Runtime boundaries",
+      "file": "docs/context/templates/FEATURE_CONTEXT_TEMPLATE.md",
+      "lineStart": 15,
+      "lineEnd": 18,
+      "byteStart": 847,
+      "byteEnd": 1053,
+      "contentHash": "6877d655d45095de7b44d3234d17a15907d73e10bc86a58eb4cc50f721f9eed6",
+      "aliases": [],
+      "relatedRoutes": []
+    },
+    {
+      "documentId": "template.feature-context",
+      "sectionId": "template.feature-context.identity",
+      "heading": "Feature identity",
+      "file": "docs/context/templates/FEATURE_CONTEXT_TEMPLATE.md",
+      "lineStart": 9,
+      "lineEnd": 12,
+      "byteStart": 553,
+      "byteEnd": 750,
+      "contentHash": "134ddc4d9a3de9144dc44c40e1d4a3f2664c262a74a943bf4d653a5bd825d7fb",
+      "aliases": [],
+      "relatedRoutes": []
+    },
+    {
+      "documentId": "template.source-research",
+      "sectionId": "template.source-research.conclusion",
+      "heading": "Conclusion",
+      "file": "docs/context/templates/SOURCE_RESEARCH_TEMPLATE.md",
+      "lineStart": 21,
+      "lineEnd": 24,
+      "byteStart": 1193,
+      "byteEnd": 1392,
+      "contentHash": "8ddc79fa8a72ca304aa9451a63dae0ff67dd76a580656315459daf85f22553bf",
+      "aliases": [],
+      "relatedRoutes": []
+    },
+    {
+      "documentId": "template.source-research",
+      "sectionId": "template.source-research.question",
+      "heading": "Question and decision",
+      "file": "docs/context/templates/SOURCE_RESEARCH_TEMPLATE.md",
+      "lineStart": 9,
+      "lineEnd": 12,
+      "byteStart": 555,
+      "byteEnd": 722,
+      "contentHash": "aad4f57cf7cfecb7fb4d6dfd5b217b8c758f7c29090397133b7dde43f4740d7f",
+      "aliases": [],
+      "relatedRoutes": []
+    },
+    {
+      "documentId": "template.source-research",
+      "sectionId": "template.source-research.sources",
+      "heading": "Sources and observations",
+      "file": "docs/context/templates/SOURCE_RESEARCH_TEMPLATE.md",
+      "lineStart": 15,
+      "lineEnd": 18,
+      "byteStart": 816,
+      "byteEnd": 1096,
+      "contentHash": "c265cc97dbb053fa5bfb2ed36216661362055800df5bdeb541f29b53d5ca6a95",
+      "aliases": [],
+      "relatedRoutes": []
+    },
+    {
+      "documentId": "template.system-context",
+      "sectionId": "template.system-context.contract",
+      "heading": "System contract",
+      "file": "docs/context/templates/SYSTEM_CONTEXT_TEMPLATE.md",
+      "lineStart": 9,
+      "lineEnd": 12,
+      "byteStart": 547,
+      "byteEnd": 728,
+      "contentHash": "5d5aa746eab36e5d2ca5e9528e263e90cd96d152fbea8896a72b0934bedc9910",
+      "aliases": [],
+      "relatedRoutes": []
+    },
+    {
+      "documentId": "template.system-context",
+      "sectionId": "template.system-context.trust",
+      "heading": "Trust and lifecycle",
+      "file": "docs/context/templates/SYSTEM_CONTEXT_TEMPLATE.md",
+      "lineStart": 15,
+      "lineEnd": 18,
+      "byteStart": 819,
+      "byteEnd": 991,
+      "contentHash": "c4abf1bb8daca8e35198f5e39f09643ec93aa6e1646f6f2f0bcd7dbced1afbd8",
+      "aliases": [],
+      "relatedRoutes": []
+    },
+    {
+      "documentId": "template.system-context",
+      "sectionId": "template.system-context.validation",
+      "heading": "Validation",
+      "file": "docs/context/templates/SYSTEM_CONTEXT_TEMPLATE.md",
+      "lineStart": 21,
+      "lineEnd": 24,
+      "byteStart": 1087,
+      "byteEnd": 1235,
+      "contentHash": "0ef5c10592f8ac4903c9323282cd2841216c80ace336f40856544b2bd971fc87",
+      "aliases": [],
+      "relatedRoutes": []
+    },
+    {
+      "documentId": "template.topic-context",
+      "sectionId": "template.topic-context.evidence",
+      "heading": "Evidence",
+      "file": "docs/context/templates/TOPIC_CONTEXT_TEMPLATE.md",
+      "lineStart": 32,
+      "lineEnd": 35,
+      "byteStart": 1160,
+      "byteEnd": 1338,
+      "contentHash": "bd32f2d812b6235526b766582424292dd70e1d479b24e98c4c57de4888a46408",
+      "aliases": [],
+      "relatedRoutes": []
+    },
+    {
+      "documentId": "template.topic-context",
+      "sectionId": "template.topic-context.metadata",
+      "heading": "Metadata",
+      "file": "docs/context/templates/TOPIC_CONTEXT_TEMPLATE.md",
+      "lineStart": 9,
+      "lineEnd": 23,
+      "byteStart": 541,
+      "byteEnd": 759,
+      "contentHash": "faa16cf658b8e205a5a4da770e7854c81017c9ae1471d49342b7946ae7f1cc7c",
+      "aliases": [],
+      "relatedRoutes": []
+    },
+    {
+      "documentId": "template.topic-context",
+      "sectionId": "template.topic-context.scope",
+      "heading": "Scope and decisions",
+      "file": "docs/context/templates/TOPIC_CONTEXT_TEMPLATE.md",
+      "lineStart": 26,
+      "lineEnd": 29,
+      "byteStart": 849,
+      "byteEnd": 1067,
+      "contentHash": "4f998f1780fdb66e8b23807a991f06d2ee14713bbc681ce50751c8e69a7ffc13",
+      "aliases": [],
+      "relatedRoutes": []
+    },
+    {
+      "documentId": "template.vehicle-context",
+      "sectionId": "template.vehicle-context.components",
+      "heading": "Vehicle components",
+      "file": "docs/context/templates/VEHICLE_CONTEXT_TEMPLATE.md",
+      "lineStart": 15,
+      "lineEnd": 18,
+      "byteStart": 825,
+      "byteEnd": 1197,
+      "contentHash": "17eba3213ff118e5ee8761ae992452ae253b8a553f104927423bb80282047304",
+      "aliases": [],
+      "relatedRoutes": []
+    },
+    {
+      "documentId": "template.vehicle-context",
+      "sectionId": "template.vehicle-context.evidence",
+      "heading": "Focused evidence",
+      "file": "docs/context/templates/VEHICLE_CONTEXT_TEMPLATE.md",
+      "lineStart": 21,
+      "lineEnd": 24,
+      "byteStart": 1292,
+      "byteEnd": 1463,
+      "contentHash": "ccd56f783b71354413312955c3f9bed4f44a75fb674d59492974dbe86a86b510",
+      "aliases": [],
+      "relatedRoutes": []
+    },
+    {
+      "documentId": "template.vehicle-context",
+      "sectionId": "template.vehicle-context.identity",
+      "heading": "Vehicle identity",
+      "file": "docs/context/templates/VEHICLE_CONTEXT_TEMPLATE.md",
+      "lineStart": 9,
+      "lineEnd": 12,
+      "byteStart": 553,
+      "byteEnd": 728,
+      "contentHash": "bb52becb4edab2ebe400dbad06ec378dc13119851b7b14b8f446502e3a63073a",
+      "aliases": [],
+      "relatedRoutes": []
+    },
+    {
+      "documentId": "template.weapon-context",
+      "sectionId": "template.weapon-context.api",
+      "heading": "API and evidence",
+      "file": "docs/context/templates/WEAPON_CONTEXT_TEMPLATE.md",
+      "lineStart": 21,
+      "lineEnd": 24,
+      "byteStart": 1125,
+      "byteEnd": 1282,
+      "contentHash": "ade74289daa971576628050a560991ebec9784b1afca1e0fc58bc6a842d9f32b",
+      "aliases": [],
+      "relatedRoutes": []
+    },
+    {
+      "documentId": "template.weapon-context",
+      "sectionId": "template.weapon-context.combat",
+      "heading": "Combat integration",
+      "file": "docs/context/templates/WEAPON_CONTEXT_TEMPLATE.md",
+      "lineStart": 15,
+      "lineEnd": 18,
+      "byteStart": 798,
+      "byteEnd": 1036,
+      "contentHash": "39a5c7b309c08b3c1480f7fc3be835323fb85a4a871eab8d8a594767fa40eac7",
+      "aliases": [],
+      "relatedRoutes": []
+    },
+    {
+      "documentId": "template.weapon-context",
+      "sectionId": "template.weapon-context.identity",
+      "heading": "Weapon identity",
+      "file": "docs/context/templates/WEAPON_CONTEXT_TEMPLATE.md",
+      "lineStart": 9,
+      "lineEnd": 12,
+      "byteStart": 547,
+      "byteEnd": 706,
+      "contentHash": "8193ba2e16cdfeccc9cd9e269d41bed097959237b05820a205967590447224d2",
+      "aliases": [],
+      "relatedRoutes": []
+    }
+  ]
+}

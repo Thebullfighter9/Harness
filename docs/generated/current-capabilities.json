@@ -1,0 +1,43 @@
+{
+  "generatedFrom": {
+    "sourceDigest": "ae393f61c1fcf6007b85eef015fd9cbfa316b334af8fd91e0ac5d930cf2913e2",
+    "algorithm": "sha256-path-content-manifest-v1"
+  },
+  "hostProtocolVersion": "1.1",
+  "hostProtocolSchemas": [
+    {
+      "version": "1.0",
+      "file": "protocol/rbx-control-host-v1.schema.json"
+    },
+    {
+      "version": "1.1",
+      "file": "protocol/rbx-control-host-v1.1.schema.json"
+    }
+  ],
+  "readOnlyHostStatus": "implemented",
+  "contextRouting": {
+    "registries": "implemented",
+    "sectionIndex": "implemented",
+    "hostOperations": {
+      "status": "implemented",
+      "methods": [
+        "context/routes",
+        "context/resolve",
+        "context/search",
+        "context/document/get",
+        "context/entity/get",
+        "context/source/status"
+      ]
+    },
+    "rendererPreview": "implemented"
+  },
+  "mutationSupport": "unavailable",
+  "codexPromptSupport": "disabled_blocker_0004",
+  "studioReadOnlySupport": "observation_only_not_connection_gate",
+  "studioMutationSupport": "unavailable",
+  "rojoObservationSupport": "implemented_without_sync_proof",
+  "rojoControlSupport": "unavailable",
+  "playTestingSupport": "unavailable",
+  "packagingAcceptance": "pending",
+  "publishingSupport": "unavailable"
+}

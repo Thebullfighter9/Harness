@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "capturedAt": "2026-08-22T14:45:00-04:00",
+  "cli": {
+    "version": "0.149.0-alpha.4.1",
+    "windowsX64": {
+      "standalonePath": "%LOCALAPPDATA%\\Programs\\OpenAI\\Codex\\bin\\codex.exe",
+      "bytes": 297340208,
+      "sha256": "73d6d4a082a7cad601a446a45b1b3fa9b77aff9d3996052b74d9003d7947d515",
+      "signer": "OpenAI OpCo, LLC",
+      "verifiedDevelopmentFallback": {
+        "path": "%LOCALAPPDATA%\\OpenAI\\Codex\\bin\\110b3d66a02d864e\\codex.exe",
+        "implicitUseAllowed": false
+      }
+    }
+  },
+  "generatedProtocol": {
+    "command": "codex app-server generate-json-schema --out <dir> && codex app-server generate-ts --out <dir>",
+    "jsonFileCount": 291,
+    "typescriptFileCount": 663,
+    "combinedSchemaSha256": "02a4c63a638fdae4a5f6c3ad32a41a377b642c66f3abc84f6fc47c7f3d6074df",
+    "v2SchemaSha256": "9b3de71a5a2ffc980b792a18aa8f8dec3f85f48829560222a0264fe494b679a9",
+    "clientRequestTypeSha256": "6baf448e503954bd2f01b11c6c1129a61da72eef02087fdffc23193a3ef12ba3",
+    "serverNotificationTypeSha256": "e00fcc3b3c376e808a5feefaa233fdd49ea50acfa15cb629eb40fcf27b706777",
+    "serverRequestTypeSha256": "30880f1a8da876eec30600ba27560d05ad0db5c645e14564c9c79a2429274f06"
+  },
+  "supportedMethods": [
+    "initialize",
+    "account/read",
+    "model/list",
+    "thread/list",
+    "thread/start",
+    "thread/resume",
+    "turn/start",
+    "turn/interrupt",
+    "mcpServerStatus/list"
+  ]
+}

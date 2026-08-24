@@ -1,0 +1,193 @@
+{
+  "protocolVersion": "1.1",
+  "protocolFingerprint": "fnv1a64:b9db77ec85f8093a",
+  "valid": {
+    "initializeRequest": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "method": "initialize",
+      "params": {
+        "protocolVersion": "1.1",
+        "clientName": "rbx-control-desktop",
+        "clientVersion": "0.1.0",
+        "capabilities": {
+          "notifications": true,
+          "cancellation": true,
+          "contextReadOnly": true,
+          "required": ["notifications", "cancellation", "context_read_only"]
+        }
+      }
+    },
+    "initializeResponse": {
+      "jsonrpc": "2.0",
+      "id": 1,
+      "result": {
+        "protocolVersion": "1.1",
+        "protocolFingerprint": "fnv1a64:b9db77ec85f8093a",
+        "serverName": "roblox-control",
+        "serverVersion": "0.1.0",
+        "sessionNonce": "ses_1111111111111111",
+        "implementedCapabilities": [
+          "notifications",
+          "cancellation",
+          "read_only_observation",
+          "context_read_only"
+        ],
+        "limits": {
+          "requestLineBytes": 65536,
+          "responseLineBytes": 262144,
+          "notificationLineBytes": 32768,
+          "maxNestingDepth": 16,
+          "maxStringBytes": 4096,
+          "maxArrayItems": 128,
+          "maxInFlightRequests": 1,
+          "requestTimeoutMs": 5000,
+          "providerTimeoutMs": 3000,
+          "refreshTimeoutMs": 15000,
+          "activityCapacity": 200,
+          "activityPageSize": 50,
+          "maxProjects": 8,
+          "maxStudios": 16,
+          "maxWarnings": 32,
+          "stderrCaptureBytes": 65536
+        },
+        "initializedAtMs": 1700000000000
+      }
+    },
+    "contextRoutesRequest": {
+      "jsonrpc": "2.0",
+      "id": 2,
+      "method": "context/routes",
+      "params": { "projectToken": "prj_2222222222222222", "offset": 0, "limit": 20 }
+    },
+    "contextResolveRequest": {
+      "jsonrpc": "2.0",
+      "id": 3,
+      "method": "context/resolve",
+      "params": {
+        "projectToken": "prj_2222222222222222",
+        "question": "What does the current host protocol support?"
+      }
+    },
+    "contextResolveResponse": {
+      "jsonrpc": "2.0",
+      "id": 3,
+      "result": {
+        "projectToken": "prj_2222222222222222",
+        "question": "What does the current host protocol support?",
+        "classification": {
+          "topLevelClass": "harness",
+          "questionType": "implementation",
+          "scope": "harness"
+        },
+        "routes": [
+          {
+            "id": "harness.host-protocol",
+            "title": "Host Protocol",
+            "required": true,
+            "reason": "The question directly matches the route title."
+          }
+        ],
+        "entities": [],
+        "documents": [
+          {
+            "token": "doc_3333333333333333",
+            "id": "context.source-of-truth",
+            "title": "Source of Truth",
+            "required": true,
+            "reason": "The source-of-truth policy is mandatory for every context plan."
+          }
+        ],
+        "sections": [],
+        "codeSearches": [],
+        "tests": [],
+        "officialSources": [],
+        "conflicts": [],
+        "unknowns": [],
+        "verificationState": "verified",
+        "estimatedContextBytes": 0,
+        "currentCapabilities": ["Bounded question classification"],
+        "currentLimitations": ["Context planning cannot modify source, Studio, or external processes."]
+      }
+    },
+    "contextSearchRequest": {
+      "jsonrpc": "2.0",
+      "id": 4,
+      "method": "context/search",
+      "params": {
+        "projectToken": "prj_2222222222222222",
+        "query": "host protocol",
+        "scope": "routes",
+        "limit": 10
+      }
+    },
+    "contextDocumentGetRequest": {
+      "jsonrpc": "2.0",
+      "id": 5,
+      "method": "context/document/get",
+      "params": {
+        "projectToken": "prj_2222222222222222",
+        "documentToken": "doc_3333333333333333",
+        "sectionId": "context.source-of-truth.precedence"
+      }
+    },
+    "contextEntityGetRequest": {
+      "jsonrpc": "2.0",
+      "id": 6,
+      "method": "context/entity/get",
+      "params": {
+        "projectToken": "prj_2222222222222222",
+        "entityToken": "ent_4444444444444444"
+      }
+    },
+    "contextSourceStatusRequest": {
+      "jsonrpc": "2.0",
+      "id": 7,
+      "method": "context/source/status",
+      "params": { "projectToken": "prj_2222222222222222", "limit": 5 }
+    }
+  },
+  "invalid": {
+    "missingContextCapabilityInitializeRequest": {
+      "jsonrpc": "2.0",
+      "id": 8,
+      "method": "initialize",
+      "params": {
+        "protocolVersion": "1.1",
+        "clientName": "rbx-control-desktop",
+        "clientVersion": "0.1.0",
+        "capabilities": {
+          "notifications": true,
+          "cancellation": true,
+          "contextReadOnly": false,
+          "required": ["notifications", "cancellation"]
+        }
+      }
+    },
+    "unsupportedMinorInitializeRequest": {
+      "jsonrpc": "2.0",
+      "id": 9,
+      "method": "initialize",
+      "params": {
+        "protocolVersion": "1.2",
+        "clientName": "rbx-control-desktop",
+        "clientVersion": "0.1.0",
+        "capabilities": {
+          "notifications": true,
+          "cancellation": true,
+          "contextReadOnly": true,
+          "required": ["notifications", "cancellation", "context_read_only"]
+        }
+      }
+    },
+    "pathDocumentTokenRequest": {
+      "jsonrpc": "2.0",
+      "id": 10,
+      "method": "context/document/get",
+      "params": {
+        "projectToken": "prj_2222222222222222",
+        "documentToken": "C:\\private\\document.md"
+      }
+    }
+  }
+}

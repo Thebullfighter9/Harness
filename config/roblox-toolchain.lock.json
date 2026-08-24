@@ -1,0 +1,148 @@
+{
+  "schemaVersion": 1,
+  "verifiedAt": "2026-08-22T13:03:46.3021043-04:00",
+  "pathBase": "repositoryParent",
+  "toolsRoot": "Tools",
+  "rokitRoot": "Tools/rokit-home",
+  "portableTools": [
+    {
+      "id": "rokit",
+      "required": true,
+      "version": "1.2.0",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/rojo-rbx/rokit/releases/download/v1.2.0/rokit-1.2.0-windows-x86_64.zip",
+      "assetName": "rokit-1.2.0-windows-x86_64.zip",
+      "archiveSha256": "f9ba1704014ff67d51e8005f605955c7c26d2429a5312a9419dc477fc310e96d",
+      "installDirectory": "rokit-1.2.0",
+      "executable": "rokit.exe",
+      "executableSha256": "925f50de46771529dd1064c867c7679aad0c80e99c688fd906d0e83ae16ef917",
+      "versionArguments": ["--version"],
+      "outputContains": "rokit 1.2.0"
+    },
+    {
+      "id": "rojo",
+      "required": true,
+      "version": "7.7.0",
+      "license": "MPL-2.0",
+      "sourceUrl": "https://github.com/rojo-rbx/rojo/releases/download/v7.7.0/rojo-7.7.0-windows-x86_64.zip",
+      "assetName": "rojo-7.7.0-windows-x86_64.zip",
+      "archiveSha256": "2179c44862a10ecbd725bdfeb4abc64e16dc4aad9b6c8f3e1a7c46a87280b949",
+      "installDirectory": "rojo-7.7.0",
+      "executable": "rojo.exe",
+      "executableSha256": "d9154aa9b1d5997967565679d107bf719e273f5881c3c9e263fd6fd223d5e81e",
+      "versionArguments": ["--version"],
+      "outputContains": "Rojo 7.7.0"
+    },
+    {
+      "id": "wally",
+      "required": true,
+      "version": "0.3.2",
+      "license": "MPL-2.0",
+      "sourceUrl": "https://github.com/UpliftGames/wally/releases/download/v0.3.2/wally-v0.3.2-win64.zip",
+      "assetName": "wally-v0.3.2-win64.zip",
+      "archiveSha256": "957dd85c1f0626007018a252cf099b75e1e23d9a181c4830b66cf298707d8fb7",
+      "installDirectory": "wally-0.3.2",
+      "executable": "wally.exe",
+      "executableSha256": "3c758cc15d67b96e71d6b53eed5510502a470ee12d9083954d98ded5f0b3cbf9",
+      "versionArguments": ["--version"],
+      "outputContains": "wally 0.3.2"
+    },
+    {
+      "id": "selene",
+      "required": true,
+      "version": "0.31.0",
+      "license": "MPL-2.0",
+      "sourceUrl": "https://github.com/Kampfkarren/selene/releases/download/0.31.0/selene-0.31.0-windows.zip",
+      "assetName": "selene-0.31.0-windows.zip",
+      "archiveSha256": "c5d5d087daa8e38bd71680b2202a407e5d4bc00fd584a648dec17ef9b29a2b73",
+      "installDirectory": "selene-0.31.0",
+      "executable": "selene.exe",
+      "executableSha256": "d23624daddb3cde848e2bd99aa257cd694eb027c04171d17fec232b3784d3b21",
+      "versionArguments": ["--version"],
+      "outputContains": "selene 0.31.0"
+    },
+    {
+      "id": "stylua",
+      "required": true,
+      "version": "2.5.2",
+      "license": "MPL-2.0",
+      "sourceUrl": "https://github.com/JohnnyMorganz/StyLua/releases/download/v2.5.2/stylua-windows-x86_64.zip",
+      "assetName": "stylua-windows-x86_64.zip",
+      "archiveSha256": "e77d0ea1226b8b389b43f702240091249a96eea25857281f90ea24d0eb9eb969",
+      "installDirectory": "stylua-2.5.2",
+      "executable": "stylua.exe",
+      "executableSha256": "b125543e4312c9b6b1a113040f2d217cc24e25c0b31d7445d9697fa7ad7e056d",
+      "versionArguments": ["--version"],
+      "outputContains": "stylua 2.5.2"
+    },
+    {
+      "id": "luau",
+      "required": true,
+      "version": "0.735",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/luau-lang/luau/releases/download/0.735/luau-windows.zip",
+      "assetName": "luau-windows.zip",
+      "archiveSha256": "a809d127b25ed9b28017cc65bcc8f4a6bc880d38740c29e48b15b158d1d35bf3",
+      "installDirectory": "luau-0.735",
+      "executable": "luau.exe",
+      "executableSha256": "c70edc38f018aa1d3f0c9b5d15b4a442da8daa2377d8a02561fad139b6b7eb81",
+      "versionArguments": ["--help"],
+      "outputContains": "Usage:"
+    },
+    {
+      "id": "luau-analyze",
+      "required": true,
+      "version": "0.735",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/luau-lang/luau/releases/download/0.735/luau-windows.zip",
+      "assetName": "luau-windows.zip",
+      "archiveSha256": "a809d127b25ed9b28017cc65bcc8f4a6bc880d38740c29e48b15b158d1d35bf3",
+      "installDirectory": "luau-0.735",
+      "executable": "luau-analyze.exe",
+      "executableSha256": "bfc1003a0ee09fc1d6131abc4cef7e4c6cc68f36e6ccabae9fd0ea13120d7c3d",
+      "versionArguments": ["--help"],
+      "outputContains": "Usage:"
+    },
+    {
+      "id": "luau-ast",
+      "required": false,
+      "version": "0.735",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/luau-lang/luau/releases/download/0.735/luau-windows.zip",
+      "assetName": "luau-windows.zip",
+      "archiveSha256": "a809d127b25ed9b28017cc65bcc8f4a6bc880d38740c29e48b15b158d1d35bf3",
+      "installDirectory": "luau-0.735",
+      "executable": "luau-ast.exe",
+      "executableSha256": "d63c99682de3768a1d145d6e84fe092fb1f36e352bab658f3154b3883179ab12",
+      "versionArguments": ["--help"],
+      "outputContains": "Usage:"
+    },
+    {
+      "id": "luau-compile",
+      "required": false,
+      "version": "0.735",
+      "license": "MIT",
+      "sourceUrl": "https://github.com/luau-lang/luau/releases/download/0.735/luau-windows.zip",
+      "assetName": "luau-windows.zip",
+      "archiveSha256": "a809d127b25ed9b28017cc65bcc8f4a6bc880d38740c29e48b15b158d1d35bf3",
+      "installDirectory": "luau-0.735",
+      "executable": "luau-compile.exe",
+      "executableSha256": "faa9748a5045d61862d8a298bf12556923160ea22cce61367db76c275e536e0e",
+      "versionArguments": ["--help"],
+      "outputContains": "Usage:"
+    }
+  ],
+  "rojoPlugin": {
+    "installerTool": "rojo",
+    "relativeToLocalAppData": "Roblox\\Plugins\\RojoManagedPlugin.rbxm",
+    "installedSha256": "de8cac278030b37f7d4f7efb931fe68087be0a851a31c33312f592b802a23714",
+    "installedBy": "rojo 7.7.0 plugin install"
+  },
+  "jestRoblox": {
+    "registry": "https://github.com/UpliftGames/wally-index",
+    "packages": {
+      "Jest": "roblox/jest@=3.20.0",
+      "JestGlobals": "roblox/jest-globals@=3.20.0"
+    }
+  }
+}

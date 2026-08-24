@@ -1,0 +1,807 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://rbx-control.local/context/context-router.schema.json",
+  "title": "RBX Control context registries",
+  "description": "Canonical schema definitions for bounded read-only context routing records.",
+  "oneOf": [
+    {
+      "$ref": "#/$defs/routeRegistry"
+    },
+    {
+      "$ref": "#/$defs/entityRegistry"
+    },
+    {
+      "$ref": "#/$defs/sectionRegistry"
+    },
+    {
+      "$ref": "#/$defs/sourceRegistry"
+    },
+    {
+      "$ref": "#/$defs/conflictRegistry"
+    }
+  ],
+  "$defs": {
+    "stringArray": {
+      "type": "array",
+      "items": {
+        "type": "string"
+      },
+      "uniqueItems": true
+    },
+    "route": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "aliases",
+        "keywords",
+        "questionTypes",
+        "scope",
+        "requiredDocuments",
+        "optionalDocuments",
+        "requiredSections",
+        "optionalSections",
+        "codeSearchHints",
+        "testSearchHints",
+        "entityTypes",
+        "officialSourceAreas",
+        "maxDocuments",
+        "maxSourceSnippets",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string",
+          "pattern": "^[a-z0-9]+(?:[.-][a-z0-9]+)*$"
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "keywords": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "questionTypes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "scope": {
+          "enum": [
+            "harness",
+            "roblox-platform",
+            "game-system",
+            "game-entity",
+            "project-architecture",
+            "code-quality",
+            "security",
+            "performance",
+            "testing",
+            "debugging",
+            "tooling",
+            "packaging",
+            "assets",
+            "release",
+            "documentation",
+            "historical"
+          ]
+        },
+        "requiredDocuments": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "optionalDocuments": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "requiredSections": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "optionalSections": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "codeSearchHints": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "testSearchHints": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "entityTypes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "officialSourceAreas": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "maxDocuments": {
+          "type": "integer",
+          "minimum": 1,
+          "maximum": 8
+        },
+        "maxSourceSnippets": {
+          "type": "integer",
+          "minimum": 0,
+          "maximum": 5
+        },
+        "status": {
+          "enum": [
+            "active",
+            "planned",
+            "disabled"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "routeRegistry": {
+      "type": "object",
+      "required": [
+        "version",
+        "limits",
+        "routes"
+      ],
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "limits": {
+          "type": "object",
+          "required": [
+            "maxQuestionBytes",
+            "maxSelectedRoutes",
+            "maxSelectedEntities",
+            "maxSelectedDocuments",
+            "maxSelectedSections",
+            "codeSearchResults",
+            "testSearchResults",
+            "officialSourceExcerpts",
+            "maxConflicts",
+            "maxUnknowns",
+            "maxPlanBytes",
+            "routerDocuments",
+            "sourceOfTruthDocuments",
+            "requiredDomainDocuments",
+            "entityDocuments",
+            "optionalProjectDocuments"
+          ],
+          "properties": {
+            "maxQuestionBytes": {
+              "const": 1024
+            },
+            "maxSelectedRoutes": {
+              "const": 8
+            },
+            "maxSelectedEntities": {
+              "const": 4
+            },
+            "maxSelectedDocuments": {
+              "const": 8
+            },
+            "maxSelectedSections": {
+              "const": 12
+            },
+            "codeSearchResults": {
+              "const": 12
+            },
+            "testSearchResults": {
+              "const": 12
+            },
+            "officialSourceExcerpts": {
+              "const": 5
+            },
+            "maxConflicts": {
+              "const": 8
+            },
+            "maxUnknowns": {
+              "const": 8
+            },
+            "maxPlanBytes": {
+              "const": 65536
+            },
+            "routerDocuments": {
+              "const": 1
+            },
+            "sourceOfTruthDocuments": {
+              "const": 1
+            },
+            "requiredDomainDocuments": {
+              "const": 3
+            },
+            "entityDocuments": {
+              "const": 2
+            },
+            "optionalProjectDocuments": {
+              "const": 2
+            }
+          },
+          "additionalProperties": false
+        },
+        "routes": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/route"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "entity": {
+      "type": "object",
+      "required": [
+        "entityType",
+        "id",
+        "displayName",
+        "aliases",
+        "tags",
+        "sourcePaths",
+        "configurationPaths",
+        "dataModelPaths",
+        "documents",
+        "tests",
+        "owner",
+        "status",
+        "lastIndexedCommit"
+      ],
+      "properties": {
+        "entityType": {
+          "type": "string"
+        },
+        "id": {
+          "type": "string"
+        },
+        "displayName": {
+          "type": "string"
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "tags": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "sourcePaths": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "configurationPaths": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "dataModelPaths": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "documents": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "tests": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "owner": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "status": {
+          "enum": [
+            "confirmed",
+            "unavailable",
+            "needs-review"
+          ]
+        },
+        "lastIndexedCommit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "entityRegistry": {
+      "type": "object",
+      "required": [
+        "version",
+        "lastIndexedCommit",
+        "entityTypes",
+        "entityTypeRoutes",
+        "entities"
+      ],
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "lastIndexedCommit": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "entityTypes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "entityTypeRoutes": {
+          "type": "object",
+          "additionalProperties": {
+            "type": "string"
+          }
+        },
+        "entities": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/entity"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "documentIndex": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "file",
+        "scope",
+        "status",
+        "aliases",
+        "routes",
+        "contentHash"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "file": {
+          "type": "string"
+        },
+        "scope": {
+          "type": "string"
+        },
+        "status": {
+          "type": "string"
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "routes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "contentHash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        }
+      },
+      "additionalProperties": false
+    },
+    "section": {
+      "type": "object",
+      "required": [
+        "documentId",
+        "sectionId",
+        "heading",
+        "file",
+        "lineStart",
+        "lineEnd",
+        "byteStart",
+        "byteEnd",
+        "contentHash",
+        "aliases",
+        "relatedRoutes"
+      ],
+      "properties": {
+        "documentId": {
+          "type": "string"
+        },
+        "sectionId": {
+          "type": "string"
+        },
+        "heading": {
+          "type": "string"
+        },
+        "file": {
+          "type": "string"
+        },
+        "lineStart": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "lineEnd": {
+          "type": "integer",
+          "minimum": 1
+        },
+        "byteStart": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "byteEnd": {
+          "type": "integer",
+          "minimum": 0
+        },
+        "contentHash": {
+          "type": "string",
+          "pattern": "^[a-f0-9]{64}$"
+        },
+        "aliases": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "relatedRoutes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "sectionRegistry": {
+      "type": "object",
+      "required": [
+        "version",
+        "generatedFrom",
+        "documents",
+        "sections"
+      ],
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "generatedFrom": {
+          "type": "object",
+          "required": [
+            "sourceDigest",
+            "algorithm"
+          ],
+          "properties": {
+            "sourceDigest": {
+              "type": "string",
+              "pattern": "^[a-f0-9]{64}$"
+            },
+            "algorithm": {
+              "const": "sha256-path-content-manifest-v1"
+            }
+          },
+          "additionalProperties": false
+        },
+        "documents": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/documentIndex"
+          }
+        },
+        "sections": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/section"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "source": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "publisher",
+        "sourceType",
+        "topics",
+        "canonicalUrl",
+        "allowedHost",
+        "cacheClass",
+        "retrievedAt",
+        "publishedOrUpdatedAt",
+        "etag",
+        "lastModified",
+        "sha256",
+        "verificationStatus",
+        "knownLimitations",
+        "relatedApis",
+        "relatedRoutes",
+        "relatedProjectFiles"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "title": {
+          "type": "string"
+        },
+        "publisher": {
+          "type": "string"
+        },
+        "sourceType": {
+          "type": "string"
+        },
+        "topics": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "canonicalUrl": {
+          "type": "string",
+          "format": "uri"
+        },
+        "allowedHost": {
+          "type": "string"
+        },
+        "cacheClass": {
+          "enum": [
+            "indexes",
+            "pages"
+          ]
+        },
+        "retrievedAt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "publishedOrUpdatedAt": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "etag": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "lastModified": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "sha256": {
+          "type": [
+            "string",
+            "null"
+          ]
+        },
+        "verificationStatus": {
+          "enum": [
+            "verified-current",
+            "verified-with-limitations",
+            "needs-review",
+            "conflicted",
+            "superseded",
+            "removed",
+            "unavailable",
+            "unverified",
+            "project-specific",
+            "not-applicable"
+          ]
+        },
+        "knownLimitations": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "relatedApis": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "relatedRoutes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "relatedProjectFiles": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        }
+      },
+      "additionalProperties": false
+    },
+    "sourceRegistry": {
+      "type": "object",
+      "required": [
+        "version",
+        "cache",
+        "sources"
+      ],
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "cache": {
+          "type": "object"
+        },
+        "sources": {
+          "type": "array",
+          "minItems": 1,
+          "items": {
+            "$ref": "#/$defs/source"
+          }
+        }
+      },
+      "additionalProperties": false
+    },
+    "conflict": {
+      "type": "object",
+      "required": [
+        "id",
+        "claim",
+        "conflictingSources",
+        "affectedRoutes",
+        "currentBehavior",
+        "intendedBehavior",
+        "confidence",
+        "blockingImpact",
+        "nextVerificationAction",
+        "status"
+      ],
+      "properties": {
+        "id": {
+          "type": "string"
+        },
+        "claim": {
+          "type": "string"
+        },
+        "conflictingSources": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "affectedRoutes": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          },
+          "uniqueItems": true
+        },
+        "currentBehavior": {
+          "type": "string"
+        },
+        "intendedBehavior": {
+          "type": "string"
+        },
+        "confidence": {
+          "enum": [
+            "high",
+            "medium",
+            "low",
+            "unknown"
+          ]
+        },
+        "blockingImpact": {
+          "type": "string"
+        },
+        "nextVerificationAction": {
+          "type": "string"
+        },
+        "status": {
+          "enum": [
+            "open",
+            "resolved"
+          ]
+        }
+      },
+      "additionalProperties": false
+    },
+    "conflictRegistry": {
+      "type": "object",
+      "required": [
+        "version",
+        "conflicts"
+      ],
+      "properties": {
+        "version": {
+          "const": 1
+        },
+        "conflicts": {
+          "type": "array",
+          "items": {
+            "$ref": "#/$defs/conflict"
+          }
+        }
+      },
+      "additionalProperties": false
+    }
+  }
+}

@@ -1,0 +1,90 @@
+node_modules/
+dist/
+target/
+build/
+out/
+release/
+artifacts/
+apps/desktop/dist/
+apps/desktop/coverage/
+coverage/
+*.tsbuildinfo
+.playwright-cli/
+playwright-report/
+test-results/
+run-artifacts/
+.runs/
+output/
+.vercel/
+*.log
+logs/
+*.tmp
+*.temp
+.DS_Store
+
+# Local runtime databases and application state
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.db
+*.db-wal
+*.db-shm
+runtime-data/
+.local-state/
+
+# Authentication, cookies, sessions, and environment secrets
+.codex/
+.openai/
+auth.json
+cookies/
+sessions/
+.env
+.env.*
+!.env.example
+.ROBLOSECURITY*
+RobloxCookies.dat
+credentials.json
+credentials/
+tokens/
+Cookies
+Cookies-journal
+Login Data
+Login Data-journal
+Web Data
+Local State
+*.pem
+*.pfx
+*.p12
+*.key
+
+# Private captures and temporary test evidence
+private-screenshots/
+screenshots-private/
+captures-private/
+screenshots/
+tmp/
+temp/
+*.dmp
+
+# Portable tool archives and local project caches
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.tgz
+*.bundle
+*.bak
+*.patch
+*.mbox
+.cache/
+.npm/
+.rojo-cache/
+.wally/
+.roblox/
+Packages/
+DevPackages/
+
+# Local Roblox place/build artifacts require explicit review before tracking
+*.rbxl
+*.rbxlx

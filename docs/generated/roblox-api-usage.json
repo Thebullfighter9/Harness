@@ -1,0 +1,393 @@
+{
+  "generatedFrom": {
+    "sourceDigest": "ae393f61c1fcf6007b85eef015fd9cbfa316b334af8fd91e0ac5d930cf2913e2",
+    "algorithm": "sha256-path-content-manifest-v1"
+  },
+  "projects": [
+    {
+      "id": "roblox-toolchain-smoke",
+      "displayName": "Roblox Toolchain Smoke",
+      "status": "scanned_authored_luau",
+      "sourceFilesScanned": 7
+    }
+  ],
+  "symbols": [
+    {
+      "symbol": "assert",
+      "environment": [
+        "test"
+      ],
+      "sourceFiles": [
+        "project://roblox-toolchain-smoke/tests/specs/SmokeMath.spec.luau"
+      ],
+      "officialSourceId": "luau.docs.home",
+      "status": "unknown",
+      "deprecatedState": "unknown",
+      "yieldBehavior": "TODO: Verify",
+      "security": "TODO: Verify",
+      "threadSafety": "TODO: Verify",
+      "replicationNotes": "TODO: Verify when material",
+      "knownLimitations": [
+        "Static authored-source match only; exact current member/global documentation has not been reviewed by this generator."
+      ],
+      "lastVerifiedTime": null
+    },
+    {
+      "symbol": "DataModel.GetService",
+      "environment": [
+        "client",
+        "server",
+        "test"
+      ],
+      "sourceFiles": [
+        "project://roblox-toolchain-smoke/src/client/SmokeClient.client.luau",
+        "project://roblox-toolchain-smoke/src/server/SmokeServer.server.luau",
+        "project://roblox-toolchain-smoke/tests/runner/RunTests.luau",
+        "project://roblox-toolchain-smoke/tests/specs/SmokeMath.spec.luau"
+      ],
+      "officialSourceId": "roblox.engine.api.agent-index",
+      "status": "unknown",
+      "deprecatedState": "unknown",
+      "yieldBehavior": "TODO: Verify",
+      "security": "TODO: Verify",
+      "threadSafety": "TODO: Verify",
+      "replicationNotes": "TODO: Verify when material",
+      "knownLimitations": [
+        "Static authored-source match only; exact current member/global documentation has not been reviewed by this generator."
+      ],
+      "lastVerifiedTime": null
+    },
+    {
+      "symbol": "debug.traceback",
+      "environment": [
+        "test"
+      ],
+      "sourceFiles": [
+        "project://roblox-toolchain-smoke/tests/runner/RunTests.luau"
+      ],
+      "officialSourceId": "luau.docs.home",
+      "status": "unknown",
+      "deprecatedState": "unknown",
+      "yieldBehavior": "TODO: Verify",
+      "security": "TODO: Verify",
+      "threadSafety": "TODO: Verify",
+      "replicationNotes": "TODO: Verify when material",
+      "knownLimitations": [
+        "Static authored-source match only; exact current member/global documentation has not been reviewed by this generator."
+      ],
+      "lastVerifiedTime": null
+    },
+    {
+      "symbol": "error",
+      "environment": [
+        "client",
+        "server",
+        "test"
+      ],
+      "sourceFiles": [
+        "project://roblox-toolchain-smoke/src/client/SmokeClient.client.luau",
+        "project://roblox-toolchain-smoke/src/server/SmokeServer.server.luau",
+        "project://roblox-toolchain-smoke/tests/runner/RunTests.luau"
+      ],
+      "officialSourceId": "luau.docs.home",
+      "status": "unknown",
+      "deprecatedState": "unknown",
+      "yieldBehavior": "TODO: Verify",
+      "security": "TODO: Verify",
+      "threadSafety": "TODO: Verify",
+      "replicationNotes": "TODO: Verify when material",
+      "knownLimitations": [
+        "Static authored-source match only; exact current member/global documentation has not been reviewed by this generator."
+      ],
+      "lastVerifiedTime": null
+    },
+    {
+      "symbol": "Instance.GetAttribute",
+      "environment": [
+        "client"
+      ],
+      "sourceFiles": [
+        "project://roblox-toolchain-smoke/src/client/SmokeClient.client.luau"
+      ],
+      "officialSourceId": "roblox.engine.api.agent-index",
+      "status": "unknown",
+      "deprecatedState": "unknown",
+      "yieldBehavior": "TODO: Verify",
+      "security": "TODO: Verify",
+      "threadSafety": "TODO: Verify",
+      "replicationNotes": "TODO: Verify when material",
+      "knownLimitations": [
+        "Static authored-source match only; exact current member/global documentation has not been reviewed by this generator."
+      ],
+      "lastVerifiedTime": null
+    },
+    {
+      "symbol": "Instance.GetFullName",
+      "environment": [
+        "client",
+        "server",
+        "test"
+      ],
+      "sourceFiles": [
+        "project://roblox-toolchain-smoke/src/client/SmokeClient.client.luau",
+        "project://roblox-toolchain-smoke/src/server/SmokeServer.server.luau",
+        "project://roblox-toolchain-smoke/tests/runner/RunTests.luau"
+      ],
+      "officialSourceId": "roblox.engine.api.agent-index",
+      "status": "unknown",
+      "deprecatedState": "unknown",
+      "yieldBehavior": "TODO: Verify",
+      "security": "TODO: Verify",
+      "threadSafety": "TODO: Verify",
+      "replicationNotes": "TODO: Verify when material",
+      "knownLimitations": [
+        "Static authored-source match only; exact current member/global documentation has not been reviewed by this generator."
+      ],
+      "lastVerifiedTime": null
+    },
+    {
+      "symbol": "Instance.SetAttribute",
+      "environment": [
+        "server"
+      ],
+      "sourceFiles": [
+        "project://roblox-toolchain-smoke/src/server/SmokeServer.server.luau"
+      ],
+      "officialSourceId": "roblox.engine.api.agent-index",
+      "status": "unknown",
+      "deprecatedState": "unknown",
+      "yieldBehavior": "TODO: Verify",
+      "security": "TODO: Verify",
+      "threadSafety": "TODO: Verify",
+      "replicationNotes": "TODO: Verify when material",
+      "knownLimitations": [
+        "Static authored-source match only; exact current member/global documentation has not been reviewed by this generator."
+      ],
+      "lastVerifiedTime": null
+    },
+    {
+      "symbol": "Instance.WaitForChild",
+      "environment": [
+        "client",
+        "server",
+        "test"
+      ],
+      "sourceFiles": [
+        "project://roblox-toolchain-smoke/src/client/SmokeClient.client.luau",
+        "project://roblox-toolchain-smoke/src/server/SmokeServer.server.luau",
+        "project://roblox-toolchain-smoke/tests/runner/RunTests.luau",
+        "project://roblox-toolchain-smoke/tests/specs/SmokeMath.spec.luau"
+      ],
+      "officialSourceId": "roblox.engine.api.agent-index",
+      "status": "unknown",
+      "deprecatedState": "unknown",
+      "yieldBehavior": "TODO: Verify",
+      "security": "TODO: Verify",
+      "threadSafety": "TODO: Verify",
+      "replicationNotes": "TODO: Verify when material",
+      "knownLimitations": [
+        "Static authored-source match only; exact current member/global documentation has not been reviewed by this generator."
+      ],
+      "lastVerifiedTime": null
+    },
+    {
+      "symbol": "os.clock",
+      "environment": [
+        "client"
+      ],
+      "sourceFiles": [
+        "project://roblox-toolchain-smoke/src/client/SmokeClient.client.luau"
+      ],
+      "officialSourceId": "luau.docs.home",
+      "status": "unknown",
+      "deprecatedState": "unknown",
+      "yieldBehavior": "TODO: Verify",
+      "security": "TODO: Verify",
+      "threadSafety": "TODO: Verify",
+      "replicationNotes": "TODO: Verify when material",
+      "knownLimitations": [
+        "Static authored-source match only; exact current member/global documentation has not been reviewed by this generator."
+      ],
+      "lastVerifiedTime": null
+    },
+    {
+      "symbol": "print",
+      "environment": [
+        "client",
+        "server",
+        "test"
+      ],
+      "sourceFiles": [
+        "project://roblox-toolchain-smoke/src/client/SmokeClient.client.luau",
+        "project://roblox-toolchain-smoke/src/server/SmokeServer.server.luau",
+        "project://roblox-toolchain-smoke/tests/runner/RunTests.luau"
+      ],
+      "officialSourceId": "luau.docs.home",
+      "status": "unknown",
+      "deprecatedState": "unknown",
+      "yieldBehavior": "TODO: Verify",
+      "security": "TODO: Verify",
+      "threadSafety": "TODO: Verify",
+      "replicationNotes": "TODO: Verify when material",
+      "knownLimitations": [
+        "Static authored-source match only; exact current member/global documentation has not been reviewed by this generator."
+      ],
+      "lastVerifiedTime": null
+    },
+    {
+      "symbol": "ReplicatedStorage",
+      "environment": [
+        "client",
+        "server",
+        "test"
+      ],
+      "sourceFiles": [
+        "project://roblox-toolchain-smoke/src/client/SmokeClient.client.luau",
+        "project://roblox-toolchain-smoke/src/server/SmokeServer.server.luau",
+        "project://roblox-toolchain-smoke/tests/runner/RunTests.luau",
+        "project://roblox-toolchain-smoke/tests/specs/SmokeMath.spec.luau"
+      ],
+      "officialSourceId": "roblox.engine.api.agent-index",
+      "status": "unknown",
+      "deprecatedState": "unknown",
+      "yieldBehavior": "TODO: Verify",
+      "security": "TODO: Verify",
+      "threadSafety": "TODO: Verify",
+      "replicationNotes": "TODO: Verify when material",
+      "knownLimitations": [
+        "Static authored-source match only; exact current member/global documentation has not been reviewed by this generator."
+      ],
+      "lastVerifiedTime": null
+    },
+    {
+      "symbol": "require",
+      "environment": [
+        "client",
+        "server",
+        "test"
+      ],
+      "sourceFiles": [
+        "project://roblox-toolchain-smoke/src/client/SmokeClient.client.luau",
+        "project://roblox-toolchain-smoke/src/server/SmokeServer.server.luau",
+        "project://roblox-toolchain-smoke/tests/runner/RunTests.luau",
+        "project://roblox-toolchain-smoke/tests/specs/SmokeMath.spec.luau"
+      ],
+      "officialSourceId": "luau.docs.home",
+      "status": "unknown",
+      "deprecatedState": "unknown",
+      "yieldBehavior": "TODO: Verify",
+      "security": "TODO: Verify",
+      "threadSafety": "TODO: Verify",
+      "replicationNotes": "TODO: Verify when material",
+      "knownLimitations": [
+        "Static authored-source match only; exact current member/global documentation has not been reviewed by this generator."
+      ],
+      "lastVerifiedTime": null
+    },
+    {
+      "symbol": "task.wait",
+      "environment": [
+        "client"
+      ],
+      "sourceFiles": [
+        "project://roblox-toolchain-smoke/src/client/SmokeClient.client.luau"
+      ],
+      "officialSourceId": "luau.docs.home",
+      "status": "unknown",
+      "deprecatedState": "unknown",
+      "yieldBehavior": "TODO: Verify",
+      "security": "TODO: Verify",
+      "threadSafety": "TODO: Verify",
+      "replicationNotes": "TODO: Verify when material",
+      "knownLimitations": [
+        "Static authored-source match only; exact current member/global documentation has not been reviewed by this generator."
+      ],
+      "lastVerifiedTime": null
+    },
+    {
+      "symbol": "tostring",
+      "environment": [
+        "test"
+      ],
+      "sourceFiles": [
+        "project://roblox-toolchain-smoke/tests/runner/RunTests.luau"
+      ],
+      "officialSourceId": "luau.docs.home",
+      "status": "unknown",
+      "deprecatedState": "unknown",
+      "yieldBehavior": "TODO: Verify",
+      "security": "TODO: Verify",
+      "threadSafety": "TODO: Verify",
+      "replicationNotes": "TODO: Verify when material",
+      "knownLimitations": [
+        "Static authored-source match only; exact current member/global documentation has not been reviewed by this generator."
+      ],
+      "lastVerifiedTime": null
+    },
+    {
+      "symbol": "type",
+      "environment": [
+        "client"
+      ],
+      "sourceFiles": [
+        "project://roblox-toolchain-smoke/src/client/SmokeClient.client.luau"
+      ],
+      "officialSourceId": "luau.docs.home",
+      "status": "unknown",
+      "deprecatedState": "unknown",
+      "yieldBehavior": "TODO: Verify",
+      "security": "TODO: Verify",
+      "threadSafety": "TODO: Verify",
+      "replicationNotes": "TODO: Verify when material",
+      "knownLimitations": [
+        "Static authored-source match only; exact current member/global documentation has not been reviewed by this generator."
+      ],
+      "lastVerifiedTime": null
+    },
+    {
+      "symbol": "warn",
+      "environment": [
+        "test"
+      ],
+      "sourceFiles": [
+        "project://roblox-toolchain-smoke/tests/runner/RunTests.luau"
+      ],
+      "officialSourceId": "luau.docs.home",
+      "status": "unknown",
+      "deprecatedState": "unknown",
+      "yieldBehavior": "TODO: Verify",
+      "security": "TODO: Verify",
+      "threadSafety": "TODO: Verify",
+      "replicationNotes": "TODO: Verify when material",
+      "knownLimitations": [
+        "Static authored-source match only; exact current member/global documentation has not been reviewed by this generator."
+      ],
+      "lastVerifiedTime": null
+    },
+    {
+      "symbol": "xpcall",
+      "environment": [
+        "test"
+      ],
+      "sourceFiles": [
+        "project://roblox-toolchain-smoke/tests/runner/RunTests.luau"
+      ],
+      "officialSourceId": "luau.docs.home",
+      "status": "unknown",
+      "deprecatedState": "unknown",
+      "yieldBehavior": "TODO: Verify",
+      "security": "TODO: Verify",
+      "threadSafety": "TODO: Verify",
+      "replicationNotes": "TODO: Verify when material",
+      "knownLimitations": [
+        "Static authored-source match only; exact current member/global documentation has not been reviewed by this generator."
+      ],
+      "lastVerifiedTime": null
+    }
+  ],
+  "limitations": [
+    "The inventory covers bounded authored Luau under each configured source directory plus explicit tests and generated directories.",
+    "Dynamic member access, package internals, and APIs hidden behind wrappers require project-specific review.",
+    "No lifecycle, deprecation, security, yielding, thread-safety, or replication claim is verified by static matching."
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "pathBase": "repositoryParent",
+  "projects": [
+    {
+      "stableId": "roblox-toolchain-smoke",
+      "displayName": "Roblox Toolchain Smoke",
+      "projectType": "rojo",
+      "root": "TestProjects/RobloxToolchainSmoke",
+      "projectFile": "default.project.json",
+      "sourceDirectory": "src",
+      "fingerprintFile": "generated/SourceFingerprint.luau",
+      "expectedFingerprint": "6a271135c58e42df0f513eb73d704e39b42d799debc64b73475a2ae36bf5f9ce",
+      "expectedSourceFileCount": 14,
+      "buildArtifact": "build/RobloxToolchainSmoke.rbxlx",
+      "rojoPort": 34872,
+      "allowedProviders": ["project", "toolchain", "studio", "rojo", "studioMcp"],
+      "developmentOnly": true,
+      "creationSource": "phase4_isolated_fixture",
+      "lastValidatedAt": "2026-08-22T14:40:42-04:00"
+    }
+  ]
+}
